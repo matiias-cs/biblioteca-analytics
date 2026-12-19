@@ -1,0 +1,13 @@
+corrida,semana,leidas,copiadas,segundos,estado
+A,1,103,103,12,Correcta
+A,2,369,362,34,Fallo
+A,3,420,420,27,Correcta
+A,4,459,459,30,Correcta
+B,1,103,103,11,Correcta
+B,2,369,369,23,Correcta
+B,3,419,419,33,Correcta
+B,4,459,459,32,Correcta
+C,1,103,103,10,Correcta
+C,2,369,369,25,Correcta
+C,3,420,420,26,Correcta
+C,4,459,459,27,Correcta

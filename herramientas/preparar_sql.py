@@ -31,6 +31,9 @@ cadenas.update(['op', 'oferta'])
 pk.update(agenda_v1='folio', agenda_v2='codigo', espacios='id_sede', remesas='dia',
           ramos='flor', partidas_flor='lote_flor', pedidos_flor='flor, dia')
 cadenas.update(['situacion', 'flor'])
+pk.update(destinos='id_destino', giros='id_giro', retornos='id_retorno', control_lago='semana',
+          copias='corrida, semana', impresos='linea', cotiza='id_cot', confirmadas='id_cot')
+cadenas.update(['carpeta', 'corrida'])
 def valor(c,s):
     if s=='': return 'NULL'
     if c in cadenas|fechas:
@@ -74,3 +77,4 @@ if __name__=='__main__':
         escribir(motor,base/'datos'/('carga_08_'+motor+'.sql'),'csv_08')
         escribir(motor,base/'datos'/('carga_09_'+motor+'.sql'),'csv_09')
         escribir(motor,base/'datos'/('carga_10_'+motor+'.sql'),'csv_10')
+        escribir(motor,base/'datos'/('carga_11_'+motor+'.sql'),'csv_11')

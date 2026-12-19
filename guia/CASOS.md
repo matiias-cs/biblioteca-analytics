@@ -1,13 +1,16 @@
 # Casos de estudio
 
-**97 casos para practicar decisiones** · 19 con cifras públicas y 78 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
+**108 casos para practicar decisiones** · 22 con cifras públicas y 86 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
 
-## 19 casos con cifras públicas
+## 22 casos con cifras públicas
 
 Los datos proceden de las publicaciones enlazadas. Las preguntas y conversaciones son ejercicios creados para practicar. No describen encargos de las organizaciones citadas. Cada ficha incluye las cifras y un CSV pequeño. Puedes trabajar sin conexión.
 
 | Caso | Decisión de análisis | Datos y fuente |
 |---|---|---|
+| [CN-098 · Software vendido por consola vendida](../practicas/CN-098.md) | ¿Qué indica la relación entre software y hardware vendidos? | [nintendo.csv](../datos/publicos/nintendo.csv) · [Nintendo · Proyección de agosto de 2023, página 8](https://www.nintendo.co.jp/ir/pdf/2023/230803_2e.pdf#page=8) · [Nintendo · Cierre presentado en mayo de 2024, página 8](https://www.nintendo.co.jp/ir/pdf/2024/240507_3e.pdf#page=8) |
+| [CN-099 · Un piso operativo para el grupo](../practicas/CN-099.md) | ¿Qué caída soporta el margen consolidado? | [amazon.csv](../datos/publicos/amazon.csv) · [Amazon · Información por segmentos de 2024 depositada en la SEC](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/R34.htm) |
+| [CN-100 · Un cambio de mezcla casi invisible](../practicas/CN-100.md) | ¿Cambia realmente la mezcla de ingresos? | [mcdonalds.csv](../datos/publicos/mcdonalds.csv) · [McDonald's · Informe anual 2024, Consolidated Statement of Income](https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/McD%20-%202024%20Annual%20Report%20to%20Shareholders.pdf) |
 | [CN-087 · Las 36 semanas que nadie presentó](../practicas/CN-087.md) | ¿Qué parte del crecimiento se produjo antes del T4? | [costco.csv](../datos/publicos/costco.csv) · [Costco · Resultados del cuarto trimestre y año fiscal 2024, estado de operaciones](https://investor.costco.com/news/news-details/2024/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2024-Operating-Results/default.aspx) |
 | [CN-088 · Si Brasil cediera terreno](../practicas/CN-088.md) | ¿Cuánto tendrían que compensar los demás mercados? | [mercadolibre.csv](../datos/publicos/mercadolibre.csv) · [MercadoLibre · Formulario 10-K de 2025, página 43, SEC](https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/meli-20251231.htm) |
 | [CN-089 · La promoción tiene un piso](../practicas/CN-089.md) | ¿Qué descuento permite mantener un margen del 30 %? | [spotify.csv](../datos/publicos/spotify.csv) · [Spotify · Resultados del cuarto trimestre de 2024](https://newsroom.spotify.com/2025-02-04/spotify-reports-fourth-quarter-2024-earnings/) · [Spotify · Resultados del cuarto trimestre de 2023](https://newsroom.spotify.com/2024-02-06/spotify-reports-fourth-quarter-2023-earnings/) |
@@ -28,7 +31,7 @@ Los datos proceden de las publicaciones enlazadas. Las preguntas y conversacione
 | [CN-033 · Airbnb y los dos motores del crecimiento](../practicas/CN-033.md) | ¿Cómo separar volumen y valor por unidad? | [airbnb.csv](../datos/publicos/airbnb.csv) · [Airbnb · Resultados de 2024, tabla anual de indicadores operativos en la SEC](https://www.sec.gov/Archives/edgar/data/1559720/000119312525026054/d915198dex991.htm) |
 | [CN-034 · Delta y los dos 84 %](../practicas/CN-034.md) | ¿Qué ocultan dos porcentajes redondeados? | [delta.csv](../datos/publicos/delta.csv) · [Delta Air Lines · Resultados del trimestre de diciembre de 2024, estadísticas operativas](https://ir.delta.com/news/news-details/2025/Delta-Air-Lines-Announces-December-Quarter-and-Full-Year-2024-Financial-Results/default.aspx) |
 
-Los casos CN-076 a CN-078 plantean situaciones hipotéticas distintas sobre los mismos tres extractos de CN-065 a CN-067. Los casos CN-087 a CN-089 vuelven a los datos de CN-054, CN-044 y CN-045 para estudiar períodos comparables, exposición regional y descuentos. En total hay 13 extractos públicos.
+Los casos CN-076 a CN-078 plantean situaciones hipotéticas distintas sobre los mismos tres extractos de CN-065 a CN-067. Los casos CN-087 a CN-089 vuelven a los datos de CN-054, CN-044 y CN-045 para estudiar períodos comparables, exposición regional y descuentos. CN-098 a CN-100 retoman los datos de CN-043, CN-055 y CN-056 con preguntas sobre ratios, sensibilidad del margen y mezcla de ingresos. En total hay 13 extractos públicos.
 
 ## Tres momentos para practicar tu formación analítica
 
@@ -61,10 +64,18 @@ Asigna hasta dos puntos por fila. Usa cero si el elemento falta, uno si es parci
 
 Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a puntuarla. La comprobación de la cifra no califica la calidad del argumento.
 
-## 78 casos simulados
+## 86 casos simulados
 
 | Actividad | Herramienta o área | Modalidad | Tiempo |
 |---|---|---|---:|
+| [CN-101 · Una camioneta para seis destinos](../practicas/CN-101.md) | Herramienta libre | Independiente | 40 min |
+| [CN-102 · ¿De dónde llegaron las cajas de esta semana?](../practicas/CN-102.md) | Herramienta libre | Exploratoria | 35 min |
+| [CN-103 · El destino con más roturas](../practicas/CN-103.md) | Herramienta libre | Independiente | 45 min |
+| [CN-104 · La promoción que gana clientes y pierde margen](../practicas/CN-104.md) | Herramienta libre | Independiente | 40 min |
+| [CN-105 · La fecha que permite cerrar las dos ventanas](../practicas/CN-105.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-106 · El costo de los pedidos que siguen en cola](../practicas/CN-106.md) | Herramienta libre | Semiguiada | 40 min |
+| [CN-107 · El promedio del canal más pequeño](../practicas/CN-107.md) | Herramienta libre | Exploratoria | 35 min |
+| [CN-108 · ¿Qué línea merece un segundo experimento?](../practicas/CN-108.md) | Herramienta libre | Independiente | 50 min |
 | [CN-090 · Dos escritorios con ruedas](../practicas/CN-090.md) | Herramienta libre | Independiente | 50 min |
 | [CN-091 · ¿Con quién se queda la última caja?](../practicas/CN-091.md) | Herramienta libre | Exploratoria | 40 min |
 | [CN-092 · La semana del récord engañoso](../practicas/CN-092.md) | Herramienta libre | Semiguiada | 40 min |

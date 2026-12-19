@@ -1,0 +1,7 @@
+id_destino,nombre,zona,plazo,garantia
+1,Feria,Norte,4,12
+2,Jardin,Norte,6,14
+3,Puente,Centro,3,10
+4,Alameda,Centro,4,15
+5,Mercado,Sur,5,9
+6,Puerto,Sur,7,18

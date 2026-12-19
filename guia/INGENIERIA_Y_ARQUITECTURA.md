@@ -1,10 +1,24 @@
 # Fundamentos de ingeniería y arquitectura de datos
 
-**Ruta para analistas · 26 actividades · Nivel básico a intermedio en arquitectura**
+**Ruta para analistas · 38 actividades · Nivel básico a intermedio en arquitectura**
 
 El objetivo es que puedas seguir una cifra desde el origen hasta un informe, encontrar dónde se alteró y corregirla sin perder el historial. Algunas tareas usan SQL, Python, Power BI o Excel a nivel avanzado. Puedes practicar el diseño en local sin contratar servicios.
 
 La **ingeniería de datos** se ocupa aquí de recibir, validar, transformar y actualizar datos. La **arquitectura de datos** define dónde se guardan, cómo se relacionan y qué versión consulta cada usuario. La [formación analítica](CASOS.md) tiene su propio espacio para formular preguntas, contrastar explicaciones y recomendar decisiones.
+
+## Del lago a un informe de garantías
+
+**Entrega 11 · 12 actividades de Azure para analistas.** Usa el [laboratorio de Azure](../azure/11/README.md) para elegir nivel y trabajar con cuatro particiones semanales. La simulación local funciona con Python sin instalar dependencias. La configuración real requiere un entorno autorizado y puede generar costos.
+
+| Qué quieres conseguir | Evidencia | Fichas |
+|---|---|---|
+| Leer una partición y su catálogo | Rutas, claves, conteos y una lista de archivos. | [RT-232](../practicas/RT-232.md) · [RT-233](../practicas/RT-233.md) |
+| Entender la copia | Mapeo a una tabla, diagnóstico de errores y explicación oral. | [RT-234](../practicas/RT-234.md) · [RT-235](../practicas/RT-235.md) · [EN-021](../practicas/EN-021.md) |
+| Comprobar un reintento | Dos versiones y una verificación de contenido por clave. | [RT-236](../practicas/RT-236.md) · [RT-237](../practicas/RT-237.md) |
+| Preparar el informe | Consulta por rango y control de totales para Power BI. | [RT-238](../practicas/RT-238.md) · [RT-239](../practicas/RT-239.md) |
+| Coordinar el proceso | Prueba de concurrencia, flujo completo e incidente de publicación. | [RT-240](../practicas/RT-240.md) · [MP-040](../practicas/MP-040.md) · [SE-020](../practicas/SE-020.md) |
+
+Puedes empezar por el nivel intermedio si ya sabes explicar cómo se conectan una carpeta, un conjunto de datos y una tabla. La señal de avance es poder detectar una copia incompleta, defender el resultado de una segunda carga y decir qué se mantiene visible tras un fallo.
 
 ## Cuando cambia el archivo de origen
 
@@ -53,4 +67,4 @@ Puedes guardar esta evidencia en las notas de la ficha. Usa **Guardar para repas
 
 **Alcance de las simulaciones.** El registro de cambios viene preparado. No se activa CDC en un servidor. Las carpetas locales representan funciones de almacenamiento. El ejercicio de medallón usa Spark local o SQL y el almacén de referencia se crea en una base temporal. Desplegar y administrar infraestructura no es necesario para esta ruta.
 
-[Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)
+[Entrega 11](ENTREGA_11.md) · [Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)

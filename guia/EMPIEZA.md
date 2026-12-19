@@ -4,9 +4,9 @@
 
 **Para conservar tu avance**, abre Mi progreso en la versión anterior, exporta tu archivo JSON y guárdalo fuera de la carpeta. Extrae la nueva versión en otra carpeta. Usa Mi progreso para importar el archivo. Las notas se asocian por ID y las prácticas nuevas quedan pendientes. Tus propios scripts e informes se conservan aparte. La exportación guarda estados y notas.
 
-**Para continuar con la entrega 10**, elige esa entrega en Prácticas y selecciona una ruta. Prueba RT-208 para integrar datos, RT-223 para practicar Power BI o RA-062 para razonar sobre inventario. También puedes empezar en la [ruta de ingeniería y arquitectura](INGENIERIA_Y_ARQUITECTURA.md). Hay veinte sesiones de una hora entre las entregas 07 y 10.
+**Para continuar con la entrega 11**, abre el [laboratorio de Azure](../azure/11/README.md) o elige la entrega en Prácticas. Prueba RT-232 para preparar el lago, RT-241 para SQL o RA-069 para razonamiento. Las entregas 09 a 11 tienen tres rutas diferenciadas. Hay 25 sesiones de una hora entre las entregas 07 y 11.
 
-**Para repetir una actividad sin perder su estado**, pulsa **Guardar para repasar**. Encuentra tu lista en Mi progreso o elige **Para repasar** en el filtro de estado. Cuando termines el repaso, quita la marca en la propia ficha. La exportación JSON conserva las notas, los estados y las marcas de repaso. Los respaldos anteriores a la entrega 10 siguen siendo compatibles.
+**Para repetir una actividad sin perder su estado**, pulsa **Guardar para repasar**. Encuentra tu lista en Mi progreso o elige **Para repasar** en el filtro de estado. Cuando termines el repaso, quita la marca en la propia ficha. La exportación JSON conserva las notas, los estados y las marcas de repaso. Los respaldos anteriores a la entrega 11 siguen siendo compatibles.
 
 **En Casos** puedes leer informes públicos o resolver encargos de empresas simuladas. Añade una plantilla a tus notas y descarga tu respuesta para revisarla después.
 
@@ -14,7 +14,7 @@
 
 **Elige cuánto tiempo tienes.** En el índice local, «Tiempo disponible» limita la duración de las prácticas. Para las actividades de varias horas se usa el extremo superior del intervalo. El botón «Sin pistas» oculta las pistas, los controles y las soluciones mientras practicas. Conservas el enunciado, las reglas y tus notas. Para revisar, usa «Terminar intento y revisar». Tu estado solo cambia al editar notas o marcarlo tú. El modo se aplica a la sesión actual y está disponible también para las prácticas anteriores.
 
-**Comprueba una tabla completa.** En `INICIO.html` elige «Comprobar CSV» en el filtro de enfoque para encontrar las 202 fichas compatibles. Puedes descargar los encabezados desde cada ficha. Exporta la tabla de resultados en UTF-8, sin índice ni fila de totales. Usa enteros y textos sencillos, sin saltos de línea ni separadores dentro de los campos. Se admite coma, punto y coma o tabulador y archivos de hasta 2 MB. La primera columna identifica cada fila. El navegador compara las claves y los valores en tu equipo, sin guardar ni enviar tu archivo. Si algo falla, te indica qué revisar y conserva la solución cerrada. En las simulaciones, abre cada ronda cuando llegue el momento de usarla.
+**Comprueba una tabla completa.** En `INICIO.html` elige «Comprobar CSV» en el filtro de enfoque para encontrar las 241 fichas compatibles. Puedes descargar los encabezados desde cada ficha. Exporta la tabla de resultados en UTF-8, sin índice ni fila de totales. Usa enteros y textos sencillos, sin saltos de línea ni separadores dentro de los campos. Se admite coma, punto y coma o tabulador y archivos de hasta 2 MB. La primera columna identifica cada fila. El navegador compara las claves y los valores en tu equipo, sin guardar ni enviar tu archivo. Si algo falla, te indica qué revisar y conserva la solución cerrada. En las simulaciones, abre cada ronda cuando llegue el momento de usarla.
 
 Si tienes **40 minutos**, prueba RT-001. Si solo tienes **20 minutos**, prueba RA-001 sin instalar nada. Para practicar en Excel, empieza por RT-003. Las duraciones son orientativas y excluyen la preparación del entorno.
 
@@ -47,11 +47,13 @@ Las fichas **guiadas** traen una secuencia. Las **semiguiadas** aportan restricc
 
 **Grupo 10.** [carga_10_postgresql.sql](../datos/carga_10_postgresql.sql) · [carga_10_sqlserver.sql](../datos/carga_10_sqlserver.sql)
 
-[Casos de estudio y rúbrica](CASOS.md) · [Comparar tiempos](RENDIMIENTO.md) · [Entrega 10](ENTREGA_10.md)
+**Grupo 11.** [carga_11_postgresql.sql](../datos/carga_11_postgresql.sql) · [carga_11_sqlserver.sql](../datos/carga_11_sqlserver.sql)
+
+[Casos de estudio y rúbrica](CASOS.md) · [Comparar tiempos](RENDIMIENTO.md) · [Entrega 11](ENTREGA_11.md)
 
 ### SQL Server o PostgreSQL
 
-Si empiezas de cero, usa una **base nueva de práctica**. Para tener todas las tablas, ejecuta una vez cada uno de los diez archivos de tu motor. Si ya cargaste los grupos 01 a 09, solo necesitas el décimo. Comprueba la base de destino antes de ejecutar.
+Si empiezas de cero, usa una **base nueva de práctica**. Para tener todas las tablas, ejecuta una vez cada uno de los once archivos de tu motor. Si ya cargaste los grupos 01 a 10, solo necesitas el undécimo. Comprueba la base de destino antes de ejecutar.
 
 - **Grupo 01.** Los archivos `carga_postgresql.sql` y `carga_sqlserver.sql` son alternativas para Marea, Rayo, Faro, Nido, Pulso y Tinta. Elige uno. Genera ocho tablas con 28 655 filas.
 - **Grupo 02.** Los archivos `carga_02_postgresql.sql` y `carga_02_sqlserver.sql` son alternativas para Nébula, Pedal y Vector. Elige uno. Genera seis tablas con 12 737 filas. Funciona aunque no hayas cargado el grupo 01.
@@ -62,7 +64,8 @@ Si empiezas de cero, usa una **base nueva de práctica**. Para tener todas las t
 - **Grupo 07.** Elige `carga_07_postgresql.sql` o `carga_07_sqlserver.sql` para Voltio y Lomo Azul. Crea seis tablas con 12 757 filas.
 - **Grupo 08.** Elige `carga_08_postgresql.sql` o `carga_08_sqlserver.sql` para Brinco y Prisma. Crea cinco tablas con 9 181 filas.
 - **Grupo 09.** Elige `carga_09_postgresql.sql` o `carga_09_sqlserver.sql` para Espuma y Candado. Hay 4 548 filas en cinco tablas. El festival Acorde usa el grupo 06.
-- **Grupo 10.** Elige `carga_10_postgresql.sql` o `carga_10_sqlserver.sql` para Pórtico y Brote. Hay 6 166 filas en siete tablas. Para los 19 casos públicos basta con las cifras incluidas en cada ficha.
+- **Grupo 10.** Elige `carga_10_postgresql.sql` o `carga_10_sqlserver.sql` para Pórtico y Brote. Hay 6 166 filas en siete tablas.
+- **Grupo 11.** Para Relevo y Trama usa `carga_11_postgresql.sql` o `carga_11_sqlserver.sql`. Hay 6 509 filas en ocho tablas. Usa T-SQL para la práctica con Azure SQL. Para los 22 casos públicos basta con las cifras incluidas en cada ficha.
 
 Cada carga devuelve el detalle de filas por tabla. Los nombres llevan `lab_` al inicio. Por ejemplo, `pedidos.csv` se consulta con `SELECT COUNT(*) FROM lab_pedidos;` y devuelve 2 977.
 
@@ -83,11 +86,13 @@ datos = pd.read_csv(ruta / "eventos.csv", parse_dates=["fecha"])
 print(datos.head())
 ```
 
-Puedes comprobar los CSV originales con `python herramientas/verificar_datos.py`. Para ejecutar una solución de Python conserva el archivo en su carpeta original, por ejemplo con `python soluciones/codigo/RT-002.py`. El generador opcional crea otra carpeta con `python herramientas/generar_datos.py datos_nuevos`. Para el segundo grupo puedes ejecutar `python herramientas/generar_datos_02.py datos_nuevos_02`. Para el tercero usa `python herramientas/generar_datos_03.py datos_nuevos_03`. Para el cuarto usa `python herramientas/generar_datos_04.py datos_nuevos_04`. Para el quinto usa `python herramientas/generar_datos_05.py datos_nuevos_05`. Para el sexto usa `python herramientas/generar_datos_06.py datos_nuevos_06`. Para el séptimo usa `python herramientas/generar_datos_07.py datos_nuevos_07`. Para el octavo usa `python herramientas/generar_datos_08.py datos_nuevos_08`. Para el noveno usa `python herramientas/generar_datos_09.py datos_nuevos_09`. Para el décimo usa `python herramientas/generar_datos_10.py datos_nuevos_10`. Los ejercicios usan los CSV ya incluidos. No hace falta ejecutar el generador.
+Puedes comprobar los CSV originales con `python herramientas/verificar_datos.py`. Para ejecutar una solución de Python conserva el archivo en su carpeta original, por ejemplo con `python soluciones/codigo/RT-002.py`. El generador opcional crea otra carpeta con `python herramientas/generar_datos.py datos_nuevos`. Para el segundo grupo puedes ejecutar `python herramientas/generar_datos_02.py datos_nuevos_02`. Para el tercero usa `python herramientas/generar_datos_03.py datos_nuevos_03`. Para el cuarto usa `python herramientas/generar_datos_04.py datos_nuevos_04`. Para el quinto usa `python herramientas/generar_datos_05.py datos_nuevos_05`. Para el sexto usa `python herramientas/generar_datos_06.py datos_nuevos_06`. Para el séptimo usa `python herramientas/generar_datos_07.py datos_nuevos_07`. Para el octavo usa `python herramientas/generar_datos_08.py datos_nuevos_08`. Para el noveno usa `python herramientas/generar_datos_09.py datos_nuevos_09`. Para el décimo usa `python herramientas/generar_datos_10.py datos_nuevos_10`. Para el grupo 11 usa `python herramientas/generar_datos_11.py datos_nuevos_11`. Los ejercicios usan los CSV ya incluidos. No hace falta ejecutar el generador.
 
 RT-201 usa NumPy para simular el sorteo. MP-033 usa la biblioteca estándar sqlite3 para una demostración temporal del almacén. El programa crea la base en su propia carpeta temporal y la retira al salir. Conserva tu propio trabajo en otra carpeta.
 
 Los ejemplos de la entrega 10 que importan `comun_10` usan el archivo del mismo nombre en `soluciones/codigo`. Conserva la carpeta completa. Por ejemplo, `python soluciones/codigo/RT-224.py` simula la política de rotación. MP-036 comprueba una transacción en una base SQLite en memoria.
+
+En la entrega 11, MP-043 usa NumPy. El simulador de Azure funciona con la biblioteca estándar de Python. Ejecuta `python azure/11/simular.py --caso todos` desde la raíz. Los cuatro archivos de `azure/11/entrada` son las particiones del consolidado de devoluciones. Evita sumarlos al consolidado.
 
 ### Excel y Power BI
 
@@ -97,7 +102,11 @@ En Power BI usa el nombre del archivo sin extensión para cada tabla. Escribe ca
 
 ### PySpark
 
-RT-158, RT-159, RT-181, RT-182, MP-031, RT-193, RT-206, RT-215 y RT-228 incluyen referencias de PySpark que puedes ejecutar en local. Para reproducirlas se utilizó PySpark 3.5.5. En un entorno de Python con Java compatible puedes instalar esa versión mediante `python -m pip install pyspark==3.5.5` y ejecutar `python soluciones/codigo/RT-158.py` o `python soluciones/codigo/RT-159.py` desde la raíz. Cambia el identificador por el de la práctica que quieras ejecutar. Los scripts crean y cierran su propia sesión. MP-031 usa una carpeta temporal para comprobar dos formas de guardar la misma tabla en Parquet. Para practicar sin instalar Spark usa las variantes con pandas o SQL de las fichas.
+RT-158, RT-159, RT-181, RT-182, MP-031, RT-193, RT-206, RT-215, RT-228 y RT-253 incluyen referencias de PySpark que puedes ejecutar en local. Para reproducirlas se utilizó PySpark 3.5.5. En un entorno de Python con Java compatible puedes instalar esa versión mediante `python -m pip install pyspark==3.5.5` y ejecutar `python soluciones/codigo/RT-158.py` o `python soluciones/codigo/RT-159.py` desde la raíz. Cambia el identificador por el de la práctica que quieras ejecutar. Los scripts crean y cierran su propia sesión. MP-031 usa una carpeta temporal para comprobar dos formas de guardar la misma tabla en Parquet. Para practicar sin instalar Spark usa las variantes con pandas o SQL de las fichas.
+
+### Azure para analistas
+
+Consulta el [laboratorio de Azure](../azure/11/README.md) para RT-232 a RT-240, MP-040, EN-021 y SE-020. La configuración en la nube es opcional. La ruta local comprueba los datos y la lógica de publicación sin conectarse a los servicios.
 
 ### Herramientas opcionales
 
