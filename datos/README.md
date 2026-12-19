@@ -1,8 +1,8 @@
 # Diccionario de datos
 
-Los negocios y los datos son ficticios. Los archivos contienen 28 655 filas en ocho tablas y usan coma como separador, UTF-8, fechas AAAA-MM-DD e importes enteros en soles. Cada caso es independiente. No unas clientes, artículos ni canales de empresas diferentes por coincidencia de nombres.
+Los negocios y los datos son ficticios. Los archivos contienen 41 392 filas en catorce tablas y usan coma como separador, UTF-8, fechas AAAA-MM-DD e importes enteros en soles o, en Vector, en céntimos. Cada caso es independiente. No unas clientes, artículos ni canales de empresas diferentes por coincidencia de nombres.
 
-Las tablas operativas cubren el primer trimestre de 2026. El experimento de Tinta se entrega como un corte independiente con siete días completos por usuario. Al importar en Excel o Power BI, revisa que las fechas sean fechas y los minutos sean números. Los campos vacíos representan valores ausentes.
+Los primeros ocho CSV están en `datos/csv`. El primer bloque operativo cubre de enero a marzo de 2026. Los seis CSV nuevos de Nébula, Pedal y Vector están en `datos/csv_02` y cubren períodos entre abril y mayo. El experimento de Tinta se entrega como un corte independiente con siete días completos por usuario. Al importar en Excel o Power BI, revisa que las fechas sean fechas y los minutos sean números. Los campos vacíos representan valores ausentes.
 
 ## Marea
 
@@ -64,5 +64,37 @@ Tinta ensaya dos pantallas de compra. Se asignó a cada `usuario` una sola varia
 
 - `compra_7d` y `queja_7d` son indicadores binarios de al menos una compra o queja en los siete días de seguimiento. `gasto_7d` suma los soles gastados en ese período, incluido el cero de quien no compró.
 - Unidad de asignación y de análisis = usuario. La métrica principal es la proporción de compradores. Las quejas son un control de calidad. El ingreso medio por usuario sirve de diagnóstico.
+
+## Nébula
+
+[funciones.csv](csv_02/funciones.csv) (252 filas) · [reservas.csv](csv_02/reservas.csv) (9 684 filas)
+
+Nébula opera tres cines. `funciones` contiene una fila por sesión programada del 6 de abril al 17 de mayo de 2026. Cada `id_reserva` en `reservas` representa una butaca para una única `id_funcion`.
+
+- `fecha` es el día de la función. `sede`, `turno`, `titulo` y `aforo` describen la sesión. Incluye todas las funciones con estado `Realizada`, incluso las que no recibieron reservas. Excluye las de estado `Suspendida` del aforo y de los costos. Sus reservas se reembolsaron.
+- Una reserva vigente tiene `estado` igual a `Asistio` o `Ausente`. Su `precio` en soles se reconoce como ingreso, aunque el cliente no vaya. Una reserva `Reembolsada` vale cero. Una entrada de tipo `Cortesia` vigente ocupa una plaza reservada y su precio es cero. `tipo` también admite General y Estudiante.
+- `cliente` es anónimo. Puede reservar varias butacas o asistir varias veces el mismo día. `anticipacion_dias` indica los días entre la reserva y la función. `canal` indica dónde reservó.
+- Ocupación = asistentes / aforo realizado. Ausentismo = ausentes / reservas vigentes. Contribución = ingreso reconocido − `costo_fijo` por función realizada − S/ 3 por asistente. Una tasa sin base queda vacía.
+
+## Pedal
+
+[estaciones.csv](csv_02/estaciones.csv) (6 filas) · [lecturas.csv](csv_02/lecturas.csv) (1 438 filas)
+
+Pedal observa seis estaciones cada día del **4 al 17 de mayo de 2026**, inclusive, a cada hora entera de 6 a 21, hora local. Hay 16 horarios previstos por día y estación. `estaciones` tiene un registro por `id_estacion` con su nombre, zona y capacidad.
+
+- En `lecturas`, el instante se identifica por `id_estacion`, `fecha` y `hora`. `bicis` es el número de bicicletas disponibles en ese momento. Un reenvío exacto es la misma lectura repetida.
+- Primero elimina copias idénticas. Si hay varias revisiones de un instante, manda la mayor `revision`. Una contradicción en la misma revisión exige revisión manual. El archivo original no presenta ese conflicto.
+- Después valida que `bicis` esté entre 0 y la capacidad, inclusive. Si el último valor es inválido, ese instante se queda sin dato válido. No recuperes un valor anterior. Distingue una observación inválida de un instante sin registro.
+- Una observación es crítica si la estación está vacía o llena. Para el porcentaje crítico usa solo observaciones válidas. Para cobertura divide observaciones válidas entre instantes previstos. Una foto por hora no mide la duración exacta de un problema ni la cantidad de viajes.
+
+## Vector
+
+[trabajos.csv](csv_02/trabajos.csv) (1 350 filas) · [tarifas.csv](csv_02/tarifas.csv) (7 filas)
+
+Vector factura servicios técnicos por minuto entre el 1 de abril y el 31 de mayo de 2026. `trabajos` tiene una fila por `id_trabajo`. El servicio, la fecha y los minutos definen el cálculo. `tecnico` es un código anónimo. `cobrado_cent` se expresa en **céntimos de sol**.
+
+- En `tarifas`, cada `id_tarifa` define `centimos_min` para un servicio. `desde` es inclusivo. `hasta` es exclusivo y, si está vacío, la vigencia no tiene fin especificado.
+- Una fila solo se puede auditar si coincide con una tarifa. Los casos sin tarifa o con varias se separan y se informa su cobro, sin asumir deuda ni error de importe.
+- Para una coincidencia, importe esperado = minutos × tarifa. Diferencia = cobrado − esperado. Un positivo es exceso y un negativo es defecto. Magnitud total = suma de valores absolutos. Conserva céntimos enteros y divide entre 100 solo para mostrar soles.
 
 [Preparar el entorno](../guia/EMPIEZA.md) · [Índice](../README.md)

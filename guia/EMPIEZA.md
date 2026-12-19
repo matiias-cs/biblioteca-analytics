@@ -2,6 +2,10 @@
 
 ## Empieza por donde te dé curiosidad
 
+**Para conservar tu avance**, abre Mi progreso en la versión anterior, exporta tu archivo JSON y guárdalo fuera de la carpeta. Extrae la nueva versión en otra carpeta. Usa Mi progreso para importar el archivo. Las notas se asocian por ID y las prácticas nuevas quedan pendientes. Tus propios scripts e informes se conservan aparte. La exportación guarda estados y notas.
+
+**Para continuar con la segunda entrega**, filtra por Entrega 02 y prueba RT-016, de 35 minutos. Si prefieres un reto sin instrucciones técnicas, intenta CN-003. En las simulaciones, abre cada ronda cuando llegue el momento de usarla.
+
 Si tienes **40 minutos**, prueba RT-001. Si solo tienes **20 minutos**, prueba RA-001 sin instalar nada. Para practicar en Excel, empieza por RT-003. Las duraciones son orientativas y excluyen la preparación del entorno.
 
 1. **Lee el encargo y las reglas del negocio.** Antes de abrir la herramienta, define la decisión, la unidad de cada fila y el denominador.
@@ -13,11 +17,18 @@ Las fichas **guiadas** traen una secuencia. Las **semiguiadas** aportan restricc
 
 ## Preparación
 
-[carga_postgresql.sql](../datos/carga_postgresql.sql) · [carga_sqlserver.sql](../datos/carga_sqlserver.sql)
+**Grupo 01.** [carga_postgresql.sql](../datos/carga_postgresql.sql) · [carga_sqlserver.sql](../datos/carga_sqlserver.sql)
+
+**Grupo 02.** [carga_02_postgresql.sql](../datos/carga_02_postgresql.sql) · [carga_02_sqlserver.sql](../datos/carga_02_sqlserver.sql)
 
 ### SQL Server o PostgreSQL
 
-Usa una **base nueva y vacía de práctica**. Abre el archivo de carga del motor que prefieras en tu editor SQL, comprueba la base de destino y ejecútalo completo una vez. La última consulta devuelve los conteos de las ocho tablas. Los nombres llevan `lab_` al inicio. Por ejemplo, `pedidos.csv` se consulta con `SELECT COUNT(*) FROM lab_pedidos;` y devuelve 2 977.
+Si empiezas de cero, usa una **base nueva de práctica**. Para tener todas las tablas, ejecuta una vez cada uno de los dos archivos de tu motor. Si vienes de la primera entrega, solo necesitas el segundo. Comprueba la base de destino antes de ejecutar.
+
+- **Grupo 01.** Los archivos `carga_postgresql.sql` y `carga_sqlserver.sql` son alternativas para Marea, Rayo, Faro, Nido, Pulso y Tinta. Elige uno. Genera ocho tablas con 28 655 filas.
+- **Grupo 02.** Los archivos `carga_02_postgresql.sql` y `carga_02_sqlserver.sql` son alternativas para Nébula, Pedal y Vector. Elige uno. Genera seis tablas con 12 737 filas. Funciona aunque no hayas cargado el grupo 01.
+
+Cada carga devuelve el detalle de filas por tabla. Los nombres llevan `lab_` al inicio. Por ejemplo, `pedidos.csv` se consulta con `SELECT COUNT(*) FROM lab_pedidos;` y devuelve 2 977.
 
 La carga no requiere rutas locales ni permisos para copiar archivos masivos. No elimina tablas. Si ya las cargaste, vuelve a consultarlas. Si necesitas reiniciar, usa otra base de prueba vacía. Para RT-009 se incluye una preparación adicional por motor. Usa una sesión nueva y lee las líneas de limpieza.
 
@@ -36,17 +47,17 @@ datos = pd.read_csv(ruta / "eventos.csv", parse_dates=["fecha"])
 print(datos.head())
 ```
 
-Puedes comprobar los CSV originales con `python herramientas/verificar_datos.py`. Para ejecutar una solución de Python conserva el archivo en su carpeta original, por ejemplo con §python soluciones/codigo/RT-002.py§. El generador opcional crea otra carpeta con `python herramientas/generar_datos.py datos_nuevos`. Los ejercicios usan los CSV ya incluidos. No hace falta ejecutar el generador.
+Puedes comprobar los CSV originales con `python herramientas/verificar_datos.py`. Para ejecutar una solución de Python conserva el archivo en su carpeta original, por ejemplo con `python soluciones/codigo/RT-002.py`. El generador opcional crea otra carpeta con `python herramientas/generar_datos.py datos_nuevos`. Para el segundo grupo puedes ejecutar `python herramientas/generar_datos_02.py datos_nuevos_02`. Los ejercicios usan los CSV ya incluidos. No hace falta ejecutar el generador.
 
 ### Excel y Power BI
 
-Importa desde Texto/CSV. Para los retos de Excel con Rayo, llama `Envios` a la tabla y conserva los encabezados originales. Las fórmulas de Excel están en español y usan punto y coma. En Excel en inglés, las funciones SI, Y, ESNUMERO, SUMA, CONTAR.SI y CONTAR.SI.CONJUNTO se llaman IF, AND, ISNUMBER, SUM, COUNTIF y COUNTIFS. Adapta el separador regional si procede.
+Importa desde Texto/CSV. En Excel, las fórmulas usan los nombres de función en español. Conserva las celdas vacías de la columna `hasta` de Vector. Para los retos de Excel con Rayo, llama `Envios` a la tabla y conserva los encabezados originales. Las fórmulas de Excel usan punto y coma como separador. En Excel en inglés, las funciones SI, Y, ESNUMERO, SUMA, CONTAR.SI y CONTAR.SI.CONJUNTO se llaman IF, AND, ISNUMBER, SUM, COUNTIF y COUNTIFS. Otras equivalencias útiles son FILTRAR (FILTER), ORDENAR (SORT), UNICOS (UNIQUE), SUMAR.SI.CONJUNTO (SUMIFS) y REDONDEAR.MAS (ROUNDUP). Adapta el separador regional si procede.
 
 En Power BI usa el nombre del archivo sin extensión para cada tabla. Escribe cada medida DAX por separado, con los separadores que utilice tu instalación. Los retos de Power BI, Excel y las herramientas opcionales incluyen soluciones de referencia para que construyas y pruebes tus propios archivos.
 
 ### Herramientas opcionales
 
-Puedes leer las tres prácticas y resolverlas en papel. Para ejecutarlas necesitas acceso a Power Automate, Power Apps o BigQuery. Los proyectos de Azure y Databricks requieren acceso a esos entornos para completar la parte en nube. Usa datos ficticios, revisa el costo de los recursos antes de crearlos y nunca incluyas contraseñas, claves ni tokens en el repositorio.
+Puedes leer las tres prácticas opcionales RT-013 a RT-015 y resolverlas en papel. Para ejecutarlas necesitas acceso a Power Automate, Power Apps o BigQuery. RT-037 a RT-039 y MP-007 incluyen variantes locales. Para completar la parte en la nube de los proyectos se necesita acceso al servicio indicado. Usa datos ficticios, revisa el costo de los recursos antes de crearlos y nunca incluyas contraseñas, claves ni tokens en el repositorio.
 
 ## Cómo revisar tu trabajo
 

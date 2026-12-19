@@ -1,0 +1,7 @@
+id_estacion,nombre,zona,capacidad
+1,Campus,Oeste,28
+2,Museo,Este,20
+3,Mercado,Oeste,18
+4,Terminal,Este,36
+5,Parque,Sur,25
+6,Rio,Sur,16
