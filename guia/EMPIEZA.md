@@ -4,6 +4,8 @@
 
 **Para conservar tu avance**, abre Mi progreso en la versión anterior, exporta tu archivo JSON y guárdalo fuera de la carpeta. Extrae la nueva versión en otra carpeta. Usa Mi progreso para importar el archivo. Las notas se asocian por ID y las prácticas nuevas quedan pendientes. Tus propios scripts e informes se conservan aparte. La exportación guarda estados y notas.
 
+**Para practicar en Jupyter**, extrae el ZIP completo y abre [el catálogo de 59 cuadernos](../cuadernos/README.md). En el índice local también puedes filtrar por Jupyter. Abre el archivo `.ipynb` en VS Code o JupyterLab, selecciona tu kernel y ejecuta las celdas de preparación. Guarda tus propias copias antes de cambiar de versión. La exportación del progreso del navegador no incluye esos archivos.
+
 **Para continuar con la entrega 11**, abre el [laboratorio de Azure](../azure/11/README.md) o elige la entrega en Prácticas. Prueba RT-232 para preparar el lago, RT-241 para SQL o RA-069 para razonamiento. Las entregas 09 a 11 tienen tres rutas diferenciadas. Hay 25 sesiones de una hora entre las entregas 07 y 11.
 
 **Para repetir una actividad sin perder su estado**, pulsa **Guardar para repasar**. Encuentra tu lista en Mi progreso o elige **Para repasar** en el filtro de estado. Cuando termines el repaso, quita la marca en la propia ficha. La exportación JSON conserva las notas, los estados y las marcas de repaso. Los respaldos anteriores a la entrega 11 siguen siendo compatibles.

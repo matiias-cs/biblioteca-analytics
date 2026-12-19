@@ -2,6 +2,8 @@
 
 **Entrega 11 acumulativa** · 524 prácticas · 10 propuestas de CV · 29 negocios simulados · 22 casos con cifras públicas
 
+**[59 cuadernos Jupyter](cuadernos/README.md)** · Abre [RT-002](cuadernos/RT-002.ipynb) para empezar con pandas o [RT-158](cuadernos/RT-158.ipynb) para practicar PySpark. Extrae el ZIP completo para que se carguen los datos y los controles. Los cuadernos conservan los ID de las prácticas existentes.
+
 [Entrega 11](guia/ENTREGA_11.md) · [Azure para analistas](azure/11/README.md) · [Ingeniería y arquitectura](guia/INGENIERIA_Y_ARQUITECTURA.md) · [108 casos de estudio](guia/CASOS.md) · [Conservar mi progreso](guia/EMPIEZA.md)
 
 **50 actividades nuevas.** Sigue [cuatro archivos de devoluciones](practicas/RT-232.md) hasta un [informe con control de publicación](practicas/MP-040.md), [elige dos rutas de recuperación](practicas/MP-042.md) o [decide si ampliarías un descuento](practicas/CN-104.md).

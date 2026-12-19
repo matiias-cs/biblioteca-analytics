@@ -1,0 +1,174 @@
+# Jupyter · 59 cuadernos de práctica
+
+En esta edición de la entrega 11 encontrarás **44 retos, 12 miniproyectos y 3 simulaciones**. Son las mismas actividades de la biblioteca con un espacio para resolverlas. Conservan sus identificadores, reglas y soluciones de referencia.
+
+Elige [RT-002](RT-002.ipynb) para auditar el cobro de una plataforma de audio, [RT-086](RT-086.ipynb) si prefieres empezar con orientación o [SE-003](SE-003.ipynb) si tienes una hora y te apetece resolver un incidente. Para PySpark empieza por [RT-158](RT-158.ipynb).
+
+## Abre tu primera práctica
+
+1. Extrae **todo el ZIP** en una carpeta nueva. Abre la carpeta que contiene `INICIO.html`, `datos` y `cuadernos`. Conserva esos elementos juntos.
+2. En VS Code, con las extensiones Python y Jupyter, abre un archivo `.ipynb` de esta carpeta y selecciona el kernel de tu entorno de Python. En JupyterLab, abre ese mismo archivo desde el explorador de la izquierda.
+3. Ejecuta las celdas de preparación con **Mayús + Enter**. Verás una muestra de cada tabla. Escribe tu análisis en las celdas vacías. Para editar un texto, haz doble clic en su celda y pulsa Mayús + Enter al terminar.
+4. Guarda tu copia con otro nombre dentro de `cuadernos`. Antes de dar por cerrado el caso, reinicia el kernel y ejecuta todo desde el principio.
+
+### Si aún tienes que preparar Python
+
+En una terminal con tu entorno de Python activo, instala las dependencias una sola vez. Elige ese mismo entorno como kernel. Los cuadernos de pandas utilizan pandas y, en las simulaciones estadísticas, NumPy. Matplotlib queda disponible para tus gráficos.
+
+```bash
+python -m pip install jupyterlab pandas numpy matplotlib
+```
+
+Para usar JupyterLab, ejecuta `python -m jupyterlab` desde la carpeta de la biblioteca. Si ya trabajas en VS Code puedes instalar `ipykernel` en lugar de `jupyterlab`.
+
+**Solo para los seis cuadernos de PySpark** · Las pruebas locales se hicieron con Python 3.12 y PySpark 3.5.5. Necesitas además Java en el entorno. Revisa que `java -version` funcione en tu terminal y que `JAVA_HOME`, si lo tienes definido, apunte a esa instalación. Si usas un entorno con otra versión de Python, puedes crear uno aparte para estas prácticas.
+
+```bash
+python -m pip install pyspark==3.5.5
+```
+
+La sesión Spark se inicia en modo local. Para RT-240 se incluye una simulación con pandas que puedes resolver sin una cuenta de Azure. Los proyectos que combinan Python con Excel, Power BI o SQL conservan sus entregables en esas herramientas.
+
+## Elige cuánto apoyo necesitas
+
+- **Guiada** · Trabaja por etapas con una comprobación concreta en cada una.
+- **Semiguiada** · Ensaya una primera versión y comprueba cómo responde a un caso especial.
+- **Independiente** · Decide el método, construye tus pruebas y explica tus conclusiones.
+- **Exploratoria** · Escribe primero tu hipótesis y los criterios de comparación.
+- **Simulaciones** · Abre una ronda cada 20 minutos y registra tu decisión antes de consultar la siguiente.
+
+Las pistas son opcionales. El último apartado enlaza a la solución escrita y al código de referencia, que permanecen fuera del cuaderno.
+
+## Comprueba tus resultados
+
+Cada cuaderno tiene una pregunta numérica. En la celda de respuesta, reemplaza `None` por tu cálculo y ejecuta también la celda siguiente. Para un porcentaje, escribe por ejemplo `35.2` si obtuviste 35,2 %. El control admite también una coma decimal en un texto. Conserva el signo y la unidad solicitados.
+
+En 50 cuadernos puedes asignar a `resultado` un DataFrame de pandas o Spark con las columnas solicitadas. El orden de las filas es libre. El control compara nombres y orden de columnas, claves y valores. Si el índice contiene tu identificador, conviértelo en columna antes de validar. En Spark se recoge solo el resumen acotado. Exportar un CSV es opcional para la comprobación en el navegador.
+
+Los controles leen la referencia de `INICIO.html` en tu equipo. No guardan resultados en el índice. Marca tu avance en **Mi progreso** y guarda tus cuadernos por separado. Si cambias de versión, exporta antes las notas y estados a JSON y conserva tus archivos de trabajo.
+
+### Si algo no carga
+
+- **Falta un módulo** · Comprueba el intérprete del kernel con `import sys` y `print(sys.executable)`. Instala el paquete en ese entorno y reinicia el kernel.
+- **No encuentra los datos** · Abre la carpeta extraída completa. Si iniciaste Jupyter en otra ubicación, cambia `inicio` en la primera celda por la ruta de la carpeta que contiene `INICIO.html`. En Windows puedes usar `Path(r"C:\Estudio\biblioteca-analytics")`.
+- **No ves el desplegable de una pista o una ronda** · Haz doble clic en la celda Markdown para leer el texto y Mayús + Enter para volver a la vista normal.
+
+## Catálogo
+
+Los números de entrega indican cuándo se incorporó cada práctica. En el [índice local](../INICIO.html), el botón **59 cuadernos Jupyter** muestra esta selección y permite filtrar por tiempo y tipo. Los trabajos centrados en automatización, procesos por lotes y pruebas de rendimiento conservan su formato original.
+
+### Entrega 01
+
+| Práctica | Herramientas | Modalidad | Duración |
+|---|---|---|---|
+| [RT-002 · El reproductor con hipo](RT-002.ipynb) | Python | Independiente | 35 min |
+| [MP-002 · El pedido de reposición](MP-002.ipynb) | Python y Excel | Independiente | 2–3 h |
+
+### Entrega 02
+
+| Práctica | Herramientas | Modalidad | Duración |
+|---|---|---|---|
+| [RT-018 · El sensor se corrigió solo](RT-018.ipynb) | Python | Independiente | 45 min |
+| [RT-021 · Los errores que se compensan](RT-021.ipynb) | Python | Independiente | 45 min |
+| [RT-025 · ¿Volvió o compró dos butacas?](RT-025.ipynb) | Python | Independiente | 45 min |
+| [MP-005 · Auditoría de cobros por contrato](MP-005.ipynb) | SQL y Python | Independiente | 3–4 h |
+| [MP-006 · Un segundo pago no es un reintento](MP-006.ipynb) | Python y Power BI | Independiente | 2–3 h |
+| [SE-003 · El tablero de las nueve](SE-003.ipynb) | Python y comunicación | Semiguiada | 60 min |
+
+### Entrega 03
+
+| Práctica | Herramientas | Modalidad | Duración |
+|---|---|---|---|
+| [RT-042 · Dos camiones, una promesa](RT-042.ipynb) | Python | Semiguiada | 45 min |
+| [RT-046 · ¡Qué bueno verte otra vez!](RT-046.ipynb) | Python | Independiente | 40 min |
+| [RT-050 · Dos alarmas y un solo reloj](RT-050.ipynb) | Python | Semiguiada | 65 min |
+| [RT-058 · Apaga un sensor, ¿gana tiempo la fábrica?](RT-058.ipynb) | Python | Exploratoria | 70 min |
+| [MP-008 · El club de junio](MP-008.ipynb) | Python y Power BI | Independiente | 2–3 h |
+
+### Entrega 04
+
+| Práctica | Herramientas | Modalidad | Duración |
+|---|---|---|---|
+| [RT-067 · La semana más corta de la tienda](RT-067.ipynb) | Python | Semiguiada | 30 min |
+| [RT-071 · Cambió la rúbrica, ¿cambió la lista?](RT-071.ipynb) | Python | Independiente | 55 min |
+| [RT-075 · El hotel sin una fila por noche](RT-075.ipynb) | Python | Semiguiada | 60 min |
+| [RT-079 · El anuncio que conserva su crédito](RT-079.ipynb) | Python | Independiente | 60 min |
+| [RT-083 · Dos audiencias en el mismo bolsillo](RT-083.ipynb) | Python | Independiente | 40 min |
+| [RT-086 · Dos motivos para rechazar una fila](RT-086.ipynb) | Python | Guiada | 35 min |
+| [MP-013 · Una compra, dos versiones del éxito](MP-013.ipynb) | Python y Excel | Exploratoria | 2–3 h |
+| [SE-007 · La ceremonia de las cinco](SE-007.ipynb) | SQL o Python | Independiente | 60 min |
+
+### Entrega 05
+
+| Práctica | Herramientas | Modalidad | Duración |
+|---|---|---|---|
+| [RT-092 · Siete filas no siempre son siete paradas](RT-092.ipynb) | Python | Semiguiada | 40 min |
+| [RT-096 · El botón del descuento](RT-096.ipynb) | Python | Guiada | 35 min |
+| [RT-100 · ¿La alarma del 80 % sirve?](RT-100.ipynb) | Python | Independiente | 55 min |
+| [RT-104 · Quita una pareja y vuelve a mirar](RT-104.ipynb) | Python | Independiente | 50 min |
+
+### Entrega 06
+
+| Práctica | Herramientas | Modalidad | Duración |
+|---|---|---|---|
+| [RT-114 · Un amigo invita y otro recibe](RT-114.ipynb) | Python | Independiente | 45 min |
+| [RT-118 · El lunes que conocía el domingo](RT-118.ipynb) | Python | Semiguiada | 45 min |
+| [RT-126 · ¿Vale la pena pagar por un pronóstico?](RT-126.ipynb) | Python | Semiguiada | 50 min |
+| [MP-021 · Un método para cada familia](MP-021.ipynb) | Python y Excel | Independiente | 2–3 h |
+
+### Entrega 07
+
+| Práctica | Herramientas | Modalidad | Duración |
+|---|---|---|---|
+| [RT-142 · La cesta de seis títulos](RT-142.ipynb) | Python | Independiente | 45 min |
+| [RT-150 · La dupla que dejó de funcionar](RT-150.ipynb) | Python | Independiente | 55 min |
+| [RT-157 · El paquete devuelto a medias](RT-157.ipynb) | Python | Independiente | 35 min |
+| [RT-158 · Tu primer cierre en PySpark](RT-158.ipynb) | PySpark | Guiada | 50 min |
+| [MP-025 · Club de lectura con una sola vitrina](MP-025.ipynb) | Python y Excel | Exploratoria | 3–4 h |
+
+### Entrega 08
+
+| Práctica | Herramientas | Modalidad | Duración |
+|---|---|---|---|
+| [RT-162 · El robot que se necesitaba a sí mismo](RT-162.ipynb) | Python | Independiente | 55 min |
+| [RT-166 · Cambiar de opinión también cuenta](RT-166.ipynb) | Python | Independiente | 40 min |
+| [RT-170 · La fila que se detuvo en el encargo 59](RT-170.ipynb) | Python | Independiente | 50 min |
+| [RT-174 · El plan que deja un cable libre](RT-174.ipynb) | Python | Exploratoria | 65 min |
+| [RT-178 · La opinión de quienes guardaron silencio](RT-178.ipynb) | Python | Exploratoria | 40 min |
+| [RT-181 · Un voto por visita en Spark](RT-181.ipynb) | PySpark | Guiada | 45 min |
+| [RT-182 · Las salas envían su propio resumen](RT-182.ipynb) | PySpark | Semiguiada | 50 min |
+| [MP-029 · Una revisión del diseño a mitad del pedido](MP-029.ipynb) | Python | Independiente | 2–3 h |
+
+### Entrega 09
+
+| Práctica | Herramientas | Modalidad | Duración |
+|---|---|---|---|
+| [RT-201 · ¿Qué podría pasar solo por el sorteo?](RT-201.ipynb) | Python y estadística | Guiada | 60 min |
+| [RT-202 · El puente entre dos cierres](RT-202.ipynb) | Python | Independiente | 50 min |
+| [RT-206 · Dos listas que nunca se cruzan](RT-206.ipynb) | PySpark o SQL | Independiente | 50 min |
+| [MP-035 · Una auditoría con dos paradas](MP-035.ipynb) | Python y Excel | Independiente | 2–3 h |
+
+### Entrega 10
+
+| Práctica | Herramientas | Modalidad | Duración |
+|---|---|---|---|
+| [RT-208 · El lunes cambió la unidad](RT-208.ipynb) | Python | Guiada | 40 min |
+| [RT-220 · Una alerta que duró tres horas](RT-220.ipynb) | Python | Exploratoria | 50 min |
+| [RT-224 · El ramo recién llegado que debe salir primero](RT-224.ipynb) | Python | Exploratoria | 60 min |
+| [RT-227 · ¿Más reservas o más por reserva?](RT-227.ipynb) | Python | Independiente | 55 min |
+| [RT-228 · ¿Son siete filas o siete días?](RT-228.ipynb) | PySpark o SQL | Semiguiada | 55 min |
+| [MP-037 · Una noche más en la cámara](MP-037.ipynb) | Python | Independiente | 2–3 h |
+| [MP-039 · Un solo viaje de emergencia](MP-039.ipynb) | Python | Independiente | 2–3 h |
+| [SE-018 · Sesenta minutos antes de actualizar el informe](SE-018.ipynb) | SQL o Python | Independiente | 60 min |
+
+### Entrega 11
+
+| Práctica | Herramientas | Modalidad | Duración |
+|---|---|---|---|
+| [RT-240 · Dos copias a la vez, con qué precauciones](RT-240.ipynb) | Azure Data Factory con simulación local en Python | Exploratoria | 45 min |
+| [RT-242 · ¿Qué saldo mostraba cada cierre semanal?](RT-242.ipynb) | Python | Semiguiada | 55 min |
+| [RT-253 · La curva de aceptación en dos implementaciones](RT-253.ipynb) | PySpark o SQL | Semiguiada | 55 min |
+| [RT-255 · El mínimo de cero que ocultaba las pérdidas](RT-255.ipynb) | Python | Independiente | 50 min |
+| [MP-043 · ¿Repetimos la promoción?](MP-043.ipynb) | Python | Semiguiada | 2–3 h |
+
+[Volver a la biblioteca](../README.md) · [Guía de práctica](../guia/EMPIEZA.md)
