@@ -1,13 +1,16 @@
 # Casos de estudio
 
-**53 casos para practicar decisiones** · 7 con cifras públicas y 46 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
+**64 casos para practicar decisiones** · 10 con cifras públicas y 54 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
 
-## Siete casos con cifras públicas
+## Diez casos con cifras públicas
 
 Los datos proceden de las publicaciones enlazadas. Las preguntas y conversaciones son ejercicios creados para practicar. No describen encargos de esas empresas. Cada ficha incluye las cifras y un CSV pequeño. Puedes trabajar sin conexión.
 
 | Caso | Decisión de análisis | Datos y fuente |
 |---|---|---|
+| [CN-054 · La semana que faltaba](../practicas/CN-054.md) | ¿Cómo comparar períodos de distinta duración? | [costco.csv](../datos/publicos/costco.csv) · [Costco · Resultados del cuarto trimestre y año fiscal 2024, estado de operaciones](https://investor.costco.com/news/news-details/2024/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2024-Operating-Results/default.aspx) |
+| [CN-055 · Tres formas de entender el peso de AWS](../practicas/CN-055.md) | ¿El peso de AWS en el resultado y en su mejora coincide? | [amazon.csv](../datos/publicos/amazon.csv) · [Amazon · Información por segmentos de 2024 depositada en la SEC](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/R34.htm) |
+| [CN-056 · El millón que no cuadra](../practicas/CN-056.md) | ¿Qué hacer con un residual de redondeo? | [mcdonalds.csv](../datos/publicos/mcdonalds.csv) · [McDonald's · Informe anual 2024, Consolidated Statement of Income](https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/McD%20-%202024%20Annual%20Report%20to%20Shareholders.pdf) |
 | [CN-043 · Nintendo superó el plan y vendió menos](../practicas/CN-043.md) | ¿Se puede superar la previsión con ventas en descenso? | [nintendo.csv](../datos/publicos/nintendo.csv) · [Nintendo · Proyección de agosto de 2023, página 8](https://www.nintendo.co.jp/ir/pdf/2023/230803_2e.pdf#page=8) · [Nintendo · Cierre presentado en mayo de 2024, página 8](https://www.nintendo.co.jp/ir/pdf/2024/240507_3e.pdf#page=8) |
 | [CN-044 · Mercado Libre y dos formas de liderar](../practicas/CN-044.md) | ¿Qué segmento aporta más al crecimiento? | [mercadolibre.csv](../datos/publicos/mercadolibre.csv) · [MercadoLibre · Formulario 10-K de 2025, página 43, SEC](https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/meli-20251231.htm) |
 | [CN-045 · Spotify y los cinco puntos básicos perdidos](../practicas/CN-045.md) | ¿Los puntos básicos justifican una corrección? | [spotify.csv](../datos/publicos/spotify.csv) · [Spotify · Resultados del cuarto trimestre de 2024](https://newsroom.spotify.com/2025-02-04/spotify-reports-fourth-quarter-2024-earnings/) · [Spotify · Resultados del cuarto trimestre de 2023](https://newsroom.spotify.com/2024-02-06/spotify-reports-fourth-quarter-2023-earnings/) |
@@ -20,9 +23,9 @@ Los datos proceden de las publicaciones enlazadas. Las preguntas y conversacione
 
 | Momento | Pregunta que debes poder responder | Práctica sugerida |
 |---|---|---|
-| Entender el negocio | ¿Quién decide, qué puede cambiar y qué límites tiene? | [CN-035](../practicas/CN-035.md) · [CN-036](../practicas/CN-036.md) |
-| Contrastar explicaciones | ¿Qué comparación es justa y qué evidencia contradice mi hipótesis? | [CN-032](../practicas/CN-032.md) · [CN-038](../practicas/CN-038.md) · [CN-042](../practicas/CN-042.md) |
-| Comunicar y decidir | ¿Qué recomiendo, qué riesgo acepto y cuándo cambiaría de opinión? | [CN-033](../practicas/CN-033.md) · [CN-037](../practicas/CN-037.md) · [CN-041](../practicas/CN-041.md) |
+| Entender el negocio | ¿Quién decide, qué puede cambiar y qué límites tiene? | [CN-035](../practicas/CN-035.md) · [CN-036](../practicas/CN-036.md) · [CN-057](../practicas/CN-057.md) |
+| Contrastar explicaciones | ¿Qué comparación es justa y qué evidencia contradice mi hipótesis? | [CN-032](../practicas/CN-032.md) · [CN-038](../practicas/CN-038.md) · [CN-042](../practicas/CN-042.md) · [CN-054](../practicas/CN-054.md) |
+| Comunicar y decidir | ¿Qué recomiendo, qué riesgo acepto y cuándo cambiaría de opinión? | [CN-033](../practicas/CN-033.md) · [CN-037](../practicas/CN-037.md) · [CN-041](../practicas/CN-041.md) · [CN-063](../practicas/CN-063.md) |
 
 ## Tu primera sesión de 45 minutos
 
@@ -47,10 +50,18 @@ Asigna hasta dos puntos por fila. Usa cero si el elemento falta, uno si es parci
 
 Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a puntuarla. La comprobación de la cifra no califica la calidad del argumento.
 
-## 46 casos simulados
+## 54 casos simulados
 
 | Actividad | Herramienta o área | Modalidad | Tiempo |
 |---|---|---|---:|
+| [CN-057 · Una sola corrección antes del viernes](../practicas/CN-057.md) | Herramienta libre | Independiente | 45 min |
+| [CN-058 · ¿Quién paga el embalaje?](../practicas/CN-058.md) | Herramienta libre | Semiguiada | 45 min |
+| [CN-059 · ¿Alcanza una sola llamada?](../practicas/CN-059.md) | Herramienta libre | Exploratoria | 35 min |
+| [CN-060 · La segunda pareja más frecuente](../practicas/CN-060.md) | Herramienta libre | Independiente | 40 min |
+| [CN-061 · El límite de 80 comprobantes](../practicas/CN-061.md) | Herramienta libre | Independiente | 45 min |
+| [CN-062 · La editorial que quiere cobrar por cada par](../practicas/CN-062.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-063 · El informe de una sola cuenta](../practicas/CN-063.md) | Herramienta libre | Semiguiada | 30 min |
+| [CN-064 · El pedido de reposición de Mareas](../practicas/CN-064.md) | Herramienta libre | Independiente | 40 min |
 | [CN-046 · ¿Qué pase merece otra campaña?](../practicas/CN-046.md) | Herramienta libre | Exploratoria | 45 min |
 | [CN-047 · Cuando llega la feria, cambia el ganador](../practicas/CN-047.md) | Herramienta libre | Independiente | 50 min |
 | [CN-048 · El pase que parece crear dinero](../practicas/CN-048.md) | Herramienta libre | Independiente | 40 min |
@@ -99,4 +110,4 @@ Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a
 | [CN-002 · Una sola camioneta](../practicas/CN-002.md) | Excel o Python | Exploratoria | 45 min |
 
 
-[Entrega 06](ENTREGA_06.md) · [Guía de práctica](EMPIEZA.md) · [Índice general](../README.md)
+[Entrega 07](ENTREGA_07.md) · [Guía de práctica](EMPIEZA.md) · [Índice general](../README.md)

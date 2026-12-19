@@ -1,8 +1,8 @@
 # Diccionario de datos
 
-Los 19 negocios simulados tienen 90 804 filas en 36 tablas. Los siete casos con cifras públicas incluyen sus quince filas de datos históricos en archivos aparte, en `datos/publicos`. Sus preguntas son ficticias. Los CSV simulados están organizados en seis grupos y usan coma como separador, UTF-8, fechas AAAA-MM-DD e importes enteros en soles o, en Vector, en céntimos. Cada caso es independiente. No unas clientes, artículos ni canales de empresas diferentes por coincidencia de nombres.
+Los 21 negocios simulados tienen 103 561 filas en 42 tablas. Los diez casos con cifras públicas incluyen sus 27 filas de datos históricos en archivos aparte, en `datos/publicos`. Sus preguntas son ficticias. Los CSV simulados están organizados en siete grupos y usan coma como separador, UTF-8, fechas AAAA-MM-DD e importes enteros en soles o, en Vector y Voltio, en céntimos. Cada caso es independiente. No unas clientes, artículos ni canales de empresas diferentes por coincidencia de nombres.
 
-Los primeros ocho CSV están en `datos/csv`. El primer bloque operativo cubre de enero a marzo de 2026. Los seis CSV de Nébula, Pedal y Vector están en `datos/csv_02` y cubren períodos entre abril y mayo. Los seis CSV de Lumen, Andén y Forja están en `datos/csv_03`. Incluyen cierres entre junio y septiembre y recepciones posteriores en octubre para practicar cortes históricos. En `datos/csv_04` están los siete CSV de Mirador, Chispa y Nexo. Estos casos analizan noviembre de 2026. Hay estancias que cruzan los límites del mes. El experimento de Tinta se entrega como un corte independiente con siete días completos por usuario. En `datos/csv_05` están las cuatro tablas de Senda y Lumbre con observaciones entre septiembre y noviembre de 2026. En `datos/csv_06` se encuentran los cinco CSV de Acorde y Órbita. Usan minutos desde la apertura y semanas numeradas, respectivamente. Al importar en Excel o Power BI, revisa que las fechas sean fechas y los minutos sean números. Los campos vacíos representan valores ausentes.
+Los primeros ocho CSV están en `datos/csv`. El primer bloque operativo cubre de enero a marzo de 2026. Los seis CSV de Nébula, Pedal y Vector están en `datos/csv_02` y cubren períodos entre abril y mayo. Los seis CSV de Lumen, Andén y Forja están en `datos/csv_03`. Incluyen cierres entre junio y septiembre y recepciones posteriores en octubre para practicar cortes históricos. En `datos/csv_04` están los siete CSV de Mirador, Chispa y Nexo. Estos casos analizan noviembre de 2026. Hay estancias que cruzan los límites del mes. El experimento de Tinta se entrega como un corte independiente con siete días completos por usuario. En `datos/csv_05` están las cuatro tablas de Senda y Lumbre con observaciones entre septiembre y noviembre de 2026. En `datos/csv_06` se encuentran los cinco CSV de Acorde y Órbita. Usan minutos desde la apertura y semanas numeradas, respectivamente. En `datos/csv_07` están los seis CSV de Voltio y Lomo Azul, con días y semanas numerados. Al importar en Excel o Power BI, revisa que las fechas sean fechas y los minutos sean números. Los campos vacíos representan valores ausentes.
 
 ## Marea
 
@@ -306,6 +306,72 @@ Datos redondeados de los comunicados trimestrales. Los ingresos, originalmente e
 | 4T de 2024 | 4 200 | 32,2 % |
 
 Un punto porcentual equivale a 100 puntos básicos. Beneficio bruto estimado = ingresos × margen bruto en forma decimal.
+
+Las cifras proceden de las fuentes indicadas en la ficha. El encargo y la conversación de trabajo son ficticios. Puedes resolverlo sin internet. En el CSV los decimales llevan punto. Conserva toda la precisión en los cálculos y redondea al presentar.
+
+## Voltio
+
+[recargas.csv](csv_07/recargas.csv) (4 069 filas) · [vigencias.csv](csv_07/vigencias.csv) (631 filas) · [planes.csv](csv_07/planes.csv) (3 filas)
+
+Voltio opera cuatro puntos de recarga eléctrica. El archivo `recargas` registra una fila por sesión, con su socio, día (1 a 60), punto, energía en kWh y cobro en céntimos de sol. Puede haber varias sesiones de un mismo socio el mismo día. Los identificadores distinguen sesiones y no representan horas.
+
+- `vigencias` indica qué plan tenía cada socio. Una versión se identifica por `id_socio` y `dia_inicio`. Rige desde el inicio del primer día **hasta antes** de `dia_fin`. El valor 61 cubre el día 60. Hay 300 socios, con identificadores del 1 al 300. Cada socio debe tener exactamente un plan cada día. Llamamos día de cambio al primer día de una versión que comienza después del 1.
+- En `planes` las tarifas por nivel son constantes. Importe correcto por sesión = `fijo_cent + kwh × kwh_cent`. El fijo se aplica incluso en una segunda sesión del día. No hay otros cargos. Todas las columnas monetarias y los resultados se expresan en céntimos salvo indicación. S/ 1 equivale a 100 céntimos.
+- Diferencia = cobrado menos correcto. Un error es una sesión con diferencia distinta de cero. Exceso = parte positiva de la diferencia. Defecto = magnitud de la parte negativa. Calcula ambos antes de agrupar. La tasa de error divide sesiones con error entre sesiones. Deja vacía una tasa sin base.
+- Los archivos vienen desordenados. En ejercicios con alteraciones usa una copia temporal y parte siempre de los originales.
+
+## Lomo Azul
+
+[cestas.csv](csv_07/cestas.csv) (2 400 filas) · [detalle.csv](csv_07/detalle.csv) (5 642 filas) · [libros.csv](csv_07/libros.csv) (12 filas)
+
+Lomo Azul es una librería ficticia. `cestas` incluye todas las compras de 12 semanas por canal. Cada fila de `detalle` se identifica por cesta y posición. Un título puede ocupar varias posiciones y una posición puede contener varios ejemplares. `libros` contiene precios y costos unitarios en soles. El código `Bambu` aparece sin tilde.
+
+- Cada unidad devuelta revierte su precio y su costo en la semana de compra. Los retornos ya están cerrados. Suma `unidades − devueltas` por cesta y libro. El libro está presente si conserva al menos una unidad. Una cesta es válida si conserva algún libro. En ventas y margen las cestas vacías aportan cero. Margen = unidades netas × (precio − costo), antes de cualquier promoción hipotética.
+- Un par A y B requiere dos títulos distintos. Cuenta una vez por cesta, sin importar copias ni orden. Representa el par con el identificador menor primero. Para una recomendación sí importa la dirección. De forma predeterminada usa las cestas válidas del segmento estudiado, incluidas las de un solo título.
+- Para N cestas válidas, A y B representan las cantidades de cestas con cada título y J las que tienen ambos. **Soporte** = J/N. **Confianza de A hacia B** = J/A. **Afinidad (lift)** = (J/A) / (B/N). Un valor de 1 indica que B aparece con la misma frecuencia entre quienes llevan A y en la base. Una asociación no demuestra que recomendar provoque compras adicionales. Si falta denominador, deja el indicador vacío.
+
+## Costco
+
+[costco.csv](publicos/costco.csv) · [Costco · Resultados del cuarto trimestre y año fiscal 2024, estado de operaciones](https://investor.costco.com/news/news-details/2024/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2024-Operating-Results/default.aspx)
+
+Ventas netas en millones de dólares estadounidenses. Los ejercicios fiscales terminaron el 3 de septiembre de 2023 y el 1 de septiembre de 2024. El cuarto trimestre ya forma parte del total anual.
+
+| Período fiscal | Semanas | Ventas netas |
+|---|---:|---:|
+| T4 2023 | 17 | 77 430 |
+| T4 2024 | 16 | 78 185 |
+| Año 2023 | 53 | 237 710 |
+| Año 2024 | 52 | 249 625 |
+
+Las cifras proceden de las fuentes indicadas en la ficha. El encargo y la conversación de trabajo son ficticios. Puedes resolverlo sin internet. En el CSV los decimales llevan punto. Conserva toda la precisión en los cálculos y redondea al presentar.
+
+## Amazon
+
+[amazon.csv](publicos/amazon.csv) · [Amazon · Información por segmentos de 2024 depositada en la SEC](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/R34.htm)
+
+Cifras de los ejercicios terminados el 31 de diciembre en millones de USD. Operativo significa resultado operativo. La fila consolidada permite comprobar la suma de los tres segmentos.
+
+| Segmento | Ventas netas 2024 | Operativo 2023 | Operativo 2024 |
+|---|---:|---:|---:|
+| Norteamérica | 387 497 | 14 877 | 24 967 |
+| Internacional | 142 906 | −2 656 | 3 792 |
+| AWS | 107 556 | 24 631 | 39 834 |
+| Consolidado | 637 959 | 36 852 | 68 593 |
+
+Las cifras proceden de las fuentes indicadas en la ficha. El encargo y la conversación de trabajo son ficticios. Puedes resolverlo sin internet. En el CSV los decimales llevan punto. Conserva toda la precisión en los cálculos y redondea al presentar.
+
+## McDonald's
+
+[mcdonalds.csv](publicos/mcdonalds.csv) · [McDonald's · Informe anual 2024, Consolidated Statement of Income](https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/McD%20-%202024%20Annual%20Report%20to%20Shareholders.pdf)
+
+Ingresos consolidados publicados en millones de USD, ejercicios terminados el 31 de diciembre. La primera fila contiene los ingresos que la empresa reconoce por franquicias. Las ventas que los franquiciados cobran a sus clientes quedan fuera de esa fila. Los importes se publican redondeados en millones.
+
+| Rubro | 2023 | 2024 |
+|---|---:|---:|
+| Franquicias | 15 437 | 15 715 |
+| Restaurantes propios | 9 742 | 9 782 |
+| Otros | 316 | 423 |
+| Total publicado | 25 494 | 25 920 |
 
 Las cifras proceden de las fuentes indicadas en la ficha. El encargo y la conversación de trabajo son ficticios. Puedes resolverlo sin internet. En el CSV los decimales llevan punto. Conserva toda la precisión en los cálculos y redondea al presentar.
 

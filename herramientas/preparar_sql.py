@@ -19,6 +19,9 @@ pk.update(pulseras='id_pulsera', movimientos='id_mov', equipos='id_equipo',
           solicitudes='id_equipo, sede, semana',
           pronosticos='id_equipo, sede, semana, metodo, desfase')
 cadenas.update(['pase','rubro','familia','metodo'])
+pk.update(planes='nivel', vigencias='id_socio, dia_inicio', recargas='id_sesion',
+          libros='id_libro', cestas='id_cesta', detalle='id_cesta, posicion')
+cadenas.update(['nivel', 'punto'])
 def valor(c,s):
     if s=='': return 'NULL'
     if c in cadenas|fechas:
@@ -58,3 +61,4 @@ if __name__=='__main__':
         escribir(motor,base/'datos'/('carga_04_'+motor+'.sql'),'csv_04')
         escribir(motor,base/'datos'/('carga_05_'+motor+'.sql'),'csv_05')
         escribir(motor,base/'datos'/('carga_06_'+motor+'.sql'),'csv_06')
+        escribir(motor,base/'datos'/('carga_07_'+motor+'.sql'),'csv_07')
