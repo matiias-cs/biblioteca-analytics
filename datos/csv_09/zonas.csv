@@ -1,0 +1,16 @@
+id_version,id_local,inicia,fin_excl,zona
+6,3,1,31,Norte
+5,2,23,31,Centro
+3,2,1,11,Sur
+11,6,1,31,Norte
+14,8,26,31,Norte
+9,5,1,15,Sur
+2,1,16,31,Sur
+1,1,1,16,Centro
+12,7,1,31,Centro
+15,9,1,31,Norte
+7,4,1,18,Centro
+10,5,15,31,Norte
+8,4,18,31,Sur
+4,2,11,23,Norte
+13,8,1,26,Sur

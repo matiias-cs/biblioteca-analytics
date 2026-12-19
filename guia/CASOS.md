@@ -1,13 +1,16 @@
 # Casos de estudio
 
-**75 casos para practicar decisiones** · 13 con cifras públicas y 62 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
+**86 casos para practicar decisiones** · 16 con cifras públicas y 70 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
 
-## Trece casos con cifras públicas
+## 16 casos con cifras públicas
 
 Los datos proceden de las publicaciones enlazadas. Las preguntas y conversaciones son ejercicios creados para practicar. No describen encargos de las organizaciones citadas. Cada ficha incluye las cifras y un CSV pequeño. Puedes trabajar sin conexión.
 
 | Caso | Decisión de análisis | Datos y fuente |
 |---|---|---|
+| [CN-076 · Una temporada con menos visitantes extranjeros](../practicas/CN-076.md) | ¿Cuánta demanda nacional compensaría una caída del turismo extranjero? | [machupicchu.csv](../datos/publicos/machupicchu.csv) · [Dirección Desconcentrada de Cultura de Cusco · Diagnóstico del Plan Maestro, gráfico de visitantes 2015 a 2024, página 95](https://www.culturacusco.gob.pe/wp-content/uploads/2026/06/Diagnostico-Estrategico-Final-PLAN-MAESTRO-DEL-SHM-PANM-2026-AL-2031.pdf#page=95) |
+| [CN-077 · La frontera del presupuesto de distribución](../practicas/CN-077.md) | ¿Cuál es el presupuesto compatible con el margen mínimo? | [lego.csv](../datos/publicos/lego.csv) · [The LEGO Group · Informe anual 2024, estado de resultados, página 20](https://www.lego.com/cdn/cs/aboutus/assets/blt1cdf90a38318ef56/the_LEGO_Group_Annual_Report_2024.pdf#page=20) |
+| [CN-078 · El margen que resistiría una caída de Servicios](../practicas/CN-078.md) | ¿Cuánto margen podría perder Servicios sin tocar el piso? | [apple.csv](../datos/publicos/apple.csv) · [Apple · Formulario 10-K del ejercicio 2024, estado consolidado de operaciones en la SEC](https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm) |
 | [CN-065 · ¿Volvimos al nivel de 2019?](../practicas/CN-065.md) | ¿Se ha recuperado el nivel de 2019? | [machupicchu.csv](../datos/publicos/machupicchu.csv) · [Dirección Desconcentrada de Cultura de Cusco · Diagnóstico del Plan Maestro, gráfico de visitantes 2015 a 2024, página 95](https://www.culturacusco.gob.pe/wp-content/uploads/2026/06/Diagnostico-Estrategico-Final-PLAN-MAESTRO-DEL-SHM-PANM-2026-AL-2031.pdf#page=95) |
 | [CN-066 · Más resultado por año, menos por corona](../practicas/CN-066.md) | ¿Cómo cambian el resultado y el margen por corona? | [lego.csv](../datos/publicos/lego.csv) · [The LEGO Group · Informe anual 2024, estado de resultados, página 20](https://www.lego.com/cdn/cs/aboutus/assets/blt1cdf90a38318ef56/the_LEGO_Group_Annual_Report_2024.pdf#page=20) |
 | [CN-067 · ¿Cuánto explica la mezcla de Servicios?](../practicas/CN-067.md) | ¿Cuánto del aumento se debe a la mezcla de ventas? | [apple.csv](../datos/publicos/apple.csv) · [Apple · Formulario 10-K del ejercicio 2024, estado consolidado de operaciones en la SEC](https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm) |
@@ -21,6 +24,8 @@ Los datos proceden de las publicaciones enlazadas. Las preguntas y conversacione
 | [CN-032 · Duolingo y la promesa de que vuelven](../practicas/CN-032.md) | ¿Cómo distinguir uso frecuente y retención? | [duolingo.csv](../datos/publicos/duolingo.csv) · [Duolingo · Carta del cuarto trimestre de 2024, métricas operativas en la SEC](https://www.sec.gov/Archives/edgar/data/1562088/000156208825000039/q4fy24duolingo12-31x24shar.htm) |
 | [CN-033 · Airbnb y los dos motores del crecimiento](../practicas/CN-033.md) | ¿Cómo separar volumen y valor por unidad? | [airbnb.csv](../datos/publicos/airbnb.csv) · [Airbnb · Resultados de 2024, tabla anual de indicadores operativos en la SEC](https://www.sec.gov/Archives/edgar/data/1559720/000119312525026054/d915198dex991.htm) |
 | [CN-034 · Delta y los dos 84 %](../practicas/CN-034.md) | ¿Qué ocultan dos porcentajes redondeados? | [delta.csv](../datos/publicos/delta.csv) · [Delta Air Lines · Resultados del trimestre de diciembre de 2024, estadísticas operativas](https://ir.delta.com/news/news-details/2025/Delta-Air-Lines-Announces-December-Quarter-and-Full-Year-2024-Financial-Results/default.aspx) |
+
+Los casos CN-076 a CN-078 plantean situaciones hipotéticas distintas sobre los mismos tres extractos de CN-065 a CN-067. En total hay 13 extractos públicos.
 
 ## Tres momentos para practicar tu formación analítica
 
@@ -53,10 +58,18 @@ Asigna hasta dos puntos por fila. Usa cero si el elemento falta, uno si es parci
 
 Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a puntuarla. La comprobación de la cifra no califica la calidad del argumento.
 
-## 62 casos simulados
+## 70 casos simulados
 
 | Actividad | Herramienta o área | Modalidad | Tiempo |
 |---|---|---|---:|
+| [CN-079 · Un premio por territorios](../practicas/CN-079.md) | Herramienta libre | Independiente | 40 min |
+| [CN-080 · ¿Se paga la nueva comisión de la app?](../practicas/CN-080.md) | Herramienta libre | Semiguiada | 35 min |
+| [CN-081 · Contar devoluciones o recuperar dinero](../practicas/CN-081.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-082 · El puesto que cierra una hora antes](../practicas/CN-082.md) | Herramienta libre | Independiente | 40 min |
+| [CN-083 · La pista gratis y los minutos imposibles](../practicas/CN-083.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-084 · La propuesta que solo funciona en la cuarta semana](../practicas/CN-084.md) | Herramienta libre | Independiente | 40 min |
+| [CN-085 · Los saldos que no se pueden vender dos veces](../practicas/CN-085.md) | Herramienta libre | Semiguiada | 45 min |
+| [CN-086 · El piloto de Faro pide otra oportunidad](../practicas/CN-086.md) | Herramienta libre | Exploratoria | 45 min |
 | [CN-068 · El anticipo llega con retraso](../practicas/CN-068.md) | Herramienta libre | Independiente | 45 min |
 | [CN-069 · Una sola sala para el nuevo cartel](../practicas/CN-069.md) | Herramienta libre | Exploratoria | 40 min |
 | [CN-070 · La orden que incluyó las anulaciones](../practicas/CN-070.md) | Herramienta libre | Semiguiada | 40 min |

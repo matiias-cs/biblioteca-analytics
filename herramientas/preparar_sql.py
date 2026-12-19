@@ -25,6 +25,9 @@ cadenas.update(['nivel', 'punto'])
 pk.update(articulos='id_item', montaje='padre, hijo', encargos='id_encargo',
           visitas='id_visita', opiniones='id_opinion')
 cadenas.update(['clase', 'fase', 'sala'])
+pk.update(lavados='id_ticket', cambios='id_fila', zonas='id_version',
+          partidas='id_grupo', regresos='id_reserva')
+cadenas.update(['op', 'oferta'])
 def valor(c,s):
     if s=='': return 'NULL'
     if c in cadenas|fechas:
@@ -66,3 +69,4 @@ if __name__=='__main__':
         escribir(motor,base/'datos'/('carga_06_'+motor+'.sql'),'csv_06')
         escribir(motor,base/'datos'/('carga_07_'+motor+'.sql'),'csv_07')
         escribir(motor,base/'datos'/('carga_08_'+motor+'.sql'),'csv_08')
+        escribir(motor,base/'datos'/('carga_09_'+motor+'.sql'),'csv_09')
