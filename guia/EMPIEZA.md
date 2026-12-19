@@ -1,0 +1,67 @@
+# Guía de práctica
+
+## Empieza por donde te dé curiosidad
+
+Si tienes **40 minutos**, prueba RT-001. Si solo tienes **20 minutos**, prueba RA-001 sin instalar nada. Para practicar en Excel, empieza por RT-003. Las duraciones son orientativas y excluyen la preparación del entorno.
+
+1. **Lee el encargo y las reglas del negocio.** Antes de abrir la herramienta, define la decisión, la unidad de cada fila y el denominador.
+2. **Haz un intento propio.** Si te atascas, abre la pista. Guarda una versión de tu trabajo antes de ver la solución.
+3. **Comprueba el resultado.** En los retos con verificación numérica escribe la cifra sin separadores de miles. En tasas usa, por ejemplo, 12,50 para 12,50 %. Revisa también los casos límite.
+4. **Enséñalo en un minuto.** Explica qué harías, qué evidencia tienes y qué no puedes asegurar. En una segunda sesión cambia un supuesto y vuelve a probar.
+
+Las fichas **guiadas** traen una secuencia. Las **semiguiadas** aportan restricciones y dejan decisiones técnicas. Las **independientes** indican el resultado esperado. Las **exploratorias** te dejan elegir la pregunta de análisis. Las etiquetas **Subir de nivel** y **Habilidad nueva** avisan cuando toca ampliar lo que ya manejas.
+
+## Preparación
+
+[carga_postgresql.sql](../datos/carga_postgresql.sql) · [carga_sqlserver.sql](../datos/carga_sqlserver.sql)
+
+### SQL Server o PostgreSQL
+
+Usa una **base nueva y vacía de práctica**. Abre el archivo de carga del motor que prefieras en tu editor SQL, comprueba la base de destino y ejecútalo completo una vez. La última consulta devuelve los conteos de las ocho tablas. Los nombres llevan `lab_` al inicio. Por ejemplo, `pedidos.csv` se consulta con `SELECT COUNT(*) FROM lab_pedidos;` y devuelve 2 977.
+
+La carga no requiere rutas locales ni permisos para copiar archivos masivos. No elimina tablas. Si ya las cargaste, vuelve a consultarlas. Si necesitas reiniciar, usa otra base de prueba vacía. Para RT-009 se incluye una preparación adicional por motor. Usa una sesión nueva y lee las líneas de limpieza.
+
+### Python
+
+Usa Python 3.10 o posterior. Los ejemplos de solución se probaron con Python 3.12 y pandas 2.2.3. Si ya tienes pandas, puedes empezar directamente. En caso contrario, prepara tu entorno con `python -m pip install pandas` cuando tengas conexión.
+
+Desde la carpeta que contiene INICIO.html, un archivo de práctica puede empezar así.
+
+```python
+from pathlib import Path
+import pandas as pd
+
+ruta = Path("datos") / "csv"
+datos = pd.read_csv(ruta / "eventos.csv", parse_dates=["fecha"])
+print(datos.head())
+```
+
+Puedes comprobar los CSV originales con `python herramientas/verificar_datos.py`. Para ejecutar una solución de Python conserva el archivo en su carpeta original, por ejemplo con §python soluciones/codigo/RT-002.py§. El generador opcional crea otra carpeta con `python herramientas/generar_datos.py datos_nuevos`. Los ejercicios usan los CSV ya incluidos. No hace falta ejecutar el generador.
+
+### Excel y Power BI
+
+Importa desde Texto/CSV. Para los retos de Excel con Rayo, llama `Envios` a la tabla y conserva los encabezados originales. Las fórmulas de Excel están en español y usan punto y coma. En Excel en inglés, las funciones SI, Y, ESNUMERO, SUMA, CONTAR.SI y CONTAR.SI.CONJUNTO se llaman IF, AND, ISNUMBER, SUM, COUNTIF y COUNTIFS. Adapta el separador regional si procede.
+
+En Power BI usa el nombre del archivo sin extensión para cada tabla. Escribe cada medida DAX por separado, con los separadores que utilice tu instalación. Los retos de Power BI, Excel y las herramientas opcionales incluyen soluciones de referencia para que construyas y pruebes tus propios archivos.
+
+### Herramientas opcionales
+
+Puedes leer las tres prácticas y resolverlas en papel. Para ejecutarlas necesitas acceso a Power Automate, Power Apps o BigQuery. Los proyectos de Azure y Databricks requieren acceso a esos entornos para completar la parte en nube. Usa datos ficticios, revisa el costo de los recursos antes de crearlos y nunca incluyas contraseñas, claves ni tokens en el repositorio.
+
+## Cómo revisar tu trabajo
+
+Puntúate de 0 a 2 en cada fila. Da 0 si falta evidencia, 1 si está incompleta y 2 si otra persona podría comprobarla.
+
+| Criterio | Evidencia para obtener 2 puntos |
+|---|---|
+| Definición | Explicaste unidad, período, exclusiones y denominador. |
+| Exactitud | Verificaste un total por otra vía o construiste un contraejemplo válido. |
+| Repetibilidad | Otra persona puede reconstruir el resultado o seguir tu argumento con los datos citados. |
+| Eficiencia y criterio | Comparaste alternativas, mediste el costo si correspondía o explicaste una limitación. |
+| Comunicación | Tu conclusión responde a la decisión y expresa qué cambiaría tu postura. |
+
+Con 8 de 10 y exactitud completa, intenta una variante sin ayuda. Con menos, repite la parte que falló. Esta escala orienta la práctica. En una entrevista también cuenta que respetes el tiempo y te adaptes al interlocutor.
+
+**Repetición sugerida.** A los dos días, vuelve a resolver sin consultar tus notas. Una semana después, cambia una restricción. Un mes después, intenta defender otra decisión con datos. Si tu conclusión cambia, anota por qué.
+
+[Plantilla de trabajo](MI_INTENTO.md) · [Volver al índice](../README.md)

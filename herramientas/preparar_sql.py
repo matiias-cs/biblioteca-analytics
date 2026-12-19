@@ -1,0 +1,41 @@
+"""Convierte los CSV de práctica a INSERTs sin rutas absolutas ni permisos para BULK."""
+import csv
+from pathlib import Path
+base=Path(__file__).resolve().parents[1]
+pk={'pedidos':'id_pedido','lineas':'id_pedido, linea','envios':'id_envio','altas':'id_usuario','inventario':'fecha, sede, sku','prueba':'usuario'}
+fechas={'fecha','fecha_alta','carga','apertura'}
+cadenas={'sede','sku','canal','estado','categoria','zona','turno','operador','fuente','tipo','prioridad','variante','dispositivo'}
+def valor(c,s):
+    if s=='': return 'NULL'
+    if c in cadenas|fechas:
+        return "'"+s.replace("'","''")+"'"
+    return str(int(s))
+
+def escribir(motor,ruta):
+    ms=motor=='sqlserver'
+    with ruta.open('w',encoding='utf-8') as f:
+        f.write('-- Ejecutar UNA vez en una base de practica nueva. Sin DROP ni TRUNCATE.\n')
+        f.write('SET XACT_ABORT ON;\nBEGIN TRANSACTION;\n' if ms else 'BEGIN;\n')
+        if not ms: f.write("SET LOCAL datestyle = 'ISO, YMD';\n")
+        for arch in sorted((base/'datos/csv').glob('*.csv')):
+            tabla=arch.stem
+            with arch.open(encoding='utf-8-sig') as entrada:
+                lector=csv.reader(entrada)
+                nombres=next(lector)
+                cuerpo=list(lector)
+            columnas=[]
+            for c in nombres:
+                tp='DATE' if c in fechas else ('VARCHAR(24)' if c in cadenas else 'INT')
+                columnas.append(c+' '+tp+(' NULL' if c in ['real_min','espera_min'] else ' NOT NULL'))
+            if tabla in pk:
+                columnas.append('PRIMARY KEY ('+pk[tabla]+')')
+            f.write('CREATE TABLE lab_'+tabla+' (\n  '+',\n  '.join(columnas)+'\n);\n')
+            for start in range(0,len(cuerpo),500):
+                grupo=cuerpo[start:start+500]
+                f.write('INSERT INTO lab_'+tabla+' ('+', '.join(nombres)+') VALUES\n')
+                f.write(',\n'.join('('+','.join(valor(c,s) for c,s in zip(nombres,fila))+')' for fila in grupo)+';\n')
+        f.write('COMMIT;\n')
+        f.write('\nUNION ALL\n'.join(f"SELECT '{q.stem}' AS tabla, COUNT(*) AS filas FROM lab_{q.stem}" for q in sorted((base/'datos/csv').glob('*.csv')))+';\n')
+if __name__=='__main__':
+    for motor in ['postgresql','sqlserver']:
+        escribir(motor,base/'datos'/('carga_'+motor+'.sql'))
