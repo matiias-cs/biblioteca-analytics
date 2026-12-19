@@ -2,14 +2,14 @@
 
 | Categoría | Incluidas | Meta | Por preparar |
 |---|---:|---:|---:|
-| Retos técnicos | 159 | 500 | 341 |
-| Razonamiento analítico | 47 | 150 | 103 |
-| Casos de negocio | 64 | 200 | 136 |
-| Miniproyectos | 27 | 100 | 73 |
-| Entrevistas | 14 | 50 | 36 |
-| Simulaciones empresariales | 13 | 30 | 17 |
+| Retos técnicos | 183 | 500 | 317 |
+| Razonamiento analítico | 54 | 150 | 96 |
+| Casos de negocio | 75 | 200 | 125 |
+| Miniproyectos | 31 | 100 | 69 |
+| Entrevistas | 16 | 50 | 34 |
+| Simulaciones empresariales | 15 | 30 | 15 |
 | Propuestas de CV | 10 | 10 | 0 |
-| **Total** | **334** | **1 040** | **706** |
+| **Total** | **384** | **1 040** | **656** |
 
 
 ## Cómo crecerá la biblioteca
@@ -18,12 +18,12 @@ El objetivo de 1 040 actividades es una meta por entregas. El inventario se cuen
 
 | Área | Disponible | Para una práctica posterior |
 |---|---|---|
-| SQL Server y PostgreSQL | Uniones temporales, cohortes, ventanas, islas, percentiles, versiones históricas, planes e índices compuestos | Concurrencia y diferencias de rendimiento entre motores |
+| SQL Server y PostgreSQL | Uniones temporales, cohortes, ventanas, islas, percentiles, versiones históricas, consultas recursivas, planes e índices compuestos | Concurrencia y diferencias de rendimiento entre motores |
 | Excel | Power Query, escenarios, matrices dinámicas, validaciones y consolidación de archivos | Modelo de datos y automatización de controles |
 | Power BI | Dimensiones compartidas, acumulados, saldos, retención, selectores desconectados, intersección de cestas y rendimiento de visuales | Modelos más grandes |
-| Python | Calidad, pruebas, uniones temporales, lectura por bloques y correcciones incrementales | Medición de consumo y validación de esquemas |
+| Python | Calidad, pruebas, uniones temporales, lectura por bloques, correcciones incrementales y optimización entera | Medición de consumo y validación de esquemas |
 | Análisis y comunicación | Priorización, segmentación y defensa de decisiones | Ambigüedad, estimación, experimentación y presentación de resultados |
-| Azure, Spark y estadística | Once retos y tres miniproyectos de Azure, dos retos de PySpark, probabilidad condicional, muestreo, validación temporal, asignación experimental y cinco propuestas de CV | Prácticas progresivas cuando llegues a cada tema |
+| Azure, Spark y estadística | Doce retos y tres miniproyectos de Azure, cuatro retos de PySpark y un miniproyecto de Parquet, probabilidad condicional, muestreo, validación temporal, asignación experimental y cinco propuestas de CV | Prácticas progresivas cuando llegues a cada tema |
 
 Hay una práctica opcional de Power Automate, una de Power Apps y dos de BigQuery. No son prerrequisitos para la ruta principal.
 

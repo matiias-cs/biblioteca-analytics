@@ -1,13 +1,16 @@
 # Casos de estudio
 
-**64 casos para practicar decisiones** · 10 con cifras públicas y 54 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
+**75 casos para practicar decisiones** · 13 con cifras públicas y 62 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
 
-## Diez casos con cifras públicas
+## Trece casos con cifras públicas
 
-Los datos proceden de las publicaciones enlazadas. Las preguntas y conversaciones son ejercicios creados para practicar. No describen encargos de esas empresas. Cada ficha incluye las cifras y un CSV pequeño. Puedes trabajar sin conexión.
+Los datos proceden de las publicaciones enlazadas. Las preguntas y conversaciones son ejercicios creados para practicar. No describen encargos de las organizaciones citadas. Cada ficha incluye las cifras y un CSV pequeño. Puedes trabajar sin conexión.
 
 | Caso | Decisión de análisis | Datos y fuente |
 |---|---|---|
+| [CN-065 · ¿Volvimos al nivel de 2019?](../practicas/CN-065.md) | ¿Se ha recuperado el nivel de 2019? | [machupicchu.csv](../datos/publicos/machupicchu.csv) · [Dirección Desconcentrada de Cultura de Cusco · Diagnóstico del Plan Maestro, gráfico de visitantes 2015 a 2024, página 95](https://www.culturacusco.gob.pe/wp-content/uploads/2026/06/Diagnostico-Estrategico-Final-PLAN-MAESTRO-DEL-SHM-PANM-2026-AL-2031.pdf#page=95) |
+| [CN-066 · Más resultado por año, menos por corona](../practicas/CN-066.md) | ¿Cómo cambian el resultado y el margen por corona? | [lego.csv](../datos/publicos/lego.csv) · [The LEGO Group · Informe anual 2024, estado de resultados, página 20](https://www.lego.com/cdn/cs/aboutus/assets/blt1cdf90a38318ef56/the_LEGO_Group_Annual_Report_2024.pdf#page=20) |
+| [CN-067 · ¿Cuánto explica la mezcla de Servicios?](../practicas/CN-067.md) | ¿Cuánto del aumento se debe a la mezcla de ventas? | [apple.csv](../datos/publicos/apple.csv) · [Apple · Formulario 10-K del ejercicio 2024, estado consolidado de operaciones en la SEC](https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm) |
 | [CN-054 · La semana que faltaba](../practicas/CN-054.md) | ¿Cómo comparar períodos de distinta duración? | [costco.csv](../datos/publicos/costco.csv) · [Costco · Resultados del cuarto trimestre y año fiscal 2024, estado de operaciones](https://investor.costco.com/news/news-details/2024/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2024-Operating-Results/default.aspx) |
 | [CN-055 · Tres formas de entender el peso de AWS](../practicas/CN-055.md) | ¿El peso de AWS en el resultado y en su mejora coincide? | [amazon.csv](../datos/publicos/amazon.csv) · [Amazon · Información por segmentos de 2024 depositada en la SEC](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/R34.htm) |
 | [CN-056 · El millón que no cuadra](../practicas/CN-056.md) | ¿Qué hacer con un residual de redondeo? | [mcdonalds.csv](../datos/publicos/mcdonalds.csv) · [McDonald's · Informe anual 2024, Consolidated Statement of Income](https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/McD%20-%202024%20Annual%20Report%20to%20Shareholders.pdf) |
@@ -50,10 +53,18 @@ Asigna hasta dos puntos por fila. Usa cero si el elemento falta, uno si es parci
 
 Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a puntuarla. La comprobación de la cifra no califica la calidad del argumento.
 
-## 54 casos simulados
+## 62 casos simulados
 
 | Actividad | Herramienta o área | Modalidad | Tiempo |
 |---|---|---|---:|
+| [CN-068 · El anticipo llega con retraso](../practicas/CN-068.md) | Herramienta libre | Independiente | 45 min |
+| [CN-069 · Una sola sala para el nuevo cartel](../practicas/CN-069.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-070 · La orden que incluyó las anulaciones](../practicas/CN-070.md) | Herramienta libre | Semiguiada | 40 min |
+| [CN-071 · ¿Se ganó el bono de atención?](../practicas/CN-071.md) | Herramienta libre | Independiente | 35 min |
+| [CN-072 · Buscando S/ 893 en el almacén](../practicas/CN-072.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-073 · La meta del 75 % tiene dos precios](../practicas/CN-073.md) | Herramienta libre | Semiguiada | 40 min |
+| [CN-074 · Un descuento para el club de robótica](../practicas/CN-074.md) | Herramienta libre | Independiente | 45 min |
+| [CN-075 · Una pantalla nueva en la recepción](../practicas/CN-075.md) | Herramienta libre | Exploratoria | 45 min |
 | [CN-057 · Una sola corrección antes del viernes](../practicas/CN-057.md) | Herramienta libre | Independiente | 45 min |
 | [CN-058 · ¿Quién paga el embalaje?](../practicas/CN-058.md) | Herramienta libre | Semiguiada | 45 min |
 | [CN-059 · ¿Alcanza una sola llamada?](../practicas/CN-059.md) | Herramienta libre | Exploratoria | 35 min |
@@ -110,4 +121,4 @@ Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a
 | [CN-002 · Una sola camioneta](../practicas/CN-002.md) | Excel o Python | Exploratoria | 45 min |
 
 
-[Entrega 07](ENTREGA_07.md) · [Guía de práctica](EMPIEZA.md) · [Índice general](../README.md)
+[Entrega 08](ENTREGA_08.md) · [Guía de práctica](EMPIEZA.md) · [Índice general](../README.md)

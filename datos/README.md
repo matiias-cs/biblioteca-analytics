@@ -1,8 +1,8 @@
 # Diccionario de datos
 
-Los 21 negocios simulados tienen 103 561 filas en 42 tablas. Los diez casos con cifras públicas incluyen sus 27 filas de datos históricos en archivos aparte, en `datos/publicos`. Sus preguntas son ficticias. Los CSV simulados están organizados en siete grupos y usan coma como separador, UTF-8, fechas AAAA-MM-DD e importes enteros en soles o, en Vector y Voltio, en céntimos. Cada caso es independiente. No unas clientes, artículos ni canales de empresas diferentes por coincidencia de nombres.
+Los 23 negocios simulados tienen 112 742 filas en 47 tablas. Los trece casos con cifras públicas incluyen sus 36 filas de datos históricos en archivos aparte, en `datos/publicos`. Sus preguntas son ficticias. Los CSV simulados están organizados en ocho grupos y usan coma como separador, UTF-8, fechas AAAA-MM-DD e importes enteros en soles o, en Vector y Voltio, en céntimos. Cada caso es independiente. No unas clientes, artículos ni canales de empresas diferentes por coincidencia de nombres.
 
-Los primeros ocho CSV están en `datos/csv`. El primer bloque operativo cubre de enero a marzo de 2026. Los seis CSV de Nébula, Pedal y Vector están en `datos/csv_02` y cubren períodos entre abril y mayo. Los seis CSV de Lumen, Andén y Forja están en `datos/csv_03`. Incluyen cierres entre junio y septiembre y recepciones posteriores en octubre para practicar cortes históricos. En `datos/csv_04` están los siete CSV de Mirador, Chispa y Nexo. Estos casos analizan noviembre de 2026. Hay estancias que cruzan los límites del mes. El experimento de Tinta se entrega como un corte independiente con siete días completos por usuario. En `datos/csv_05` están las cuatro tablas de Senda y Lumbre con observaciones entre septiembre y noviembre de 2026. En `datos/csv_06` se encuentran los cinco CSV de Acorde y Órbita. Usan minutos desde la apertura y semanas numeradas, respectivamente. En `datos/csv_07` están los seis CSV de Voltio y Lomo Azul, con días y semanas numerados. Al importar en Excel o Power BI, revisa que las fechas sean fechas y los minutos sean números. Los campos vacíos representan valores ausentes.
+Los primeros ocho CSV están en `datos/csv`. El primer bloque operativo cubre de enero a marzo de 2026. Los seis CSV de Nébula, Pedal y Vector están en `datos/csv_02` y cubren períodos entre abril y mayo. Los seis CSV de Lumen, Andén y Forja están en `datos/csv_03`. Incluyen cierres entre junio y septiembre y recepciones posteriores en octubre para practicar cortes históricos. En `datos/csv_04` están los siete CSV de Mirador, Chispa y Nexo. Estos casos analizan noviembre de 2026. Hay estancias que cruzan los límites del mes. El experimento de Tinta se entrega como un corte independiente con siete días completos por usuario. En `datos/csv_05` están las cuatro tablas de Senda y Lumbre con observaciones entre septiembre y noviembre de 2026. En `datos/csv_06` se encuentran los cinco CSV de Acorde y Órbita. Usan minutos desde la apertura y semanas numeradas, respectivamente. En `datos/csv_07` están los seis CSV de Voltio y Lomo Azul, con días y semanas numerados. En `datos/csv_08` hay cinco CSV de Brinco y Prisma. El día se numera de forma independiente en cada negocio. Al importar en Excel o Power BI, revisa que las fechas sean fechas y los minutos sean números. Los campos vacíos representan valores ausentes.
 
 ## Marea
 
@@ -372,6 +372,70 @@ Ingresos consolidados publicados en millones de USD, ejercicios terminados el 31
 | Restaurantes propios | 9 742 | 9 782 |
 | Otros | 316 | 423 |
 | Total publicado | 25 494 | 25 920 |
+
+Las cifras proceden de las fuentes indicadas en la ficha. El encargo y la conversación de trabajo son ficticios. Puedes resolverlo sin internet. En el CSV los decimales llevan punto. Conserva toda la precisión en los cálculos y redondea al presentar.
+
+## Brinco
+
+[articulos.csv](csv_08/articulos.csv) (18 filas) · [montaje.csv](csv_08/montaje.csv) (30 filas) · [encargos.csv](csv_08/encargos.csv) (96 filas)
+
+Brinco fabrica tres kits de robótica. En `articulos` cada `id_item` es una pieza comprada, un módulo que se arma en el taller o un kit para vender. Los códigos sin tilde se conservan en los CSV.
+
+- En `montaje` una fila dice cuántas unidades del `hijo` necesita **una unidad** del `padre`. Los módulos contienen otras piezas o módulos. Multiplica cantidades a lo largo de cada ruta y suma las rutas que terminan en la misma pieza. La estructura original no tiene ciclos. Los kits 21, 22 y 23 son Rana, Lince y Búho.
+- El `costo` es por pieza y el `precio` es por kit, ambos en soles. Los ceros de módulos y kits en costo indican que su costo se calcula a partir de los componentes. Aporte por kit = precio menos costo de sus piezas. No se incluyen mano de obra, gastos fijos ni impuestos.
+- Cada `id_encargo` pide unidades de un solo kit. Usa solo encargos en estado `Firme` en los días 1 a 12. La demanda puede superar el inventario. Un aporte calculado sobre toda la demanda es potencial. Si se pide atender por orden, usa día e identificador ascendentes. Un encargo se entrega completo salvo indicación contraria.
+- El `stock` es el inventario inicial compartido por todos los kits antes del día 1. No hay módulos armados. Sin compras, no hay reposiciones. Cuando se autorice comprar, el proveedor entrega antes de producir y solo vende múltiplos de `paquete` al mismo costo por pieza. El sobrante se conserva.
+
+## Prisma
+
+[visitas.csv](csv_08/visitas.csv) (4 800 filas) · [opiniones.csv](csv_08/opiniones.csv) (4 237 filas)
+
+El museo Prisma estudia dos etapas de 28 días, `Antes` (1 a 28) y `Ahora` (29 a 56). `visitas` registra una fila por visita, su modalidad (Guiada o Libre) y la primera sala que recorrió. Una visita se identifica con `id_visita`. No hay identificador de persona. La semana 1 cubre los días 1 a 7.
+
+- En `opiniones` puede haber varios movimientos por visita o ninguno. Conserva el último por `minuto` desde la salida y, en empate, el mayor `id_opinion`. Los archivos están desordenados. Elige la versión final antes de interpretar su estado.
+- `Enviada` tiene nota de 1 a 5. `Retirada` lleva un 0 técnico e invalida la opinión anterior. Una visita es **válida para medir satisfacción** si su último movimiento es Enviada. Las visitas sin movimiento y las retiradas se distinguen al evaluar cobertura. Ambas permanecen en el total de visitas. No interpretes el 0 como una nota.
+- Una opinión alta tiene nota 4 o 5. Satisfacción = altas / válidas. Respuesta = válidas / visitas. Si el denominador es cero deja la tasa vacía. Al comparar etapas, resta Antes de Ahora. Conserva toda la precisión hasta el final y expresa las diferencias entre tasas en puntos porcentuales (pp).
+- Todos los movimientos ya llegaron al cierre del estudio. Las opiniones se atribuyen al día de la visita. Los dos períodos son observacionales. Para cualquier cambio de supuestos trabaja sobre copias.
+
+## Machupicchu
+
+[machupicchu.csv](publicos/machupicchu.csv) · [Dirección Desconcentrada de Cultura de Cusco · Diagnóstico del Plan Maestro, gráfico de visitantes 2015 a 2024, página 95](https://www.culturacusco.gob.pe/wp-content/uploads/2026/06/Diagnostico-Estrategico-Final-PLAN-MAESTRO-DEL-SHM-PANM-2026-AL-2031.pdf#page=95)
+
+Llegadas al Santuario Histórico de Machupicchu. El gráfico del Ministerio de Cultura, elaborado por MINCETUR, presenta cantidades redondeadas en **miles**. Para comparar el conjunto, utiliza el total mostrado.
+
+| Año | Nacionales | Extranjeros | Total |
+|---|---:|---:|---:|
+| 2019 | 370 | 1 216 | 1 585 |
+| 2023 | 294 | 662 | 956 |
+| 2024 | 359 | 1 149 | 1 508 |
+
+Las cifras proceden de las fuentes indicadas en la ficha. El encargo y la conversación de trabajo son ficticios. Puedes resolverlo sin internet. En el CSV los decimales llevan punto. Conserva toda la precisión en los cálculos y redondea al presentar.
+
+## LEGO
+
+[lego.csv](publicos/lego.csv) · [The LEGO Group · Informe anual 2024, estado de resultados, página 20](https://www.lego.com/cdn/cs/aboutus/assets/blt1cdf90a38318ef56/the_LEGO_Group_Annual_Report_2024.pdf#page=20)
+
+Ejercicios de enero a diciembre. Importes en millones de coronas danesas. Los costos y gastos están expresados como magnitudes positivas para restarlos una vez.
+
+| Año | Ingresos | Producción | Ventas y distribución | Administración y TI | Otros gastos operativos | Resultado operativo |
+|---|---:|---:|---:|---:|---:|---:|
+| 2023 | 65 914 | 21 056 | 20 618 | 5 185 | 1 947 | 17 108 |
+| 2024 | 74 325 | 23 570 | 23 438 | 6 100 | 2 476 | 18 741 |
+
+Las cifras proceden de las fuentes indicadas en la ficha. El encargo y la conversación de trabajo son ficticios. Puedes resolverlo sin internet. En el CSV los decimales llevan punto. Conserva toda la precisión en los cálculos y redondea al presentar.
+
+## Apple
+
+[apple.csv](publicos/apple.csv) · [Apple · Formulario 10-K del ejercicio 2024, estado consolidado de operaciones en la SEC](https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm)
+
+Ventas netas y costo de ventas en millones de dólares estadounidenses. Los ejercicios fiscales terminaron el 30 de septiembre de 2023 y el 28 de septiembre de 2024.
+
+| Ejercicio | Línea | Ventas | Costo de ventas |
+|---|---|---:|---:|
+| 2023 | Productos | 298 085 | 189 282 |
+| 2023 | Servicios | 85 200 | 24 855 |
+| 2024 | Productos | 294 866 | 185 233 |
+| 2024 | Servicios | 96 169 | 25 119 |
 
 Las cifras proceden de las fuentes indicadas en la ficha. El encargo y la conversación de trabajo son ficticios. Puedes resolverlo sin internet. En el CSV los decimales llevan punto. Conserva toda la precisión en los cálculos y redondea al presentar.
 
