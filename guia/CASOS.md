@@ -1,13 +1,16 @@
 # Casos de estudio
 
-**86 casos para practicar decisiones** · 16 con cifras públicas y 70 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
+**97 casos para practicar decisiones** · 19 con cifras públicas y 78 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
 
-## 16 casos con cifras públicas
+## 19 casos con cifras públicas
 
 Los datos proceden de las publicaciones enlazadas. Las preguntas y conversaciones son ejercicios creados para practicar. No describen encargos de las organizaciones citadas. Cada ficha incluye las cifras y un CSV pequeño. Puedes trabajar sin conexión.
 
 | Caso | Decisión de análisis | Datos y fuente |
 |---|---|---|
+| [CN-087 · Las 36 semanas que nadie presentó](../practicas/CN-087.md) | ¿Qué parte del crecimiento se produjo antes del T4? | [costco.csv](../datos/publicos/costco.csv) · [Costco · Resultados del cuarto trimestre y año fiscal 2024, estado de operaciones](https://investor.costco.com/news/news-details/2024/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2024-Operating-Results/default.aspx) |
+| [CN-088 · Si Brasil cediera terreno](../practicas/CN-088.md) | ¿Cuánto tendrían que compensar los demás mercados? | [mercadolibre.csv](../datos/publicos/mercadolibre.csv) · [MercadoLibre · Formulario 10-K de 2025, página 43, SEC](https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/meli-20251231.htm) |
+| [CN-089 · La promoción tiene un piso](../practicas/CN-089.md) | ¿Qué descuento permite mantener un margen del 30 %? | [spotify.csv](../datos/publicos/spotify.csv) · [Spotify · Resultados del cuarto trimestre de 2024](https://newsroom.spotify.com/2025-02-04/spotify-reports-fourth-quarter-2024-earnings/) · [Spotify · Resultados del cuarto trimestre de 2023](https://newsroom.spotify.com/2024-02-06/spotify-reports-fourth-quarter-2023-earnings/) |
 | [CN-076 · Una temporada con menos visitantes extranjeros](../practicas/CN-076.md) | ¿Cuánta demanda nacional compensaría una caída del turismo extranjero? | [machupicchu.csv](../datos/publicos/machupicchu.csv) · [Dirección Desconcentrada de Cultura de Cusco · Diagnóstico del Plan Maestro, gráfico de visitantes 2015 a 2024, página 95](https://www.culturacusco.gob.pe/wp-content/uploads/2026/06/Diagnostico-Estrategico-Final-PLAN-MAESTRO-DEL-SHM-PANM-2026-AL-2031.pdf#page=95) |
 | [CN-077 · La frontera del presupuesto de distribución](../practicas/CN-077.md) | ¿Cuál es el presupuesto compatible con el margen mínimo? | [lego.csv](../datos/publicos/lego.csv) · [The LEGO Group · Informe anual 2024, estado de resultados, página 20](https://www.lego.com/cdn/cs/aboutus/assets/blt1cdf90a38318ef56/the_LEGO_Group_Annual_Report_2024.pdf#page=20) |
 | [CN-078 · El margen que resistiría una caída de Servicios](../practicas/CN-078.md) | ¿Cuánto margen podría perder Servicios sin tocar el piso? | [apple.csv](../datos/publicos/apple.csv) · [Apple · Formulario 10-K del ejercicio 2024, estado consolidado de operaciones en la SEC](https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm) |
@@ -25,7 +28,7 @@ Los datos proceden de las publicaciones enlazadas. Las preguntas y conversacione
 | [CN-033 · Airbnb y los dos motores del crecimiento](../practicas/CN-033.md) | ¿Cómo separar volumen y valor por unidad? | [airbnb.csv](../datos/publicos/airbnb.csv) · [Airbnb · Resultados de 2024, tabla anual de indicadores operativos en la SEC](https://www.sec.gov/Archives/edgar/data/1559720/000119312525026054/d915198dex991.htm) |
 | [CN-034 · Delta y los dos 84 %](../practicas/CN-034.md) | ¿Qué ocultan dos porcentajes redondeados? | [delta.csv](../datos/publicos/delta.csv) · [Delta Air Lines · Resultados del trimestre de diciembre de 2024, estadísticas operativas](https://ir.delta.com/news/news-details/2025/Delta-Air-Lines-Announces-December-Quarter-and-Full-Year-2024-Financial-Results/default.aspx) |
 
-Los casos CN-076 a CN-078 plantean situaciones hipotéticas distintas sobre los mismos tres extractos de CN-065 a CN-067. En total hay 13 extractos públicos.
+Los casos CN-076 a CN-078 plantean situaciones hipotéticas distintas sobre los mismos tres extractos de CN-065 a CN-067. Los casos CN-087 a CN-089 vuelven a los datos de CN-054, CN-044 y CN-045 para estudiar períodos comparables, exposición regional y descuentos. En total hay 13 extractos públicos.
 
 ## Tres momentos para practicar tu formación analítica
 
@@ -58,10 +61,18 @@ Asigna hasta dos puntos por fila. Usa cero si el elemento falta, uno si es parci
 
 Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a puntuarla. La comprobación de la cifra no califica la calidad del argumento.
 
-## 70 casos simulados
+## 78 casos simulados
 
 | Actividad | Herramienta o área | Modalidad | Tiempo |
 |---|---|---|---:|
+| [CN-090 · Dos escritorios con ruedas](../practicas/CN-090.md) | Herramienta libre | Independiente | 50 min |
+| [CN-091 · ¿Con quién se queda la última caja?](../practicas/CN-091.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-092 · La semana del récord engañoso](../practicas/CN-092.md) | Herramienta libre | Semiguiada | 40 min |
+| [CN-093 · Mediodía con una sola persona de apoyo](../practicas/CN-093.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-094 · Un ramo de Rosa no es uno de Iris](../practicas/CN-094.md) | Herramienta libre | Independiente | 35 min |
+| [CN-095 · Una cortesía de media tarifa](../practicas/CN-095.md) | Herramienta libre | Semiguiada | 40 min |
+| [CN-096 · El regalo más caro de la semana](../practicas/CN-096.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-097 · El informe incompleto que parecía definitivo](../practicas/CN-097.md) | Herramienta libre | Independiente | 50 min |
 | [CN-079 · Un premio por territorios](../practicas/CN-079.md) | Herramienta libre | Independiente | 40 min |
 | [CN-080 · ¿Se paga la nueva comisión de la app?](../practicas/CN-080.md) | Herramienta libre | Semiguiada | 35 min |
 | [CN-081 · Contar devoluciones o recuperar dinero](../practicas/CN-081.md) | Herramienta libre | Exploratoria | 45 min |

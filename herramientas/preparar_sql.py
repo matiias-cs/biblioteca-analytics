@@ -28,6 +28,9 @@ cadenas.update(['clase', 'fase', 'sala'])
 pk.update(lavados='id_ticket', cambios='id_fila', zonas='id_version',
           partidas='id_grupo', regresos='id_reserva')
 cadenas.update(['op', 'oferta'])
+pk.update(agenda_v1='folio', agenda_v2='codigo', espacios='id_sede', remesas='dia',
+          ramos='flor', partidas_flor='lote_flor', pedidos_flor='flor, dia')
+cadenas.update(['situacion', 'flor'])
 def valor(c,s):
     if s=='': return 'NULL'
     if c in cadenas|fechas:
@@ -70,3 +73,4 @@ if __name__=='__main__':
         escribir(motor,base/'datos'/('carga_07_'+motor+'.sql'),'csv_07')
         escribir(motor,base/'datos'/('carga_08_'+motor+'.sql'),'csv_08')
         escribir(motor,base/'datos'/('carga_09_'+motor+'.sql'),'csv_09')
+        escribir(motor,base/'datos'/('carga_10_'+motor+'.sql'),'csv_10')

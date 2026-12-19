@@ -422,6 +422,56 @@
 | [RT-207 · ¿Cuántos locales tienes que visitar?](../practicas/RT-207.md) | Excel | Exploratoria | 40 min |
 | [MP-035 · Una auditoría con dos paradas](../practicas/MP-035.md) | Python y Excel | Independiente | 2–3 h |
 | [SE-017 · Comité de renovación en una hora](../practicas/SE-017.md) | Herramienta libre | Independiente | 60 min |
+| [RT-208 · El lunes cambió la unidad](../practicas/RT-208.md) | Python | Guiada | 40 min |
+| [RT-209 · Una reserva, dos motivos de rechazo](../practicas/RT-209.md) | SQL Server o PostgreSQL | Semiguiada | 45 min |
+| [RT-210 · Una carpeta, dos contratos](../practicas/RT-210.md) | Excel y Power Query | Semiguiada | 45 min |
+| [RT-211 · El archivo perfecto al que le falta un día](../practicas/RT-211.md) | SQL Server o PostgreSQL | Independiente | 35 min |
+| [RT-212 · ¿Quién necesita ver los importes?](../practicas/RT-212.md) | SQL y diseño de datos | Exploratoria | 30 min |
+| [RT-213 · Una puerta para cada día](../practicas/RT-213.md) | Azure Data Factory o Python | Semiguiada | 40 min |
+| [RT-214 · El proveedor promete compatibilidad](../practicas/RT-214.md) | Python | Independiente | 40 min |
+| [RT-215 · Las dos columnas que no deben intercambiarse](../practicas/RT-215.md) | PySpark o SQL | Semiguiada | 55 min |
+| [RT-216 · El archivo que pasó dos controles](../practicas/RT-216.md) | SQL Server o PostgreSQL | Independiente | 40 min |
+| [RT-217 · ¿Cuántas personas caben a las doce?](../practicas/RT-217.md) | SQL Server o PostgreSQL | Independiente | 55 min |
+| [RT-218 · Una ocupación con denominador propio](../practicas/RT-218.md) | Power BI | Semiguiada | 45 min |
+| [RT-219 · Los céntimos que perdió la hoja](../practicas/RT-219.md) | Excel | Semiguiada | 40 min |
+| [RT-220 · Una alerta que duró tres horas](../practicas/RT-220.md) | Python | Exploratoria | 50 min |
+| [RT-221 · ¿Cuántas veces se agotó cada variedad?](../practicas/RT-221.md) | SQL Server o PostgreSQL | Independiente | 45 min |
+| [RT-222 · Una cifra mal escrita y dos alarmas](../practicas/RT-222.md) | Excel y Power Query | Guiada | 50 min |
+| [RT-223 · El inventario que se multiplicaba los domingos](../practicas/RT-223.md) | Power BI | Semiguiada | 50 min |
+| [RT-224 · El ramo recién llegado que debe salir primero](../practicas/RT-224.md) | Python | Exploratoria | 60 min |
+| [RT-225 · Una sola imagen por sede](../practicas/RT-225.md) | SQL Server o PostgreSQL | Semiguiada | 45 min |
+| [RT-226 · La factura del florista y el costo del mes](../practicas/RT-226.md) | Excel | Semiguiada | 45 min |
+| [RT-227 · ¿Más reservas o más por reserva?](../practicas/RT-227.md) | Python | Independiente | 55 min |
+| [RT-228 · ¿Son siete filas o siete días?](../practicas/RT-228.md) | PySpark o SQL | Semiguiada | 55 min |
+| [RT-229 · Un céntimo separa ganar de perder](../practicas/RT-229.md) | Excel | Exploratoria | 40 min |
+| [RT-230 · El canal que desapareció del denominador](../practicas/RT-230.md) | Power BI | Independiente | 55 min |
+| [RT-231 · Dos escritorios, tres coincidencias](../practicas/RT-231.md) | SQL Server o PostgreSQL | Exploratoria | 60 min |
+| [RA-062 · La tienda cerró en cero. ¿Perdimos una venta?](../practicas/RA-062.md) | Razonamiento | Semiguiada | 20 min |
+| [RA-063 · Dos verdades sobre las ausencias](../practicas/RA-063.md) | Razonamiento | Independiente | 20 min |
+| [RA-064 · ¿Cuántos días de caja revisarías?](../practicas/RA-064.md) | Razonamiento | Exploratoria | 25 min |
+| [RA-065 · El mismo error, dos prioridades](../practicas/RA-065.md) | Razonamiento | Semiguiada | 20 min |
+| [RA-066 · ¿Qué representa un promedio de porcentajes?](../practicas/RA-066.md) | Razonamiento | Independiente | 20 min |
+| [RA-067 · ¿Cuánto vale una hora vacía?](../practicas/RA-067.md) | Razonamiento | Exploratoria | 25 min |
+| [RA-068 · Una merma con dos precios](../practicas/RA-068.md) | Razonamiento | Independiente | 15 min |
+| [CN-087 · Las 36 semanas que nadie presentó](../practicas/CN-087.md) | Herramienta libre | Semiguiada | 35 min |
+| [CN-088 · Si Brasil cediera terreno](../practicas/CN-088.md) | Herramienta libre | Independiente | 40 min |
+| [CN-089 · La promoción tiene un piso](../practicas/CN-089.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-090 · Dos escritorios con ruedas](../practicas/CN-090.md) | Herramienta libre | Independiente | 50 min |
+| [CN-091 · ¿Con quién se queda la última caja?](../practicas/CN-091.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-092 · La semana del récord engañoso](../practicas/CN-092.md) | Herramienta libre | Semiguiada | 40 min |
+| [CN-093 · Mediodía con una sola persona de apoyo](../practicas/CN-093.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-094 · Un ramo de Rosa no es uno de Iris](../practicas/CN-094.md) | Herramienta libre | Independiente | 35 min |
+| [CN-095 · Una cortesía de media tarifa](../practicas/CN-095.md) | Herramienta libre | Semiguiada | 40 min |
+| [CN-096 · El regalo más caro de la semana](../practicas/CN-096.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-097 · El informe incompleto que parecía definitivo](../practicas/CN-097.md) | Herramienta libre | Independiente | 50 min |
+| [MP-036 · De dos archivos a un informe que se pueda reconstruir](../practicas/MP-036.md) | Python y SQL | Semiguiada | 3–4 h |
+| [MP-037 · Una noche más en la cámara](../practicas/MP-037.md) | Python | Independiente | 2–3 h |
+| [MP-038 · El tablero que abre la reunión de las ocho](../practicas/MP-038.md) | Power BI y SQL | Exploratoria | 3–4 h |
+| [MP-039 · Un solo viaje de emergencia](../practicas/MP-039.md) | Python | Independiente | 2–3 h |
+| [EN-019 · ¿Aceptarías el archivo nuevo?](../practicas/EN-019.md) | Entrevista técnica | Independiente | 20 min |
+| [EN-020 · Una mala semana con una buena cifra](../practicas/EN-020.md) | Entrevista de negocio | Exploratoria | 20 min |
+| [SE-018 · Sesenta minutos antes de actualizar el informe](../practicas/SE-018.md) | SQL o Python | Independiente | 60 min |
+| [SE-019 · La última ruta del repartidor](../practicas/SE-019.md) | Herramienta libre | Exploratoria | 60 min |
 | [RT-013 · La alerta que aprendió a callarse](../practicas/opcionales/RT-013.md) | Power Automate | Guiada | 25 min |
 | [RT-014 · Una bandeja de bolsillo](../practicas/opcionales/RT-014.md) | Power Apps | Guiada | 30 min |
 | [RT-015 · Una zona sin entregas](../practicas/opcionales/RT-015.md) | BigQuery | Semiguiada | 25 min |

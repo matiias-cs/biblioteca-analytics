@@ -14,8 +14,8 @@ def revisar(grupo):
 
 if __name__=='__main__':
     try:
-        for grupo in ('','_02','_03','_04','_05','_06','_07','_08','_09','_publicos'):
+        for grupo in ('','_02','_03','_04','_05','_06','_07','_08','_09','_10','_publicos'):
             revisar(grupo)
-        print('Las 52 tablas simuladas y los 13 extractos públicos coinciden con sus originales.')
+        print('Las 59 tablas simuladas y los 13 extractos públicos coinciden con sus originales.')
     except (ValueError,OSError) as exc:
         sys.exit(str(exc))

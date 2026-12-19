@@ -1,16 +1,38 @@
 # Fundamentos de ingeniería y arquitectura de datos
 
-**Ruta para analistas · 14 actividades · Nivel básico a intermedio en arquitectura**
+**Ruta para analistas · 26 actividades · Nivel básico a intermedio en arquitectura**
 
 El objetivo es que puedas seguir una cifra desde el origen hasta un informe, encontrar dónde se alteró y corregirla sin perder el historial. Algunas tareas usan SQL, Python, Power BI o Excel a nivel avanzado. Puedes practicar el diseño en local sin contratar servicios.
 
 La **ingeniería de datos** se ocupa aquí de recibir, validar, transformar y actualizar datos. La **arquitectura de datos** define dónde se guardan, cómo se relacionan y qué versión consulta cada usuario. La [formación analítica](CASOS.md) tiene su propio espacio para formular preguntas, contrastar explicaciones y recomendar decisiones.
 
-## Una primera hora en el festival
+## Cuando cambia el archivo de origen
+
+**Entrega 10 · 12 actividades nuevas en esta ruta.** Pórtico cambió el sistema de reservas a mitad del mes. La hora y el precio ya no se expresan en las mismas unidades. La tarea del analista es demostrar que la métrica sobrevive al cambio. Puedes trabajar con los CSV locales del grupo 10.
+
+| Pregunta práctica | Evidencia que vas a producir | Fichas |
+|---|---|---|
+| ¿Cómo recibo dos versiones? | Un mapa de columnas y unidades y una preparación reutilizable con Power Query. | [RT-208](../practicas/RT-208.md) · [RT-210](../practicas/RT-210.md) |
+| ¿Qué se conserva si una fila falla dos veces? | Una fila por reserva rechazada y un desglose independiente de sus motivos. | [RT-209](../practicas/RT-209.md) |
+| ¿Cómo detecto una entrega incompleta? | Una comparación por día con el manifiesto y una prueba de sustitución de claves. | [RT-211](../practicas/RT-211.md) · [RT-216](../practicas/RT-216.md) |
+| ¿Quién necesita ver los importes? | Dos vistas con distinto nivel de detalle y una justificación de acceso. | [RT-212](../practicas/RT-212.md) |
+| ¿Cuándo puedo actualizar? | Un flujo de aceptación diaria con reintentos y una prueba de compatibilidad. | [RT-213](../practicas/RT-213.md) · [RT-214](../practicas/RT-214.md) |
+| ¿Y si cambia el orden de las columnas? | Un ejemplo con PySpark o SQL que detecta el cambio aun con tipos compatibles. | [RT-215](../practicas/RT-215.md) |
+| ¿Qué haría en mi primer día de trabajo? | Un informe recuperable, una defensa oral y un incidente en tres rondas. | [MP-036](../practicas/MP-036.md) · [EN-019](../practicas/EN-019.md) · [SE-018](../practicas/SE-018.md) |
+
+**Una hora para empezar.** Usa 40 minutos en RT-208 y 20 en EN-019. Termina con una prueba que detecte una tarifa en la unidad equivocada incluso si el proveedor también se equivocó al generar su total de control.
+
+**Si llegas hasta el miniproyecto**, guarda una captura del resultado antes y después de un fallo. Añade una frase que explique qué quedó pendiente y quién puede volver a publicar. El diseño en Azure es opcional y el ejercicio de acceso se resuelve con vistas o consultas de práctica.
+
+## Fundamentos de la entrega 09
+
+Las 14 fichas siguientes cubren las capas del almacén, el historial y los cambios incrementales. Si quieres empezar con ETL y ELT, sigue la propuesta de una hora del festival.
+
+### Una primera hora en el festival
 
 [RT-185 · 40 min](../practicas/RT-185.md) compara el mismo resumen con ETL y ELT. [RT-187 · 20 min](../practicas/RT-187.md) propone rastrear los ocho soles de una compra hasta una celda. Usa el grupo 06. Las dos fichas pueden resolverse por separado.
 
-## Del origen al informe
+### Del origen al informe
 
 | Pregunta práctica | Qué aprenderás | Fichas |
 |---|---|---|
@@ -31,4 +53,4 @@ Puedes guardar esta evidencia en las notas de la ficha. Usa **Guardar para repas
 
 **Alcance de las simulaciones.** El registro de cambios viene preparado. No se activa CDC en un servidor. Las carpetas locales representan funciones de almacenamiento. El ejercicio de medallón usa Spark local o SQL y el almacén de referencia se crea en una base temporal. Desplegar y administrar infraestructura no es necesario para esta ruta.
 
-[Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)
+[Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)
