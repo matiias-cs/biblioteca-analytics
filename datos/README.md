@@ -1,8 +1,8 @@
 # Diccionario de datos
 
-Los negocios y los datos son ficticios. Los archivos contienen 54 718 filas en veinte tablas y usan coma como separador, UTF-8, fechas AAAA-MM-DD e importes enteros en soles o, en Vector, en céntimos. Cada caso es independiente. No unas clientes, artículos ni canales de empresas diferentes por coincidencia de nombres.
+Los negocios y los datos son ficticios. Los archivos contienen 75 560 filas en veintisiete tablas y usan coma como separador, UTF-8, fechas AAAA-MM-DD e importes enteros en soles o, en Vector, en céntimos. Cada caso es independiente. No unas clientes, artículos ni canales de empresas diferentes por coincidencia de nombres.
 
-Los primeros ocho CSV están en `datos/csv`. El primer bloque operativo cubre de enero a marzo de 2026. Los seis CSV de Nébula, Pedal y Vector están en `datos/csv_02` y cubren períodos entre abril y mayo. Los seis CSV de Lumen, Andén y Forja están en `datos/csv_03`. Incluyen cierres entre junio y septiembre y recepciones posteriores en octubre para practicar cortes históricos. El experimento de Tinta se entrega como un corte independiente con siete días completos por usuario. Al importar en Excel o Power BI, revisa que las fechas sean fechas y los minutos sean números. Los campos vacíos representan valores ausentes.
+Los primeros ocho CSV están en `datos/csv`. El primer bloque operativo cubre de enero a marzo de 2026. Los seis CSV de Nébula, Pedal y Vector están en `datos/csv_02` y cubren períodos entre abril y mayo. Los seis CSV de Lumen, Andén y Forja están en `datos/csv_03`. Incluyen cierres entre junio y septiembre y recepciones posteriores en octubre para practicar cortes históricos. En `datos/csv_04` están los siete CSV de Mirador, Chispa y Nexo. Estos casos analizan noviembre de 2026. Hay estancias que cruzan los límites del mes. El experimento de Tinta se entrega como un corte independiente con siete días completos por usuario. Al importar en Excel o Power BI, revisa que las fechas sean fechas y los minutos sean números. Los campos vacíos representan valores ausentes.
 
 ## Marea
 
@@ -127,5 +127,35 @@ Forja opera cuatro máquinas. Hay un `id_turno` por máquina y fecha del 1 de ag
 - Cada `id_parada` registra un aviso por `motivo`. El intervalo incluye `inicio_min` y excluye `fin_min`, en minutos enteros relativos al inicio del turno. Recórtalo al intervalo [0, 480). Si al recortar queda vacío, su duración es cero. No traslades tiempo a otro turno.
 - Varios avisos pueden cubrir un mismo minuto, incluso con motivos distintos. El tiempo detenido cuenta cada minuto una sola vez por turno. Sin avisos se asumen cero minutos detenidos. Disponibilidad = minutos en marcha / minutos programados.
 - Piezas buenas = piezas − defectos. Brecha por turno = máximo entre cero y objetivo menos piezas buenas. Los excedentes no cubren otros turnos salvo que el caso lo autorice. Tasa de defectos = piezas defectuosas / piezas fabricadas. Una tasa sin base queda en blanco.
+
+## Mirador
+
+[cupos.csv](csv_04/cupos.csv) (90 filas) · [estancias.csv](csv_04/estancias.csv) (1 375 filas)
+
+Mirador gestiona tres hoteles. Analiza las **30 noches de noviembre de 2026**. `cupos` tiene una fila por `sede` y `fecha`. La oferta de esa noche es `habitaciones − bloqueadas`. Un cierre completo tiene oferta cero. Una sede abierta puede quedarse vacía.
+
+- En `estancias` cada `id_estancia` corresponde a una habitación y una tarifa fija en soles por noche. Solo cuentan las filas con `estado` igual a `Alojada`. Las cancelaciones no generan ingreso ni ocupación.
+- Incluye la noche de `llegada` y excluye la de `salida`. Cuenta únicamente noches del mes, aunque el huésped entre en octubre o salga en diciembre. La comisión se descuenta del ingreso bruto por noche. Directo cobra 0 %, Agencia 10 % y Convenio 5 %. Llamamos neto al ingreso tras comisión, antes de otros costos.
+- Ocupación = noches ocupadas / oferta. Tarifa media = ingreso bruto / noches ocupadas. Ingreso neto por habitación disponible = neto / oferta. En los totales divide sumas. Una tasa sin base queda en blanco. Cada noche de cada habitación equivale a una unidad.
+
+## Chispa
+
+[medios.csv](csv_04/medios.csv) (4 filas) · [impactos.csv](csv_04/impactos.csv) (7 374 filas) · [compras.csv](csv_04/compras.csv) (1 617 filas)
+
+Chispa quiere repartir las ventas observadas entre campañas. `medios` registra la inversión total en soles de cada canal. `impactos` contiene una fila por `id_impacto`, con persona, canal y hora. `compras` registra una fila por `id_compra`. El importe es el valor total en soles. Usa únicamente compras de estado `Valida`. Las de estado `Devuelta` se reembolsaron por completo.
+
+- Las horas son enteros desde el comienzo del período. La hora 0 abre el 1 de noviembre de 2026 y la 719 es la última del mes. Las compras se observan desde la hora 72. Los impactos comienzan 72 horas antes de esa primera hora admisible.
+- Para cada compra válida considera los impactos de la misma persona desde `hora_compra − 72` hasta `hora_compra`, ambos extremos incluidos. El último impacto gana. Si empatan en hora, gana el mayor identificador. Si se pide el primero, usa la menor hora y luego el menor identificador. Una impresión puede participar en varias compras.
+- Si no hay candidato, usa `SinAtribuir`. Es una categoría de conciliación sin inversión asignada. Conserva todos los canales presupuestados aunque no tengan actividad. Retorno sobre inversión publicitaria (ROAS) = ventas atribuidas / inversión. Deja en blanco las razones sin base. La atribución asigna crédito según una regla y por sí sola no mide el efecto causal.
+
+## Nexo
+
+[matriculas.csv](csv_04/matriculas.csv) (1 500 filas) · [intentos.csv](csv_04/intentos.csv) (8 882 filas)
+
+Nexo ofrece cuatro módulos obligatorios, `Datos`, `SQL`, `Modelo` e `Informe`. `matriculas` registra una fila por participante, con `id_matricula`, grupo y modalidad. Todos comienzan el 1 de noviembre de 2026 y pueden presentar los módulos en cualquier orden.
+
+- `intentos` contiene una fila por `id_intento` con nota entera de 0 a 100 y minutos transcurridos desde el inicio. Usa exclusivamente `valido = 1` y `0 ≤ minuto < 40320`. Son 28 días de 1 440 minutos, comenzando en el minuto cero. Hay registros posteriores para practicar el cierre.
+- Cada módulo se aprueba si la **mejor** nota válida alcanza 70. Una matrícula certifica si aprueba los cuatro módulos. La primera vez que alcanza ese requisito marca su certificación. Para ordenar intentos empatados en minuto, el menor identificador va primero.
+- Una matrícula inicia si tiene algún intento admitido. Completa las evaluaciones si presenta los cuatro módulos, aunque no los apruebe. La tasa de certificación divide certificados entre todas las matrículas del grupo, salvo indicación expresa. Conserva a quienes no iniciaron y deja vacía una tasa sin base. Un módulo ausente no equivale a una nota de cero.
 
 [Preparar el entorno](../guia/EMPIEZA.md) · [Índice](../README.md)

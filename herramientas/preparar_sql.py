@@ -9,6 +9,10 @@ pk.update(cuentas='id_cuenta', contratos='id_cuenta, cierre', ordenes='id_orden'
           recepciones='id_recepcion', turnos='id_turno', paradas='id_parada')
 fechas.update(['cierre','fecha_emision','fecha_promesa','fecha_recibida'])
 cadenas.update(['origen','segmento','plan_nombre','proveedor','almacen','maquina','motivo'])
+pk.update(cupos='sede, fecha', estancias='id_estancia', medios='canal', impactos='id_impacto',
+          compras='id_compra', matriculas='id_matricula', intentos='id_intento')
+fechas.update(['llegada','salida'])
+cadenas.update(['grupo','modalidad','modulo'])
 def valor(c,s):
     if s=='': return 'NULL'
     if c in cadenas|fechas:
@@ -45,3 +49,4 @@ if __name__=='__main__':
         escribir(motor,base/'datos'/('carga_'+motor+'.sql'))
         escribir(motor,base/'datos'/('carga_02_'+motor+'.sql'),'csv_02')
         escribir(motor,base/'datos'/('carga_03_'+motor+'.sql'),'csv_03')
+        escribir(motor,base/'datos'/('carga_04_'+motor+'.sql'),'csv_04')

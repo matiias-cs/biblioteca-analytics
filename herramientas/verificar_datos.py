@@ -13,8 +13,8 @@ def revisar(grupo):
 
 if __name__=='__main__':
     try:
-        for grupo in ('','_02','_03'):
+        for grupo in ('','_02','_03','_04'):
             revisar(grupo)
-        print('Las 20 tablas coinciden con sus originales.')
+        print('Las 27 tablas coinciden con sus originales.')
     except (ValueError,OSError) as exc:
         sys.exit(str(exc))

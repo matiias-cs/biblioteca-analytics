@@ -23,7 +23,7 @@ Las 50 prácticas de esta entrega usan únicamente los archivos del grupo 03. Lo
 
 ## Compara tu CSV sin abrir la solución
 
-Extrae el ZIP y abre `INICIO.html`. El filtro «Comprobar CSV» reúne estas 14 actividades. Descarga la plantilla de encabezados, guarda tu resultado sin totales y elige el archivo en la sección «Revisa tu intento». La revisión es local y admite filas en cualquier orden.
+Extrae el ZIP y abre `INICIO.html`. El filtro «Comprobar CSV» junto con «Entrega 03» reúne estas 14 actividades. Descarga la plantilla de encabezados, guarda tu resultado sin totales y elige el archivo en la sección «Revisa tu intento». La revisión es local y admite filas en cualquier orden.
 
 [RT-040](../practicas/RT-040.md) · [RT-041](../practicas/RT-041.md) · [RT-042](../practicas/RT-042.md) · [RT-044](../practicas/RT-044.md) · [RT-046](../practicas/RT-046.md) · [RT-048](../practicas/RT-048.md) · [RT-049](../practicas/RT-049.md) · [RT-050](../practicas/RT-050.md) · [RT-053](../practicas/RT-053.md) · [MP-008](../practicas/MP-008.md) · [SE-004](../practicas/SE-004.md) · [RT-056](../practicas/RT-056.md) · [RT-058](../practicas/RT-058.md) · [RT-062](../practicas/RT-062.md)
 
