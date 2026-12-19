@@ -1,13 +1,16 @@
 # Casos de estudio
 
-**42 casos para practicar decisiones** · 4 con cifras públicas y 38 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
+**53 casos para practicar decisiones** · 7 con cifras públicas y 46 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
 
-## Cuatro informes públicos para empezar
+## Siete casos con cifras públicas
 
 Los datos proceden de las publicaciones enlazadas. Las preguntas y conversaciones son ejercicios creados para practicar. No describen encargos de esas empresas. Cada ficha incluye las cifras y un CSV pequeño. Puedes trabajar sin conexión.
 
 | Caso | Decisión de análisis | Datos y fuente |
 |---|---|---|
+| [CN-043 · Nintendo superó el plan y vendió menos](../practicas/CN-043.md) | ¿Se puede superar la previsión con ventas en descenso? | [nintendo.csv](../datos/publicos/nintendo.csv) · [Nintendo · Proyección de agosto de 2023, página 8](https://www.nintendo.co.jp/ir/pdf/2023/230803_2e.pdf#page=8) · [Nintendo · Cierre presentado en mayo de 2024, página 8](https://www.nintendo.co.jp/ir/pdf/2024/240507_3e.pdf#page=8) |
+| [CN-044 · Mercado Libre y dos formas de liderar](../practicas/CN-044.md) | ¿Qué segmento aporta más al crecimiento? | [mercadolibre.csv](../datos/publicos/mercadolibre.csv) · [MercadoLibre · Formulario 10-K de 2025, página 43, SEC](https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/meli-20251231.htm) |
+| [CN-045 · Spotify y los cinco puntos básicos perdidos](../practicas/CN-045.md) | ¿Los puntos básicos justifican una corrección? | [spotify.csv](../datos/publicos/spotify.csv) · [Spotify · Resultados del cuarto trimestre de 2024](https://newsroom.spotify.com/2025-02-04/spotify-reports-fourth-quarter-2024-earnings/) · [Spotify · Resultados del cuarto trimestre de 2023](https://newsroom.spotify.com/2024-02-06/spotify-reports-fourth-quarter-2023-earnings/) |
 | [CN-031 · Starbucks y el ticket que subió](../practicas/CN-031.md) | ¿Qué parte de la caída puede explicar el volumen? | [starbucks.csv](../datos/publicos/starbucks.csv) · [Starbucks · Resultados del cuarto trimestre fiscal de 2024, Norteamérica](https://investor.starbucks.com/news/financial-releases/news-details/2024/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2024-Results/) |
 | [CN-032 · Duolingo y la promesa de que vuelven](../practicas/CN-032.md) | ¿Cómo distinguir uso frecuente y retención? | [duolingo.csv](../datos/publicos/duolingo.csv) · [Duolingo · Carta del cuarto trimestre de 2024, métricas operativas en la SEC](https://www.sec.gov/Archives/edgar/data/1562088/000156208825000039/q4fy24duolingo12-31x24shar.htm) |
 | [CN-033 · Airbnb y los dos motores del crecimiento](../practicas/CN-033.md) | ¿Cómo separar volumen y valor por unidad? | [airbnb.csv](../datos/publicos/airbnb.csv) · [Airbnb · Resultados de 2024, tabla anual de indicadores operativos en la SEC](https://www.sec.gov/Archives/edgar/data/1559720/000119312525026054/d915198dex991.htm) |
@@ -44,10 +47,18 @@ Asigna hasta dos puntos por fila. Usa cero si el elemento falta, uno si es parci
 
 Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a puntuarla. La comprobación de la cifra no califica la calidad del argumento.
 
-## 38 casos simulados
+## 46 casos simulados
 
 | Actividad | Herramienta o área | Modalidad | Tiempo |
 |---|---|---|---:|
+| [CN-046 · ¿Qué pase merece otra campaña?](../practicas/CN-046.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-047 · Cuando llega la feria, cambia el ganador](../practicas/CN-047.md) | Herramienta libre | Independiente | 50 min |
+| [CN-048 · El pase que parece crear dinero](../practicas/CN-048.md) | Herramienta libre | Independiente | 40 min |
+| [CN-049 · El proveedor ofrece un cierre anticipado](../practicas/CN-049.md) | Herramienta libre | Semiguiada | 45 min |
+| [CN-050 · El puesto de cambios de talla](../practicas/CN-050.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-051 · La sede que exige una garantía](../practicas/CN-051.md) | Herramienta libre | Exploratoria | 50 min |
+| [CN-052 · Cuarenta turnos antes del último tren](../practicas/CN-052.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-053 · ¿Por qué el sesgo casi desaparece?](../practicas/CN-053.md) | Herramienta libre | Independiente | 40 min |
 | [CN-035 · La parada donde enviarías a un inspector](../practicas/CN-035.md) | Herramienta libre | Exploratoria | 40 min |
 | [CN-036 · La rebaja que divide al comité](../practicas/CN-036.md) | Herramienta libre | Exploratoria | 60 min |
 | [CN-037 · El último bus de la noche](../practicas/CN-037.md) | Herramienta libre | Exploratoria | 40 min |
@@ -88,4 +99,4 @@ Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a
 | [CN-002 · Una sola camioneta](../practicas/CN-002.md) | Excel o Python | Exploratoria | 45 min |
 
 
-[Entrega 05](ENTREGA_05.md) · [Guía de práctica](EMPIEZA.md) · [Índice general](../README.md)
+[Entrega 06](ENTREGA_06.md) · [Guía de práctica](EMPIEZA.md) · [Índice general](../README.md)

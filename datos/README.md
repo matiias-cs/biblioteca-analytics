@@ -1,8 +1,8 @@
 # Diccionario de datos
 
-Los 17 negocios simulados tienen 82 787 filas en 31 tablas. Los cuatro casos con cifras públicas incluyen sus siete filas de datos históricos en archivos aparte, en `datos/publicos`. Sus preguntas son ficticias. Los CSV simulados están organizados en cinco grupos y usan coma como separador, UTF-8, fechas AAAA-MM-DD e importes enteros en soles o, en Vector, en céntimos. Cada caso es independiente. No unas clientes, artículos ni canales de empresas diferentes por coincidencia de nombres.
+Los 19 negocios simulados tienen 90 804 filas en 36 tablas. Los siete casos con cifras públicas incluyen sus quince filas de datos históricos en archivos aparte, en `datos/publicos`. Sus preguntas son ficticias. Los CSV simulados están organizados en seis grupos y usan coma como separador, UTF-8, fechas AAAA-MM-DD e importes enteros en soles o, en Vector, en céntimos. Cada caso es independiente. No unas clientes, artículos ni canales de empresas diferentes por coincidencia de nombres.
 
-Los primeros ocho CSV están en `datos/csv`. El primer bloque operativo cubre de enero a marzo de 2026. Los seis CSV de Nébula, Pedal y Vector están en `datos/csv_02` y cubren períodos entre abril y mayo. Los seis CSV de Lumen, Andén y Forja están en `datos/csv_03`. Incluyen cierres entre junio y septiembre y recepciones posteriores en octubre para practicar cortes históricos. En `datos/csv_04` están los siete CSV de Mirador, Chispa y Nexo. Estos casos analizan noviembre de 2026. Hay estancias que cruzan los límites del mes. El experimento de Tinta se entrega como un corte independiente con siete días completos por usuario. En `datos/csv_05` están las cuatro tablas de Senda y Lumbre con observaciones entre septiembre y noviembre de 2026. Al importar en Excel o Power BI, revisa que las fechas sean fechas y los minutos sean números. Los campos vacíos representan valores ausentes.
+Los primeros ocho CSV están en `datos/csv`. El primer bloque operativo cubre de enero a marzo de 2026. Los seis CSV de Nébula, Pedal y Vector están en `datos/csv_02` y cubren períodos entre abril y mayo. Los seis CSV de Lumen, Andén y Forja están en `datos/csv_03`. Incluyen cierres entre junio y septiembre y recepciones posteriores en octubre para practicar cortes históricos. En `datos/csv_04` están los siete CSV de Mirador, Chispa y Nexo. Estos casos analizan noviembre de 2026. Hay estancias que cruzan los límites del mes. El experimento de Tinta se entrega como un corte independiente con siete días completos por usuario. En `datos/csv_05` están las cuatro tablas de Senda y Lumbre con observaciones entre septiembre y noviembre de 2026. En `datos/csv_06` se encuentran los cinco CSV de Acorde y Órbita. Usan minutos desde la apertura y semanas numeradas, respectivamente. Al importar en Excel o Power BI, revisa que las fechas sean fechas y los minutos sean números. Los campos vacíos representan valores ausentes.
 
 ## Marea
 
@@ -239,5 +239,74 @@ Trimestres terminados el 31 de diciembre de cada año. RPM mide las millas recor
 El factor de ocupación se presenta redondeado a un porcentaje entero. Los dos volúmenes también se publican con precisión limitada.
 
 Las cifras proceden de la publicación histórica indicada en la ficha. El encargo y la conversación de trabajo son ficticios. Puedes resolverlo sin internet. En el CSV los decimales llevan punto. Conserva toda la precisión en los cálculos y redondea al presentar.
+
+## Acorde
+
+[pulseras.csv](csv_06/pulseras.csv) (480 filas) · [movimientos.csv](csv_06/movimientos.csv) (3 603 filas)
+
+Acorde es un festival ficticio de diez horas. Cada una de sus 480 pulseras tiene un tipo de pase y un saldo inicial en soles antes del minuto 0. Una pulsera puede no tener movimientos. El saldo sin gastar sigue perteneciendo a su titular.
+
+- Cada fila de `movimientos` es un apunte identificado por `id_mov`. Los importes en `soles` son positivos. Recarga, Recibe y Reembolso aumentan el saldo. Compra y Envia lo reducen. Ordena por `minuto` y luego por `id_mov` ascendente dentro de cada pulsera. Los minutos van de 0 a 599. La hora 0 comprende los minutos 0 a 59.
+- En una transferencia, Recibe apunta mediante `referencia` al `id_mov` de Envia. Las dos pulseras son distintas, el minuto y el monto coinciden. Cada envío tiene una recepción. Los movimientos internos no generan ventas. Cada Reembolso revierte íntegramente una Compra de la misma pulsera y rubro, como máximo una vez. Su `referencia` identifica esa compra. El resto de referencias vale cero.
+- La venta neta suma compras y resta reembolsos en el minuto en que se registra cada uno. Recargas y saldos iniciales son fondos para gastar. Salvo indicación, usa los seis lotes. En un corte provisional incluye lotes hasta el indicado, aunque falte algún apunte relacionado.
+- `lote` indica el orden de llegada al sistema. Los lotes 1 a 5 cubren intervalos de 120 minutos desde la apertura. Un apunte puede llegar en el lote siguiente, incluso en el 6. Cada lote entregado es completo e inmutable. Los archivos están desordenados. Los códigos del CSV omiten tildes.
+
+## Órbita
+
+[equipos.csv](csv_06/equipos.csv) (12 filas) · [solicitudes.csv](csv_06/solicitudes.csv) (720 filas) · [pronosticos.csv](csv_06/pronosticos.csv) (3 202 filas)
+
+Órbita alquila equipos audiovisuales. Cada fila de `solicitudes` describe la demanda completa de un modelo (`id_equipo`) en una sede y una semana, incluidas las solicitudes sin atender. Hay 12 modelos, 3 sedes y 20 semanas. `especial=1` identifica una feria anunciada de antemano. Cada unidad cubre una solicitud semanal. Los excedentes no se trasladan entre sedes, equipos ni semanas.
+
+- `pronosticos` contiene versiones de dos métodos, Eco y Cima. La clave de una versión incluye modelo, sede, semana, método y `desfase` en días respecto al inicio de esa semana. Usa la última versión disponible **antes** del inicio. La de −1 reemplaza a la de −7 cuando existe. La de +7 ya conoce el cierre y solo sirve para auditoría. No sumes versiones ni los dos métodos.
+- El error es previsto menos demanda. El sesgo total suma errores con signo. El error absoluto total suma sus magnitudes. WAPE = 100 × suma de errores absolutos / suma de demanda, expresado como porcentaje. Conserva los errores con demanda cero. Si el denominador agregado es cero, deja la tasa vacía.
+- Si se reserva lo previsto, los faltantes son la parte positiva de demanda menos previsto. Los sobrantes son la parte positiva de previsto menos demanda. En `equipos` están los costos hipotéticos en soles por unidad. Costo semanal de desajuste = faltantes × `costo_falta` + sobrantes × `costo_sobra`. Calcula por fila antes de sumar.
+- Por defecto usa las 20 semanas. Cuando se pida validar una decisión, elige la regla solo con las semanas 1 a 16 y evalúala sin cambios de la 17 a la 20. El CSV usa `Camara` sin tilde.
+
+## Nintendo
+
+[nintendo.csv](publicos/nintendo.csv) · [Nintendo · Proyección de agosto de 2023, página 8](https://www.nintendo.co.jp/ir/pdf/2023/230803_2e.pdf#page=8) · [Nintendo · Cierre presentado en mayo de 2024, página 8](https://www.nintendo.co.jp/ir/pdf/2024/240507_3e.pdf#page=8)
+
+Ventas de unidades de la familia Nintendo Switch en millones. FY24 corresponde al ejercicio cerrado en marzo de 2024. La previsión es la publicada en agosto de 2023 para ese ejercicio. FY23 es el ejercicio anterior. Usa cifras publicadas con dos decimales.
+
+| Categoría | Real FY23 | Previsión FY24 | Real FY24 |
+|---|---:|---:|---:|
+| Hardware | 17,97 | 15,00 | 15,70 |
+| Software | 213,96 | 180,00 | 199,67 |
+
+Mide la desviación relativa frente al plan como (real − previsión) / previsión. Para crecimiento interanual usa como base el real anterior. Los volúmenes de software incluyen unidades vendidas junto con otros productos. No permiten identificar compradores únicos.
+
+Las cifras proceden de las fuentes indicadas en la ficha. El encargo y la conversación de trabajo son ficticios. Puedes resolverlo sin internet. En el CSV los decimales llevan punto. Conserva toda la precisión en los cálculos y redondea al presentar.
+
+## Mercado Libre
+
+[mercadolibre.csv](publicos/mercadolibre.csv) · [MercadoLibre · Formulario 10-K de 2025, página 43, SEC](https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/meli-20251231.htm)
+
+Ingresos netos e ingresos financieros por segmento geográfico, en millones de dólares estadounidenses, ejercicios cerrados en diciembre. El informe consolida 20 777 en 2024 y 28 893 en 2025.
+
+| Segmento | 2024 | 2025 |
+|---|---:|---:|
+| Brasil | 11 406 | 15 201 |
+| México | 4 664 | 6 475 |
+| Argentina | 3 818 | 5 962 |
+| Otros países | 889 | 1 255 |
+
+Usa los importes publicados en USD. Las cifras reúnen comercio y servicios financieros. El segmento Otros reúne varios países.
+
+Las cifras proceden de las fuentes indicadas en la ficha. El encargo y la conversación de trabajo son ficticios. Puedes resolverlo sin internet. En el CSV los decimales llevan punto. Conserva toda la precisión en los cálculos y redondea al presentar.
+
+## Spotify
+
+[spotify.csv](publicos/spotify.csv) · [Spotify · Resultados del cuarto trimestre de 2024](https://newsroom.spotify.com/2025-02-04/spotify-reports-fourth-quarter-2024-earnings/) · [Spotify · Resultados del cuarto trimestre de 2023](https://newsroom.spotify.com/2024-02-06/spotify-reports-fourth-quarter-2023-earnings/)
+
+Datos redondeados de los comunicados trimestrales. Los ingresos, originalmente expresados en miles de millones de euros, se convierten aquí a millones. El comunicado de 2024 informa una mejora interanual de 555 puntos básicos de margen bruto.
+
+| Período | Ingresos en millones de EUR | Margen bruto |
+|---|---:|---:|
+| 4T de 2023 | 3 700 | 26,7 % |
+| 4T de 2024 | 4 200 | 32,2 % |
+
+Un punto porcentual equivale a 100 puntos básicos. Beneficio bruto estimado = ingresos × margen bruto en forma decimal.
+
+Las cifras proceden de las fuentes indicadas en la ficha. El encargo y la conversación de trabajo son ficticios. Puedes resolverlo sin internet. En el CSV los decimales llevan punto. Conserva toda la precisión en los cálculos y redondea al presentar.
 
 [Preparar el entorno](../guia/EMPIEZA.md) · [Índice](../README.md)

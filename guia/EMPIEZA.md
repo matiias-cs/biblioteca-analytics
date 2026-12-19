@@ -4,11 +4,13 @@
 
 **Para conservar tu avance**, abre Mi progreso en la versión anterior, exporta tu archivo JSON y guárdalo fuera de la carpeta. Extrae la nueva versión en otra carpeta. Usa Mi progreso para importar el archivo. Las notas se asocian por ID y las prácticas nuevas quedan pendientes. Tus propios scripts e informes se conservan aparte. La exportación guarda estados y notas.
 
-**Para continuar con la quinta entrega**, filtra por Entrega 05. Prueba RT-090 en SQL o RT-091 en Excel. Si tienes 15 minutos, intenta RA-026. En **Casos**, elige CN-031 para leer un informe público o CN-036 para tomar una decisión sobre un ensayo simulado. Añade la plantilla de decisión a tus notas y descarga tu respuesta si quieres revisarla después.
+**Para continuar con la sexta entrega**, elige Entrega 06. Empieza por RT-112 en SQL, RT-113 en Excel o RA-034 si tienes 15 minutos. En **Casos** puedes leer informes públicos o resolver encargos de empresas simuladas. Añade una plantilla a tus notas y descarga tu respuesta si quieres revisarla después.
+
+**Para comparar rendimiento**, abre un reto técnico o miniproyecto y despliega «Comparar tiempos de dos soluciones». Introduce los tiempos de cada versión en milisegundos tras verificar que devuelven resultados equivalentes. Guarda la medición en tus notas antes de salir.
 
 **Elige cuánto tiempo tienes.** En el índice local, «Tiempo disponible» limita la duración de las prácticas. Para las actividades de varias horas se usa el extremo superior del intervalo. El botón «Sin pistas» oculta las pistas, los controles y las soluciones mientras practicas. Conservas el enunciado, las reglas y tus notas. Para revisar, usa «Terminar intento y revisar». Tu estado solo cambia al editar notas o marcarlo tú. El modo se aplica a la sesión actual y está disponible también para las prácticas anteriores.
 
-**Comprueba una tabla completa.** En `INICIO.html` elige «Comprobar CSV» en el filtro de enfoque para encontrar las 51 fichas compatibles. Puedes descargar los encabezados desde cada ficha. Exporta la tabla de resultados en UTF-8, sin índice ni fila de totales. Usa enteros y textos sencillos, sin saltos de línea ni separadores dentro de los campos. Se admite coma, punto y coma o tabulador y archivos de hasta 2 MB. La primera columna identifica cada fila. El navegador compara las claves y los valores en tu equipo, sin guardar ni enviar tu archivo. Si algo falla, te indica qué revisar y conserva la solución cerrada. En las simulaciones, abre cada ronda cuando llegue el momento de usarla.
+**Comprueba una tabla completa.** En `INICIO.html` elige «Comprobar CSV» en el filtro de enfoque para encontrar las 74 fichas compatibles. Puedes descargar los encabezados desde cada ficha. Exporta la tabla de resultados en UTF-8, sin índice ni fila de totales. Usa enteros y textos sencillos, sin saltos de línea ni separadores dentro de los campos. Se admite coma, punto y coma o tabulador y archivos de hasta 2 MB. La primera columna identifica cada fila. El navegador compara las claves y los valores en tu equipo, sin guardar ni enviar tu archivo. Si algo falla, te indica qué revisar y conserva la solución cerrada. En las simulaciones, abre cada ronda cuando llegue el momento de usarla.
 
 Si tienes **40 minutos**, prueba RT-001. Si solo tienes **20 minutos**, prueba RA-001 sin instalar nada. Para practicar en Excel, empieza por RT-003. Las duraciones son orientativas y excluyen la preparación del entorno.
 
@@ -31,17 +33,20 @@ Las fichas **guiadas** traen una secuencia. Las **semiguiadas** aportan restricc
 
 **Grupo 05.** [carga_05_postgresql.sql](../datos/carga_05_postgresql.sql) · [carga_05_sqlserver.sql](../datos/carga_05_sqlserver.sql)
 
-[Casos de estudio y rúbrica](CASOS.md) · [Entrega 05](ENTREGA_05.md)
+**Grupo 06.** [carga_06_postgresql.sql](../datos/carga_06_postgresql.sql) · [carga_06_sqlserver.sql](../datos/carga_06_sqlserver.sql)
+
+[Casos de estudio y rúbrica](CASOS.md) · [Comparar tiempos](RENDIMIENTO.md) · [Entrega 06](ENTREGA_06.md)
 
 ### SQL Server o PostgreSQL
 
-Si empiezas de cero, usa una **base nueva de práctica**. Para tener todas las tablas, ejecuta una vez cada uno de los cinco archivos de tu motor. Si ya cargaste los grupos 01 a 04, solo necesitas el quinto. Comprueba la base de destino antes de ejecutar.
+Si empiezas de cero, usa una **base nueva de práctica**. Para tener todas las tablas, ejecuta una vez cada uno de los seis archivos de tu motor. Si ya cargaste los grupos 01 a 05, solo necesitas el sexto. Comprueba la base de destino antes de ejecutar.
 
 - **Grupo 01.** Los archivos `carga_postgresql.sql` y `carga_sqlserver.sql` son alternativas para Marea, Rayo, Faro, Nido, Pulso y Tinta. Elige uno. Genera ocho tablas con 28 655 filas.
 - **Grupo 02.** Los archivos `carga_02_postgresql.sql` y `carga_02_sqlserver.sql` son alternativas para Nébula, Pedal y Vector. Elige uno. Genera seis tablas con 12 737 filas. Funciona aunque no hayas cargado el grupo 01.
 - **Grupo 03.** Elige `carga_03_postgresql.sql` o `carga_03_sqlserver.sql` para Lumen, Andén y Forja. Crea seis tablas independientes con 13 326 filas.
 - **Grupo 04.** Elige `carga_04_postgresql.sql` o `carga_04_sqlserver.sql` para Mirador, Chispa y Nexo. Crea siete tablas independientes con 20 842 filas.
-- **Grupo 05.** Elige `carga_05_postgresql.sql` o `carga_05_sqlserver.sql` para Senda y Lumbre. Crea cuatro tablas con 7 227 filas. Para los cuatro casos públicos basta con las cifras incluidas en cada ficha.
+- **Grupo 05.** Elige `carga_05_postgresql.sql` o `carga_05_sqlserver.sql` para Senda y Lumbre. Crea cuatro tablas con 7 227 filas.
+- **Grupo 06.** Elige `carga_06_postgresql.sql` o `carga_06_sqlserver.sql` para Acorde y Órbita. Crea cinco tablas con 8 017 filas. Para los siete casos públicos basta con las cifras incluidas en cada ficha.
 
 Cada carga devuelve el detalle de filas por tabla. Los nombres llevan `lab_` al inicio. Por ejemplo, `pedidos.csv` se consulta con `SELECT COUNT(*) FROM lab_pedidos;` y devuelve 2 977.
 
@@ -62,7 +67,7 @@ datos = pd.read_csv(ruta / "eventos.csv", parse_dates=["fecha"])
 print(datos.head())
 ```
 
-Puedes comprobar los CSV originales con `python herramientas/verificar_datos.py`. Para ejecutar una solución de Python conserva el archivo en su carpeta original, por ejemplo con `python soluciones/codigo/RT-002.py`. El generador opcional crea otra carpeta con `python herramientas/generar_datos.py datos_nuevos`. Para el segundo grupo puedes ejecutar `python herramientas/generar_datos_02.py datos_nuevos_02`. Para el tercero usa `python herramientas/generar_datos_03.py datos_nuevos_03`. Para el cuarto usa `python herramientas/generar_datos_04.py datos_nuevos_04`. Para el quinto usa `python herramientas/generar_datos_05.py datos_nuevos_05`. Los ejercicios usan los CSV ya incluidos. No hace falta ejecutar el generador.
+Puedes comprobar los CSV originales con `python herramientas/verificar_datos.py`. Para ejecutar una solución de Python conserva el archivo en su carpeta original, por ejemplo con `python soluciones/codigo/RT-002.py`. El generador opcional crea otra carpeta con `python herramientas/generar_datos.py datos_nuevos`. Para el segundo grupo puedes ejecutar `python herramientas/generar_datos_02.py datos_nuevos_02`. Para el tercero usa `python herramientas/generar_datos_03.py datos_nuevos_03`. Para el cuarto usa `python herramientas/generar_datos_04.py datos_nuevos_04`. Para el quinto usa `python herramientas/generar_datos_05.py datos_nuevos_05`. Para el sexto usa `python herramientas/generar_datos_06.py datos_nuevos_06`. Los ejercicios usan los CSV ya incluidos. No hace falta ejecutar el generador.
 
 ### Excel y Power BI
 
@@ -72,7 +77,7 @@ En Power BI usa el nombre del archivo sin extensión para cada tabla. Escribe ca
 
 ### Herramientas opcionales
 
-Puedes resolver en papel las cuatro prácticas opcionales RT-013 a RT-015 y RT-111. Para ejecutarlas necesitas acceso a Power Automate, Power Apps o BigQuery. RT-037 a RT-039, MP-007, RT-063, RT-064, RT-088, RT-089, RT-110 y RT-111 incluyen variantes locales. Para completar la parte en la nube de los proyectos se necesita acceso al servicio indicado. Usa datos ficticios, revisa el costo de los recursos antes de crearlos y nunca incluyas contraseñas, claves ni tokens en el repositorio.
+Puedes resolver en papel las cuatro prácticas opcionales RT-013 a RT-015 y RT-111. Para ejecutarlas necesitas acceso a Power Automate, Power Apps o BigQuery. RT-037 a RT-039, MP-007, RT-063, RT-064, RT-088, RT-089, RT-110, RT-111, RT-133 a RT-135 y MP-023 incluyen variantes locales. Para completar la parte en la nube de los proyectos se necesita acceso al servicio indicado. Usa datos ficticios, revisa el costo de los recursos antes de crearlos y nunca incluyas contraseñas, claves ni tokens en el repositorio.
 
 ## Cómo revisar tu trabajo
 
