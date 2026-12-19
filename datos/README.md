@@ -1,8 +1,8 @@
 # Diccionario de datos
 
-Los negocios y los datos son ficticios. Los archivos contienen 75 560 filas en veintisiete tablas y usan coma como separador, UTF-8, fechas AAAA-MM-DD e importes enteros en soles o, en Vector, en céntimos. Cada caso es independiente. No unas clientes, artículos ni canales de empresas diferentes por coincidencia de nombres.
+Los 17 negocios simulados tienen 82 787 filas en 31 tablas. Los cuatro casos con cifras públicas incluyen sus siete filas de datos históricos en archivos aparte, en `datos/publicos`. Sus preguntas son ficticias. Los CSV simulados están organizados en cinco grupos y usan coma como separador, UTF-8, fechas AAAA-MM-DD e importes enteros en soles o, en Vector, en céntimos. Cada caso es independiente. No unas clientes, artículos ni canales de empresas diferentes por coincidencia de nombres.
 
-Los primeros ocho CSV están en `datos/csv`. El primer bloque operativo cubre de enero a marzo de 2026. Los seis CSV de Nébula, Pedal y Vector están en `datos/csv_02` y cubren períodos entre abril y mayo. Los seis CSV de Lumen, Andén y Forja están en `datos/csv_03`. Incluyen cierres entre junio y septiembre y recepciones posteriores en octubre para practicar cortes históricos. En `datos/csv_04` están los siete CSV de Mirador, Chispa y Nexo. Estos casos analizan noviembre de 2026. Hay estancias que cruzan los límites del mes. El experimento de Tinta se entrega como un corte independiente con siete días completos por usuario. Al importar en Excel o Power BI, revisa que las fechas sean fechas y los minutos sean números. Los campos vacíos representan valores ausentes.
+Los primeros ocho CSV están en `datos/csv`. El primer bloque operativo cubre de enero a marzo de 2026. Los seis CSV de Nébula, Pedal y Vector están en `datos/csv_02` y cubren períodos entre abril y mayo. Los seis CSV de Lumen, Andén y Forja están en `datos/csv_03`. Incluyen cierres entre junio y septiembre y recepciones posteriores en octubre para practicar cortes históricos. En `datos/csv_04` están los siete CSV de Mirador, Chispa y Nexo. Estos casos analizan noviembre de 2026. Hay estancias que cruzan los límites del mes. El experimento de Tinta se entrega como un corte independiente con siete días completos por usuario. En `datos/csv_05` están las cuatro tablas de Senda y Lumbre con observaciones entre septiembre y noviembre de 2026. Al importar en Excel o Power BI, revisa que las fechas sean fechas y los minutos sean números. Los campos vacíos representan valores ausentes.
 
 ## Marea
 
@@ -157,5 +157,87 @@ Nexo ofrece cuatro módulos obligatorios, `Datos`, `SQL`, `Modelo` e `Informe`. 
 - `intentos` contiene una fila por `id_intento` con nota entera de 0 a 100 y minutos transcurridos desde el inicio. Usa exclusivamente `valido = 1` y `0 ≤ minuto < 40320`. Son 28 días de 1 440 minutos, comenzando en el minuto cero. Hay registros posteriores para practicar el cierre.
 - Cada módulo se aprueba si la **mejor** nota válida alcanza 70. Una matrícula certifica si aprueba los cuatro módulos. La primera vez que alcanza ese requisito marca su certificación. Para ordenar intentos empatados en minuto, el menor identificador va primero.
 - Una matrícula inicia si tiene algún intento admitido. Completa las evaluaciones si presenta los cuatro módulos, aunque no los apruebe. La tasa de certificación divide certificados entre todas las matrículas del grupo, salvo indicación expresa. Conserva a quienes no iniciaron y deja vacía una tasa sin base. Un módulo ausente no equivale a una nota de cero.
+
+## Senda
+
+[salidas.csv](csv_05/salidas.csv) (756 filas) · [conteos.csv](csv_05/conteos.csv) (5 103 filas)
+
+Senda opera tres rutas ficticias entre el 7 de septiembre y el 18 de octubre de 2026, ambos incluidos. `salidas` contiene una fila por `id_viaje` programado, con fecha, ruta, hora de salida y plazas. Cada día hay seis salidas programadas por ruta. El campo `hora` indica la hora local de partida en formato de 24 horas. Las salidas canceladas no circulan y carecen de conteos. Se desconoce su demanda.
+
+- En `conteos` hay siete paradas por viaje realizado, en orden físico de 1 a 7 aunque el archivo esté mezclado. El bus comienza vacío. Primero `bajan` pasajeros y luego `suben` otros. `sin_plaza` recoge intentos de subir que no pudieron atenderse. No hay identificadores de personas.
+- Tras cada parada, pasajeros a bordo = saldo anterior − bajan + suben. `km_tramo` es la distancia desde esa parada hasta la siguiente. La última tiene cero kilómetros y deja el bus vacío. Un tramo lleno llega a las plazas del bus y tiene distancia positiva.
+- Pasajero-km = pasajeros a bordo × km del tramo. Plaza-km = plazas × km del tramo. Ocupación de la red = suma de pasajero-km / suma de plaza-km. La tasa de rechazo divide los intentos sin plaza entre los intentos observados, que son subidas más rechazos. Deja en blanco una tasa sin base.
+
+## Lumbre
+
+[tiendas.csv](csv_05/tiendas.csv) (24 filas) · [hornadas.csv](csv_05/hornadas.csv) (1 344 filas)
+
+Lumbre ensayó una rebaja al final del día en 24 panaderías ficticias. `tiendas` contiene 12 parejas de locales similares dentro de cada zona. En cada pareja una tienda se asignó al azar a Piloto y la otra a Control. La asignación se mantiene incluso cuando falla la aplicación de la rebaja.
+
+- En `hornadas` hay una fila por tienda y día. Un «día de tienda» equivale a una fecha de operación de un local. La etapa `Antes` va del 7 de septiembre al 4 de octubre de 2026. `Durante` va del 5 de octubre al 1 de noviembre. Ambas incluyen 28 días. Las unidades `tempranas` se venden a S/ 5. Las unidades `finales` se venden a S/ 3 si `rebaja = 1` y a S/ 5 en caso contrario.
+- La merma son las unidades `producidas` menos las vendidas en ambos horarios. Producir cada unidad cuesta S/ 2. Desechar cada sobrante cuesta S/ 1. El programa cuesta S/ 8 por día y tienda de Piloto durante el ensayo, incluso si la rebaja no llegó a activarse. Antes y en Control ese costo es cero.
+- Aporte = ingreso − costo de producción − descarte − programa. No se registran otros costos. Considera agotado un día con merma cero. Los registros no permiten medir la demanda que se perdió tras el agotamiento.
+- Cuando se pida el cambio ajustado, calcula (Durante − Antes) de Piloto menos (Durante − Antes) de Control, usando la misma unidad y cobertura. Para una tasa sin base deja la celda vacía.
+
+## Starbucks
+
+[starbucks.csv](publicos/starbucks.csv) · [Starbucks · Resultados del cuarto trimestre fiscal de 2024, Norteamérica](https://investor.starbucks.com/news/financial-releases/news-details/2024/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2024-Results/)
+
+Norteamérica, cuarto trimestre fiscal de 2024 frente al mismo trimestre fiscal de 2023. Variaciones interanuales de tiendas comparables. La empresa presenta los porcentajes redondeados.
+
+| Indicador | Cambio |
+|---|---:|
+| Ventas comparables | −6 % |
+| Transacciones comparables | −10 % |
+| Ticket promedio | +4 % |
+
+Una variación de −10 en el CSV significa una caída de 10 %. Usa un índice de 100 en el período de partida. El ticket mide el importe medio por transacción.
+
+Las cifras proceden de la publicación histórica indicada en la ficha. El encargo y la conversación de trabajo son ficticios. Puedes resolverlo sin internet. En el CSV los decimales llevan punto. Conserva toda la precisión en los cálculos y redondea al presentar.
+
+## Duolingo
+
+[duolingo.csv](publicos/duolingo.csv) · [Duolingo · Carta del cuarto trimestre de 2024, métricas operativas en la SEC](https://www.sec.gov/Archives/edgar/data/1562088/000156208825000039/q4fy24duolingo12-31x24shar.htm)
+
+La carta trimestral presenta las métricas de usuarios activos diarios (DAU) y mensuales (MAU), ambas expresadas en millones. Para este caso se usan las cifras trimestrales publicadas.
+
+| Período | DAU en millones | MAU en millones |
+|---|---:|---:|
+| 4T de 2023 | 26,9 | 88,4 |
+| 4T de 2024 | 40,5 | 116,7 |
+
+El cociente DAU/MAU es una medida agregada de frecuencia de uso. Este extracto no incluye la historia individual de los usuarios.
+
+Las cifras proceden de la publicación histórica indicada en la ficha. El encargo y la conversación de trabajo son ficticios. Puedes resolverlo sin internet. En el CSV los decimales llevan punto. Conserva toda la precisión en los cálculos y redondea al presentar.
+
+## Airbnb
+
+[airbnb.csv](publicos/airbnb.csv) · [Airbnb · Resultados de 2024, tabla anual de indicadores operativos en la SEC](https://www.sec.gov/Archives/edgar/data/1559720/000119312525026054/d915198dex991.htm)
+
+Cifras anuales redondeadas. Una unidad en este caso corresponde al indicador combinado de noches y experiencias reservadas. GBV significa valor bruto de las reservas.
+
+| Año | Noches y experiencias reservadas, millones | GBV, millones de USD |
+|---|---:|---:|
+| 2023 | 448,2 | 73 300 |
+| 2024 | 491,5 | 81 800 |
+
+Los importes publicados en miles de millones de dólares se expresan aquí en millones para facilitar la división. La unidad combinada incluye experiencias.
+
+Las cifras proceden de la publicación histórica indicada en la ficha. El encargo y la conversación de trabajo son ficticios. Puedes resolverlo sin internet. En el CSV los decimales llevan punto. Conserva toda la precisión en los cálculos y redondea al presentar.
+
+## Delta Air Lines
+
+[delta.csv](publicos/delta.csv) · [Delta Air Lines · Resultados del trimestre de diciembre de 2024, estadísticas operativas](https://ir.delta.com/news/news-details/2025/Delta-Air-Lines-Announces-December-Quarter-and-Full-Year-2024-Financial-Results/default.aspx)
+
+Trimestres terminados el 31 de diciembre de cada año. RPM mide las millas recorridas por pasajeros de pago. ASM mide millas de asientos disponibles. El factor de ocupación es RPM dividido entre ASM.
+
+| Período | RPM en millones | ASM en millones | Ocupación publicada |
+|---|---:|---:|---:|
+| 4T de 2023 | 57 655 | 68 462 | 84 % |
+| 4T de 2024 | 60 387 | 72 035 | 84 % |
+
+El factor de ocupación se presenta redondeado a un porcentaje entero. Los dos volúmenes también se publican con precisión limitada.
+
+Las cifras proceden de la publicación histórica indicada en la ficha. El encargo y la conversación de trabajo son ficticios. Puedes resolverlo sin internet. En el CSV los decimales llevan punto. Conserva toda la precisión en los cálculos y redondea al presentar.
 
 [Preparar el entorno](../guia/EMPIEZA.md) · [Índice](../README.md)

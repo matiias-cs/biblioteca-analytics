@@ -3,9 +3,10 @@ from pathlib import Path
 import csv,hashlib,sys
 base=Path(__file__).resolve().parents[1]/'datos'
 def revisar(grupo):
+    carpeta = "publicos" if grupo == "_publicos" else "csv" + grupo
     for linea in (base/('manifest'+grupo+'.txt')).read_text().splitlines():
         archivo,n,huella=linea.split()
-        texto=(base/('csv'+grupo)/archivo).read_text(encoding='utf-8-sig')
+        texto=(base/carpeta/archivo).read_text(encoding='utf-8-sig')
         filas=list(csv.DictReader(texto.splitlines()))
         if len(filas)!=int(n) or hashlib.sha256(texto.encode()).hexdigest()!=huella:
             raise ValueError('El archivo cambió. Recupera el original de la descarga: '+archivo)
@@ -13,8 +14,8 @@ def revisar(grupo):
 
 if __name__=='__main__':
     try:
-        for grupo in ('','_02','_03','_04'):
+        for grupo in ('','_02','_03','_04','_05','_publicos'):
             revisar(grupo)
-        print('Las 27 tablas coinciden con sus originales.')
+        print('Las 31 tablas simuladas y los 4 extractos públicos coinciden con sus originales.')
     except (ValueError,OSError) as exc:
         sys.exit(str(exc))
