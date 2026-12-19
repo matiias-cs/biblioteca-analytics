@@ -5,6 +5,10 @@ base=Path(__file__).resolve().parents[1]
 pk={'pedidos':'id_pedido','lineas':'id_pedido, linea','envios':'id_envio','altas':'id_usuario','inventario':'fecha, sede, sku','prueba':'usuario','funciones':'id_funcion','reservas':'id_reserva','estaciones':'id_estacion','trabajos':'id_trabajo','tarifas':'id_tarifa'}
 fechas={'fecha','fecha_alta','carga','apertura','desde','hasta'}
 cadenas={'sede','sku','canal','estado','categoria','zona','turno','operador','fuente','tipo','prioridad','variante','dispositivo','titulo','nombre','servicio','tecnico'}
+pk.update(cuentas='id_cuenta', contratos='id_cuenta, cierre', ordenes='id_orden',
+          recepciones='id_recepcion', turnos='id_turno', paradas='id_parada')
+fechas.update(['cierre','fecha_emision','fecha_promesa','fecha_recibida'])
+cadenas.update(['origen','segmento','plan_nombre','proveedor','almacen','maquina','motivo'])
 def valor(c,s):
     if s=='': return 'NULL'
     if c in cadenas|fechas:
@@ -40,3 +44,4 @@ if __name__=='__main__':
     for motor in ['postgresql','sqlserver']:
         escribir(motor,base/'datos'/('carga_'+motor+'.sql'))
         escribir(motor,base/'datos'/('carga_02_'+motor+'.sql'),'csv_02')
+        escribir(motor,base/'datos'/('carga_03_'+motor+'.sql'),'csv_03')

@@ -4,7 +4,9 @@
 
 **Para conservar tu avance**, abre Mi progreso en la versión anterior, exporta tu archivo JSON y guárdalo fuera de la carpeta. Extrae la nueva versión en otra carpeta. Usa Mi progreso para importar el archivo. Las notas se asocian por ID y las prácticas nuevas quedan pendientes. Tus propios scripts e informes se conservan aparte. La exportación guarda estados y notas.
 
-**Para continuar con la segunda entrega**, filtra por Entrega 02 y prueba RT-016, de 35 minutos. Si prefieres un reto sin instrucciones técnicas, intenta CN-003. En las simulaciones, abre cada ronda cuando llegue el momento de usarla.
+**Para continuar con la tercera entrega**, filtra por Entrega 03. Puedes empezar por RT-040 en SQL, RT-041 en Excel o RA-011 si solo tienes 15 minutos. Para tomar una decisión por tu cuenta, prueba CN-013.
+
+**Comprueba una tabla completa.** En `INICIO.html` elige «Comprobar CSV» en el filtro de enfoque para encontrar las 14 fichas compatibles. Puedes descargar los encabezados desde cada ficha. Exporta la tabla de resultados en UTF-8, sin índice ni fila de totales. Usa enteros y textos sencillos, sin saltos de línea ni separadores dentro de los campos. Se admite coma, punto y coma o tabulador y archivos de hasta 2 MB. La primera columna identifica cada fila. El navegador compara las claves y los valores en tu equipo, sin guardar ni enviar tu archivo. Si algo falla, te indica qué revisar y conserva la solución cerrada. En las simulaciones, abre cada ronda cuando llegue el momento de usarla.
 
 Si tienes **40 minutos**, prueba RT-001. Si solo tienes **20 minutos**, prueba RA-001 sin instalar nada. Para practicar en Excel, empieza por RT-003. Las duraciones son orientativas y excluyen la preparación del entorno.
 
@@ -21,12 +23,15 @@ Las fichas **guiadas** traen una secuencia. Las **semiguiadas** aportan restricc
 
 **Grupo 02.** [carga_02_postgresql.sql](../datos/carga_02_postgresql.sql) · [carga_02_sqlserver.sql](../datos/carga_02_sqlserver.sql)
 
+**Grupo 03.** [carga_03_postgresql.sql](../datos/carga_03_postgresql.sql) · [carga_03_sqlserver.sql](../datos/carga_03_sqlserver.sql)
+
 ### SQL Server o PostgreSQL
 
-Si empiezas de cero, usa una **base nueva de práctica**. Para tener todas las tablas, ejecuta una vez cada uno de los dos archivos de tu motor. Si vienes de la primera entrega, solo necesitas el segundo. Comprueba la base de destino antes de ejecutar.
+Si empiezas de cero, usa una **base nueva de práctica**. Para tener todas las tablas, ejecuta una vez cada uno de los tres archivos de tu motor. Si ya cargaste los grupos 01 y 02, solo necesitas el tercero. Comprueba la base de destino antes de ejecutar.
 
 - **Grupo 01.** Los archivos `carga_postgresql.sql` y `carga_sqlserver.sql` son alternativas para Marea, Rayo, Faro, Nido, Pulso y Tinta. Elige uno. Genera ocho tablas con 28 655 filas.
 - **Grupo 02.** Los archivos `carga_02_postgresql.sql` y `carga_02_sqlserver.sql` son alternativas para Nébula, Pedal y Vector. Elige uno. Genera seis tablas con 12 737 filas. Funciona aunque no hayas cargado el grupo 01.
+- **Grupo 03.** Elige `carga_03_postgresql.sql` o `carga_03_sqlserver.sql` para Lumen, Andén y Forja. Crea seis tablas independientes con 13 326 filas.
 
 Cada carga devuelve el detalle de filas por tabla. Los nombres llevan `lab_` al inicio. Por ejemplo, `pedidos.csv` se consulta con `SELECT COUNT(*) FROM lab_pedidos;` y devuelve 2 977.
 
@@ -47,7 +52,7 @@ datos = pd.read_csv(ruta / "eventos.csv", parse_dates=["fecha"])
 print(datos.head())
 ```
 
-Puedes comprobar los CSV originales con `python herramientas/verificar_datos.py`. Para ejecutar una solución de Python conserva el archivo en su carpeta original, por ejemplo con `python soluciones/codigo/RT-002.py`. El generador opcional crea otra carpeta con `python herramientas/generar_datos.py datos_nuevos`. Para el segundo grupo puedes ejecutar `python herramientas/generar_datos_02.py datos_nuevos_02`. Los ejercicios usan los CSV ya incluidos. No hace falta ejecutar el generador.
+Puedes comprobar los CSV originales con `python herramientas/verificar_datos.py`. Para ejecutar una solución de Python conserva el archivo en su carpeta original, por ejemplo con `python soluciones/codigo/RT-002.py`. El generador opcional crea otra carpeta con `python herramientas/generar_datos.py datos_nuevos`. Para el segundo grupo puedes ejecutar `python herramientas/generar_datos_02.py datos_nuevos_02`. Para el tercero usa `python herramientas/generar_datos_03.py datos_nuevos_03`. Los ejercicios usan los CSV ya incluidos. No hace falta ejecutar el generador.
 
 ### Excel y Power BI
 
@@ -57,7 +62,7 @@ En Power BI usa el nombre del archivo sin extensión para cada tabla. Escribe ca
 
 ### Herramientas opcionales
 
-Puedes leer las tres prácticas opcionales RT-013 a RT-015 y resolverlas en papel. Para ejecutarlas necesitas acceso a Power Automate, Power Apps o BigQuery. RT-037 a RT-039 y MP-007 incluyen variantes locales. Para completar la parte en la nube de los proyectos se necesita acceso al servicio indicado. Usa datos ficticios, revisa el costo de los recursos antes de crearlos y nunca incluyas contraseñas, claves ni tokens en el repositorio.
+Puedes leer las tres prácticas opcionales RT-013 a RT-015 y resolverlas en papel. Para ejecutarlas necesitas acceso a Power Automate, Power Apps o BigQuery. RT-037 a RT-039, MP-007, RT-063 y RT-064 incluyen variantes locales. Para completar la parte en la nube de los proyectos se necesita acceso al servicio indicado. Usa datos ficticios, revisa el costo de los recursos antes de crearlos y nunca incluyas contraseñas, claves ni tokens en el repositorio.
 
 ## Cómo revisar tu trabajo
 

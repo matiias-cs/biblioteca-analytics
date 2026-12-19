@@ -1,8 +1,8 @@
 # Diccionario de datos
 
-Los negocios y los datos son ficticios. Los archivos contienen 41 392 filas en catorce tablas y usan coma como separador, UTF-8, fechas AAAA-MM-DD e importes enteros en soles o, en Vector, en céntimos. Cada caso es independiente. No unas clientes, artículos ni canales de empresas diferentes por coincidencia de nombres.
+Los negocios y los datos son ficticios. Los archivos contienen 54 718 filas en veinte tablas y usan coma como separador, UTF-8, fechas AAAA-MM-DD e importes enteros en soles o, en Vector, en céntimos. Cada caso es independiente. No unas clientes, artículos ni canales de empresas diferentes por coincidencia de nombres.
 
-Los primeros ocho CSV están en `datos/csv`. El primer bloque operativo cubre de enero a marzo de 2026. Los seis CSV nuevos de Nébula, Pedal y Vector están en `datos/csv_02` y cubren períodos entre abril y mayo. El experimento de Tinta se entrega como un corte independiente con siete días completos por usuario. Al importar en Excel o Power BI, revisa que las fechas sean fechas y los minutos sean números. Los campos vacíos representan valores ausentes.
+Los primeros ocho CSV están en `datos/csv`. El primer bloque operativo cubre de enero a marzo de 2026. Los seis CSV de Nébula, Pedal y Vector están en `datos/csv_02` y cubren períodos entre abril y mayo. Los seis CSV de Lumen, Andén y Forja están en `datos/csv_03`. Incluyen cierres entre junio y septiembre y recepciones posteriores en octubre para practicar cortes históricos. El experimento de Tinta se entrega como un corte independiente con siete días completos por usuario. Al importar en Excel o Power BI, revisa que las fechas sean fechas y los minutos sean números. Los campos vacíos representan valores ausentes.
 
 ## Marea
 
@@ -96,5 +96,36 @@ Vector factura servicios técnicos por minuto entre el 1 de abril y el 31 de may
 - En `tarifas`, cada `id_tarifa` define `centimos_min` para un servicio. `desde` es inclusivo. `hasta` es exclusivo y, si está vacío, la vigencia no tiene fin especificado.
 - Una fila solo se puede auditar si coincide con una tarifa. Los casos sin tarifa o con varias se separan y se informa su cobro, sin asumir deuda ni error de importe.
 - Para una coincidencia, importe esperado = minutos × tarifa. Diferencia = cobrado − esperado. Un positivo es exceso y un negativo es defecto. Magnitud total = suma de valores absolutos. Conserva céntimos enteros y divide entre 100 solo para mostrar soles.
+
+## Lumen
+
+[cuentas.csv](csv_03/cuentas.csv) (1 800 filas) · [contratos.csv](csv_03/contratos.csv) (5 054 filas)
+
+Lumen vende suscripciones a estudios y agencias. `cuentas` tiene una fila por `id_cuenta`. `origen` es el canal de captación y `segmento` es el tipo de cliente. El padrón incluye cuentas que nunca aparecen activas durante el período.
+
+- `contratos` contiene una fila por cuenta activa y `cierre`. Hay cuatro fotos completas del último día de junio, julio, agosto y septiembre de 2026. Una ausencia en un cierre equivale a cero ingreso recurrente ese día. No conoces los movimientos entre fotos ni la historia anterior a junio.
+- `mrr` es el ingreso mensual recurrente contratado en soles al cierre. Los planes (`plan_nombre`) Base, Plus y Pro cuestan S/ 40, 90 y 180 al mes. El MRR no representa cobros ni se suma entre meses para calcular el saldo final.
+- Entre dos cierres consecutivos hay baja si la cuenta pasa de activa a ausente. Si reaparece tras una ausencia y existe una foto activa previa, es un regreso. Si no hay foto activa previa, es su primera aparición **observada**. Entre activas compara el importe. Las cuentas ausentes en ambos cortes quedan fuera del movimiento.
+- Una tasa sin base queda en blanco. Para tasas de retención y bajas fija la población al inicio de la comparación.
+
+## Andén
+
+[ordenes.csv](csv_03/ordenes.csv) (2 400 filas) · [recepciones.csv](csv_03/recepciones.csv) (3 292 filas)
+
+Andén compra insumos para Centro y Puerto. `ordenes` tiene una fila por `id_orden` con proveedor, almacén, emisión, promesa, unidades pedidas, costo unitario en soles y estado. Todas las anulaciones se conocían al emitir la orden. `recepciones` registra cada lote con su propio `id_recepcion`. Una orden puede tener varios lotes o ninguno.
+
+- Salvo indicación expresa, el corte es el **30 de septiembre de 2026**, inclusive. Evalúa solo órdenes `Vigente` con `fecha_promesa` hasta el corte. Hay registros de octubre en el archivo para que puedas reconstruir la historia. Las fechas corresponden a días locales.
+- Unidades aceptadas por lote = `recibidas − rechazadas`. Una orden cumple OTIF (completa y a tiempo) si acumuló al menos lo pedido hasta su promesa, inclusive. OTIF del grupo = órdenes que cumplen / órdenes evaluables. Con cero órdenes deja la tasa en blanco.
+- Saldo pendiente por orden = máximo entre cero y lo pedido menos lo aceptado hasta el corte. Valor pendiente = saldo × `costo_unit`. El exceso de una orden no cubre faltantes de otra. El valor pendiente mide insumos por recibir a su costo pactado. No permite inferir deuda, pérdidas ni pagos.
+
+## Forja
+
+[turnos.csv](csv_03/turnos.csv) (240 filas) · [paradas.csv](csv_03/paradas.csv) (540 filas)
+
+Forja opera cuatro máquinas. Hay un `id_turno` por máquina y fecha del 1 de agosto al 29 de septiembre de 2026, ambos incluidos. Cada turno dura 480 minutos. `objetivo` es la meta de piezas buenas. `piezas` incluye las defectuosas. `defectos` cuenta las piezas defectuosas, una sola vez por pieza.
+
+- Cada `id_parada` registra un aviso por `motivo`. El intervalo incluye `inicio_min` y excluye `fin_min`, en minutos enteros relativos al inicio del turno. Recórtalo al intervalo [0, 480). Si al recortar queda vacío, su duración es cero. No traslades tiempo a otro turno.
+- Varios avisos pueden cubrir un mismo minuto, incluso con motivos distintos. El tiempo detenido cuenta cada minuto una sola vez por turno. Sin avisos se asumen cero minutos detenidos. Disponibilidad = minutos en marcha / minutos programados.
+- Piezas buenas = piezas − defectos. Brecha por turno = máximo entre cero y objetivo menos piezas buenas. Los excedentes no cubren otros turnos salvo que el caso lo autorice. Tasa de defectos = piezas defectuosas / piezas fabricadas. Una tasa sin base queda en blanco.
 
 [Preparar el entorno](../guia/EMPIEZA.md) · [Índice](../README.md)

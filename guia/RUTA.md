@@ -2,14 +2,14 @@
 
 | Categoría | Incluidas | Meta | Por preparar |
 |---|---:|---:|---:|
-| Retos técnicos | 39 | 500 | 461 |
-| Razonamiento analítico | 9 | 150 | 141 |
-| Casos de negocio | 12 | 200 | 188 |
-| Miniproyectos | 7 | 100 | 93 |
-| Entrevistas | 4 | 50 | 46 |
-| Simulaciones empresariales | 3 | 30 | 27 |
+| Retos técnicos | 64 | 500 | 436 |
+| Razonamiento analítico | 17 | 150 | 133 |
+| Casos de negocio | 21 | 200 | 179 |
+| Miniproyectos | 11 | 100 | 89 |
+| Entrevistas | 6 | 50 | 44 |
+| Simulaciones empresariales | 5 | 30 | 25 |
 | Propuestas de CV | 10 | 10 | 0 |
-| **Total** | **84** | **1 040** | **956** |
+| **Total** | **134** | **1 040** | **906** |
 
 
 ## Cómo crecerá la biblioteca
@@ -18,12 +18,12 @@ El objetivo de 1 040 actividades es una meta por entregas. El inventario se cuen
 
 | Área | Disponible | Para una práctica posterior |
 |---|---|---|
-| SQL Server y PostgreSQL | Uniones temporales, cohortes, ventanas, percentiles y planes | Índices compuestos, concurrencia y diferencias de rendimiento entre motores |
+| SQL Server y PostgreSQL | Uniones temporales, cohortes, ventanas, islas, percentiles, planes e índices compuestos | Concurrencia y diferencias de rendimiento entre motores |
 | Excel | Power Query, escenarios, matrices dinámicas y validaciones | Consolidación de archivos, modelo de datos y automatización de controles |
-| Power BI | Saldos, fechas alternativas, escenarios y porcentajes de selección | Medidas con dimensiones compartidas, rendimiento de visuales y modelos más grandes |
-| Python | Calidad, pruebas, vectorización y lectura por bloques | Diseño de procesos repetibles, medición de consumo y validación de esquemas |
+| Power BI | Saldos, parámetros, retención, fechas alternativas y porcentajes de selección | Medidas con dimensiones compartidas, rendimiento de visuales y modelos más grandes |
+| Python | Calidad, pruebas, vectorización, lectura por bloques y procesos repetibles | Medición de consumo y validación de esquemas |
 | Análisis y comunicación | Priorización, segmentación y defensa de decisiones | Ambigüedad, estimación, experimentación y presentación de resultados |
-| Azure, Spark y estadística | Tres retos y un miniproyecto de Azure, más cinco propuestas de CV | Prácticas progresivas cuando llegues a cada tema |
+| Azure, Spark y estadística | Cinco retos y un miniproyecto de Azure, más cinco propuestas de CV | Prácticas progresivas cuando llegues a cada tema |
 
 Power Automate, Power Apps y BigQuery ocupan una práctica opcional cada uno. No son prerrequisitos para la ruta principal.
 
