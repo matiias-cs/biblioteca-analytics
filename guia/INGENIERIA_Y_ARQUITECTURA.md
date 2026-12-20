@@ -1,10 +1,21 @@
 # Fundamentos de ingeniería y arquitectura de datos
 
-**Ruta para analistas · 74 actividades · Nivel básico a intermedio en arquitectura**
+**Ruta para analistas · 86 actividades · Nivel básico a intermedio en arquitectura**
 
 El objetivo es que puedas seguir una cifra desde el origen hasta un informe, encontrar dónde se alteró y corregirla sin perder el historial. Algunas tareas usan SQL, Python, Power BI o Excel a nivel avanzado. Puedes practicar el diseño en local sin contratar servicios.
 
 La **ingeniería de datos** se ocupa aquí de recibir, validar, transformar y actualizar datos. La **arquitectura de datos** define dónde se guardan, cómo se relacionan y qué versión consulta cada usuario. La [formación analítica](CASOS.md) tiene su propio espacio para formular preguntas, contrastar explicaciones y recomendar decisiones.
+
+## Recibir datos anidados y preparar la liquidación
+
+**Entrega 15 · 12 prácticas de Azure.** En el [laboratorio de Racimo](../azure/15/README.md) cada archivo trae una lista de bandejas dentro de cada envío. Puedes practicar el flujo en local y explorar la variante en Azure.
+
+| Objetivo | Fichas |
+|---|---|
+| Conservar cabeceras y detalle | [RT-328](../practicas/RT-328.md) · [RT-329](../practicas/RT-329.md) · [MP-059](../practicas/MP-059.md) |
+| Validar claves y calidad con Azure SQL | [RT-330](../practicas/RT-330.md) · [RT-332](../practicas/RT-332.md) · [MP-060](../practicas/MP-060.md) |
+| Controlar reenvíos y conocer Delta Lake | [RT-331](../practicas/RT-331.md) · [RT-333](../practicas/RT-333.md) · [EN-031](../practicas/EN-031.md) |
+| Elegir particiones y comprobar el cierre | [RT-334](../practicas/RT-334.md) · [RT-335](../practicas/RT-335.md) · [SE-025](../practicas/SE-025.md) |
 
 ## Del origen al informe de Power BI
 
@@ -103,4 +114,4 @@ Puedes guardar esta evidencia en las notas de la ficha. Usa **Guardar para repas
 
 **Alcance de las simulaciones.** El registro de cambios viene preparado. No se activa CDC en un servidor. Las carpetas locales representan funciones de almacenamiento. El ejercicio de medallón usa Spark local o SQL y el almacén de referencia se crea en una base temporal. Desplegar y administrar infraestructura no es necesario para esta ruta.
 
-[Entrega 14](ENTREGA_14.md) · [Entrega 13](ENTREGA_13.md) · [Entrega 12](ENTREGA_12.md) · [Entrega 11](ENTREGA_11.md) · [Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)
+[Entrega 15](ENTREGA_15.md) · [Entrega 14](ENTREGA_14.md) · [Entrega 13](ENTREGA_13.md) · [Entrega 12](ENTREGA_12.md) · [Entrega 11](ENTREGA_11.md) · [Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)

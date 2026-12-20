@@ -1,6 +1,6 @@
 # Casos de estudio
 
-**139 casos para practicar decisiones** · 22 con cifras públicas y 117 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
+**148 casos para practicar decisiones** · 22 con cifras públicas y 126 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
 
 ## 22 casos con cifras públicas
 
@@ -64,10 +64,19 @@ Asigna hasta dos puntos por fila. Usa cero si el elemento falta, uno si es parci
 
 Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a puntuarla. La comprobación de la cifra no califica la calidad del argumento.
 
-## 117 casos simulados
+## 126 casos simulados
 
 | Actividad | Herramienta o área | Modalidad | Tiempo |
 |---|---|---|---:|
+| [CN-140 · Ocho taras perdidas en la misma semana](../practicas/CN-140.md) | Herramienta libre | Semiguiada | 45 min |
+| [CN-141 · La política de congelar todo el envío](../practicas/CN-141.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-142 · Turno de revisión con 50 cupos](../practicas/CN-142.md) | Herramienta libre | Independiente | 40 min |
+| [CN-143 · El bono por calidad de la zona](../practicas/CN-143.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-144 · La campaña que ganó dos veces](../practicas/CN-144.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-145 · El proveedor promete un 90 por ciento](../practicas/CN-145.md) | Herramienta libre | Independiente | 45 min |
+| [CN-146 · ¿Se vende más o se pierde menos?](../practicas/CN-146.md) | Herramienta libre | Semiguiada | 40 min |
+| [CN-147 · ¿Cabe una segunda ronda de mensajes?](../practicas/CN-147.md) | Herramienta libre | Exploratoria | 50 min |
+| [CN-148 · La semana del titular optimista](../practicas/CN-148.md) | Herramienta libre | Independiente | 40 min |
 | [CN-130 · ¿Cerrar la función de tarde?](../practicas/CN-130.md) | Herramienta libre | Exploratoria | 45 min |
 | [CN-131 · La tarifa del matiné](../practicas/CN-131.md) | Herramienta libre | Semiguiada | 40 min |
 | [CN-132 · Un sol por cada entrada](../practicas/CN-132.md) | Herramienta libre | Independiente | 40 min |

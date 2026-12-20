@@ -46,6 +46,9 @@ pk.update(salas_bu='id_sala', funciones_bu='id_funcion', mov_bu='id_mov',
           medicion_bu='id_prueba', socios_es='id_socio', bajas_es='id_socio',
           uso_es='id_socio, mes', planes_es='plan_es', canales_es='origen')
 cadenas.update(['pelicula', 'modo', 'pagina', 'plan_es'])
+pk.update(fincas_ra='id_finca',tarifas_ra='variedad',envios_ra='id_envio',bandejas_ra='id_envio, posicion',
+          clubes_pi='id_club',jornadas_pi='id_club, dia',avisos_pi='id_club, dia')
+cadenas.update(['codigo','variedad','unidad','lectura'])
 def valor(c,s):
     if s=='': return 'NULL'
     if c in cadenas|fechas:
@@ -67,7 +70,7 @@ def escribir(motor,ruta,subdir='csv'):
             columnas=[]
             for c in nombres:
                 tp='DATE' if c in fechas else ('VARCHAR(24)' if c in cadenas else 'INT')
-                columnas.append(c+' '+tp+(' NULL' if c in ['real_min','espera_min','hasta'] else ' NOT NULL'))
+                columnas.append(c+' '+tp+(' NULL' if c in ['real_min','espera_min','hasta','tara_g'] else ' NOT NULL'))
             if tabla in pk:
                 columnas.append('PRIMARY KEY ('+pk[tabla]+')')
             f.write('CREATE TABLE lab_'+tabla+' (\n  '+',\n  '.join(columnas)+'\n);\n')
@@ -93,3 +96,4 @@ if __name__=='__main__':
         escribir(motor,base/'datos'/('carga_12_'+motor+'.sql'),'csv_12')
         escribir(motor,base/'datos'/('carga_13_'+motor+'.sql'),'csv_13')
         escribir(motor,base/'datos'/('carga_14_'+motor+'.sql'),'csv_14')
+        escribir(motor,base/'datos'/('carga_15_'+motor+'.sql'),'csv_15')
