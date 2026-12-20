@@ -1,10 +1,22 @@
 # Fundamentos de ingeniería y arquitectura de datos
 
-**Ruta para analistas · 38 actividades · Nivel básico a intermedio en arquitectura**
+**Ruta para analistas · 50 actividades · Nivel básico a intermedio en arquitectura**
 
 El objetivo es que puedas seguir una cifra desde el origen hasta un informe, encontrar dónde se alteró y corregirla sin perder el historial. Algunas tareas usan SQL, Python, Power BI o Excel a nivel avanzado. Puedes practicar el diseño en local sin contratar servicios.
 
 La **ingeniería de datos** se ocupa aquí de recibir, validar, transformar y actualizar datos. La **arquitectura de datos** define dónde se guardan, cómo se relacionan y qué versión consulta cada usuario. La [formación analítica](CASOS.md) tiene su propio espacio para formular preguntas, contrastar explicaciones y recomendar decisiones.
+
+## Del archivo corregido a una publicación recuperable
+
+**Entrega 12 · 12 prácticas de Azure.** En el [laboratorio de Solana](../azure/12/README.md) vas a distinguir la fecha de negocio de la llegada del dato, confirmar un lote una sola vez y comprobar qué información puede leer cada perfil. El simulador funciona sin cuenta. En la opción en la nube usa un entorno de ensayo y revisa el costo de cada servicio.
+
+| Objetivo | Fichas |
+|---|---|
+| Revisar identidad, conexión y permisos efectivos | [RT-256](../practicas/RT-256.md) · [RT-262](../practicas/RT-262.md) · [EN-023](../practicas/EN-023.md) |
+| Organizar la entrada y valorar la retención | [RT-257](../practicas/RT-257.md) · [RT-263](../practicas/RT-263.md) |
+| Probar una carga incremental y sus controles | [RT-258](../practicas/RT-258.md) · [RT-260](../practicas/RT-260.md) |
+| Construir una vista y reconocer periodos corregidos | [RT-259](../practicas/RT-259.md) · [RT-261](../practicas/RT-261.md) · [RT-264](../practicas/RT-264.md) |
+| Recuperar la publicación tras una interrupción | [MP-044](../practicas/MP-044.md) · [SE-022](../practicas/SE-022.md) |
 
 ## Del lago a un informe de garantías
 
@@ -67,4 +79,4 @@ Puedes guardar esta evidencia en las notas de la ficha. Usa **Guardar para repas
 
 **Alcance de las simulaciones.** El registro de cambios viene preparado. No se activa CDC en un servidor. Las carpetas locales representan funciones de almacenamiento. El ejercicio de medallón usa Spark local o SQL y el almacén de referencia se crea en una base temporal. Desplegar y administrar infraestructura no es necesario para esta ruta.
 
-[Entrega 11](ENTREGA_11.md) · [Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)
+[Entrega 12](ENTREGA_12.md) · [Entrega 11](ENTREGA_11.md) · [Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)

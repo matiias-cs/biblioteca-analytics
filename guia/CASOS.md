@@ -1,6 +1,6 @@
 # Casos de estudio
 
-**108 casos para practicar decisiones** · 22 con cifras públicas y 86 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
+**119 casos para practicar decisiones** · 22 con cifras públicas y 97 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
 
 ## 22 casos con cifras públicas
 
@@ -64,10 +64,21 @@ Asigna hasta dos puntos por fila. Usa cero si el elemento falta, uno si es parci
 
 Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a puntuarla. La comprobación de la cifra no califica la calidad del argumento.
 
-## 86 casos simulados
+## 97 casos simulados
 
 | Actividad | Herramienta o área | Modalidad | Tiempo |
 |---|---|---|---:|
+| [CN-109 · La factura que pide otra firma](../practicas/CN-109.md) | Herramienta libre | Independiente | 40 min |
+| [CN-110 · Un presupuesto para ampliar el cupo](../practicas/CN-110.md) | Herramienta libre | Exploratoria | 50 min |
+| [CN-111 · Una visita técnica para tres regiones](../practicas/CN-111.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-112 · El mapa de cobertura del regulador ficticio](../practicas/CN-112.md) | Herramienta libre | Independiente | 35 min |
+| [CN-113 · Un bono para el equipo de atención](../practicas/CN-113.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-114 · La promesa que cuesta S/ 600](../practicas/CN-114.md) | Herramienta libre | Independiente | 45 min |
+| [CN-115 · Cuántas horas reservar para los retornos](../practicas/CN-115.md) | Herramienta libre | Semiguiada | 40 min |
+| [CN-116 · Un indicador amarillo para cada canal](../practicas/CN-116.md) | Herramienta libre | Exploratoria | 35 min |
+| [CN-117 · ¿Cambiar de turno al equipo de refuerzo?](../practicas/CN-117.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-118 · La alerta de las 23:59](../practicas/CN-118.md) | Herramienta libre | Independiente | 40 min |
+| [CN-119 · Una campaña para evitar mensajes repetidos](../practicas/CN-119.md) | Herramienta libre | Exploratoria | 50 min |
 | [CN-101 · Una camioneta para seis destinos](../practicas/CN-101.md) | Herramienta libre | Independiente | 40 min |
 | [CN-102 · ¿De dónde llegaron las cajas de esta semana?](../practicas/CN-102.md) | Herramienta libre | Exploratoria | 35 min |
 | [CN-103 · El destino con más roturas](../practicas/CN-103.md) | Herramienta libre | Independiente | 45 min |
