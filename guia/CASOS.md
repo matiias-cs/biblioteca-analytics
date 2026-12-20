@@ -1,6 +1,6 @@
 # Casos de estudio
 
-**119 casos para practicar decisiones** · 22 con cifras públicas y 97 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
+**129 casos para practicar decisiones** · 22 con cifras públicas y 107 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
 
 ## 22 casos con cifras públicas
 
@@ -64,10 +64,20 @@ Asigna hasta dos puntos por fila. Usa cero si el elemento falta, uno si es parci
 
 Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a puntuarla. La comprobación de la cifra no califica la calidad del argumento.
 
-## 97 casos simulados
+## 107 casos simulados
 
 | Actividad | Herramienta o área | Modalidad | Tiempo |
 |---|---|---|---:|
+| [CN-120 · Negociar diez minutos más](../practicas/CN-120.md) | Herramienta libre | Independiente | 40 min |
+| [CN-121 · El margen que nunca llegó al comité](../practicas/CN-121.md) | Herramienta libre | Exploratoria | 50 min |
+| [CN-122 · El piloto de retornos vacíos](../practicas/CN-122.md) | Herramienta libre | Semiguiada | 45 min |
+| [CN-123 · La cuenta que pide un descuento](../practicas/CN-123.md) | Herramienta libre | Independiente | 50 min |
+| [CN-124 · Un único tablero para dos equipos](../practicas/CN-124.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-125 · ¿Empeoró la segunda mitad?](../practicas/CN-125.md) | Herramienta libre | Independiente | 45 min |
+| [CN-126 · Un técnico para cuatro ciudades](../practicas/CN-126.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-127 · El presupuesto del próximo sorteo](../practicas/CN-127.md) | Herramienta libre | Semiguiada | 50 min |
+| [CN-128 · La cola de reparaciones](../practicas/CN-128.md) | Herramienta libre | Independiente | 40 min |
+| [CN-129 · La multa por exceso de minutos](../practicas/CN-129.md) | Herramienta libre | Exploratoria | 45 min |
 | [CN-109 · La factura que pide otra firma](../practicas/CN-109.md) | Herramienta libre | Independiente | 40 min |
 | [CN-110 · Un presupuesto para ampliar el cupo](../practicas/CN-110.md) | Herramienta libre | Exploratoria | 50 min |
 | [CN-111 · Una visita técnica para tres regiones](../practicas/CN-111.md) | Herramienta libre | Exploratoria | 45 min |

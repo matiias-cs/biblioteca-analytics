@@ -1,16 +1,16 @@
 # Biblioteca de análisis de datos
 
-**Entrega 12 acumulativa** · 574 prácticas · 10 propuestas de CV · 31 negocios simulados · 22 casos con cifras públicas
+**Entrega 13 acumulativa** · 624 prácticas · 10 propuestas de CV · 33 negocios simulados · 22 casos con cifras públicas
 
-[Entrega 12](guia/ENTREGA_12.md) · [Azure en Solana](azure/12/README.md) · [68 cuadernos Jupyter](cuadernos/README.md) · [Ingeniería y arquitectura](guia/INGENIERIA_Y_ARQUITECTURA.md) · [119 casos de estudio](guia/CASOS.md) · [Conservar mi progreso](guia/EMPIEZA.md)
+[Entrega 13](guia/ENTREGA_13.md) · [Azure en Muelle](azure/13/README.md) · [77 cuadernos Jupyter](cuadernos/README.md) · [Ingeniería y arquitectura](guia/INGENIERIA_Y_ARQUITECTURA.md) · [129 casos de estudio](guia/CASOS.md) · [Conservar mi progreso](guia/EMPIEZA.md)
 
-**50 actividades nuevas.** Averigua [por qué una carga se saltó cuatro eventos](cuadernos/RT-258.ipynb), intenta [recuperar una liquidación](practicas/SE-022.md) o defiende [si corresponde pagar el bono de atención](practicas/CN-113.md). Para empezar desde cero en Jupyter prueba [RT-002](cuadernos/RT-002.ipynb). Extrae el ZIP completo antes de ejecutar las celdas.
+**50 actividades nuevas.** Averigua [por qué una copia exitosa puede ser incorrecta](cuadernos/RT-281.ipynb), [reconstruye un cierre con tres fuentes](practicas/SE-023.md) o [decide qué equipos inspeccionar con presupuesto limitado](cuadernos/MP-051.ipynb). Extrae el ZIP completo antes de ejecutar las celdas y abre `INICIO.html` para encontrar las fichas por tema, tiempo y modalidad.
 
-La entrega 12 incluye 12 prácticas de Azure en ingeniería y arquitectura, 18 técnicas y 20 de formación analítica. Puedes resolver la ruta de Azure en local. El índice acumula 30 sesiones de una hora, 285 verificadores de tablas y 537 comprobaciones numéricas.
+La entrega 13 incluye 12 prácticas de Azure en ingeniería y arquitectura, 19 técnicas y 19 de formación analítica. Puedes resolver la ruta de Azure en local. El índice acumula 35 sesiones de una hora, 329 verificadores de tablas y 585 comprobaciones numéricas.
 
-[Grupo 12 en PostgreSQL](datos/carga_12_postgresql.sql) · [Grupo 12 en SQL Server o Azure SQL](datos/carga_12_sqlserver.sql) · [Medir rendimiento](guia/RENDIMIENTO.md)
+[Grupo 13 en PostgreSQL](datos/carga_13_postgresql.sql) · [Grupo 13 en SQL Server o Azure SQL](datos/carga_13_sqlserver.sql) · [Medir rendimiento](guia/RENDIMIENTO.md)
 
-[Entrega 11](guia/ENTREGA_11.md) · [Entrega 10](guia/ENTREGA_10.md) · [Entrega 09](guia/ENTREGA_09.md) · [Entrega 08](guia/ENTREGA_08.md) · [Entrega 07](guia/ENTREGA_07.md) · [Entrega 06](guia/ENTREGA_06.md) · [Entrega 05](guia/ENTREGA_05.md) · [Entrega 04](guia/ENTREGA_04.md) · [Entrega 03](guia/ENTREGA_03.md) · [Entrega 02](guia/ENTREGA_02.md)
+[Entrega 12](guia/ENTREGA_12.md) · [Entrega 11](guia/ENTREGA_11.md) · [Entrega 10](guia/ENTREGA_10.md) · [Entrega 09](guia/ENTREGA_09.md) · [Entrega 08](guia/ENTREGA_08.md) · [Entrega 07](guia/ENTREGA_07.md) · [Entrega 06](guia/ENTREGA_06.md) · [Entrega 05](guia/ENTREGA_05.md) · [Entrega 04](guia/ENTREGA_04.md) · [Entrega 03](guia/ENTREGA_03.md) · [Entrega 02](guia/ENTREGA_02.md)
 
 **Si empiezas desde la primera entrega**, abre [RT-001](practicas/RT-001.md) o [RA-001](practicas/RA-001.md). **En tu computadora** extrae toda la carpeta y abre [INICIO.html](INICIO.html) en un navegador. El índice funciona sin servidor y guarda el avance en ese navegador si permite almacenamiento local. Exporta una copia del progreso antes de cambiar de carpeta, navegador o versión.
 
@@ -25,6 +25,15 @@ La entrega 12 incluye 12 prácticas de Azure en ingeniería y arquitectura, 18 t
 | Power BI hasta DAX | [RT-004](practicas/RT-004.md) · [RT-008](practicas/RT-008.md) · [RT-011](practicas/RT-011.md) · [MP-001](practicas/MP-001.md) |
 | Python con pruebas | [RT-002](practicas/RT-002.md) · [RT-006](practicas/RT-006.md) · [RT-010](practicas/RT-010.md) · [SE-001](practicas/SE-001.md) |
 | Criterio y comunicación | [RA-001](practicas/RA-001.md) · [CN-001](practicas/CN-001.md) · [CN-002](practicas/CN-002.md) · [RA-002](practicas/RA-002.md) · [EN-001](practicas/EN-001.md) · [EN-002](practicas/EN-002.md) |
+
+## Rutas de la entrega 13
+
+| Para practicar | Punto de partida |
+|---|---|
+| Azure y arquitectura de datos | [RT-280](practicas/RT-280.md) · [RT-282](practicas/RT-282.md) · [RT-287](practicas/RT-287.md) · [MP-048](practicas/MP-048.md) · [MP-049](practicas/MP-049.md) |
+| Excel y Power BI | [RT-289](practicas/RT-289.md) · [RT-291](practicas/RT-291.md) · [RT-294](practicas/RT-294.md) · [RT-296](practicas/RT-296.md) · [RT-298](practicas/RT-298.md) · [RT-301](practicas/RT-301.md) · [MP-052](practicas/MP-052.md) |
+| SQL, Python y PySpark | [RT-285](practicas/RT-285.md) · [RT-288](practicas/RT-288.md) · [RT-290](practicas/RT-290.md) · [RT-292](practicas/RT-292.md) · [RT-293](practicas/RT-293.md) · [RT-297](practicas/RT-297.md) · [RT-299](practicas/RT-299.md) · [RT-303](practicas/RT-303.md) |
+| Criterio, comunicación y decisiones | [RA-087](practicas/RA-087.md) · [CN-121](practicas/CN-121.md) · [CN-125](practicas/CN-125.md) · [CN-128](practicas/CN-128.md) · [EN-028](practicas/EN-028.md) |
 
 ## Rutas de la entrega 12
 
@@ -150,6 +159,61 @@ La entrega 12 incluye 12 prácticas de Azure en ingeniería y arquitectura, 18 t
 | Python | [RT-067](practicas/RT-067.md) · [RT-071](practicas/RT-071.md) · [RT-075](practicas/RT-075.md) · [RT-079](practicas/RT-079.md) · [RT-083](practicas/RT-083.md) · [RT-086](practicas/RT-086.md) |
 | Azure SQL Database con alternativa local | [RT-088](practicas/RT-088.md) · [RT-089](practicas/RT-089.md) |
 | Preguntas de negocio y entrevistas | [RA-018](practicas/RA-018.md) · [CN-024](practicas/CN-024.md) · [CN-026](practicas/CN-026.md) · [EN-007](practicas/EN-007.md) · [EN-008](practicas/EN-008.md) · [SE-006](practicas/SE-006.md) |
+
+## Decimotercera entrega
+
+| Actividad | Herramienta o área | Modalidad | Tiempo |
+|---|---|---|---:|
+| [RT-280 · ¿Llegaron los tres archivos?](practicas/RT-280.md) | Azure Data Lake Storage Gen2 y Azure Data Factory | Guiada | 40 min |
+| [RT-281 · La copia en verde que no cuadra](practicas/RT-281.md) | Azure Data Factory y Python | Semiguiada | 50 min |
+| [RT-282 · La última fuente marca la hora](practicas/RT-282.md) | Azure SQL Database o PostgreSQL | Independiente | 55 min |
+| [RT-283 · Los minutos que no se ven en el informe](practicas/RT-283.md) | Azure Data Factory | Semiguiada | 35 min |
+| [RT-284 · Un reintento borró un cierre bueno](practicas/RT-284.md) | Azure SQL Database o PostgreSQL | Independiente | 45 min |
+| [RT-285 · Un viaje con demasiados peajes](practicas/RT-285.md) | Azure SQL Database o PostgreSQL | Semiguiada | 55 min |
+| [RT-286 · Diez minutos para una sola fuente](practicas/RT-286.md) | Azure Data Factory y Python | Exploratoria | 50 min |
+| [RT-287 · Dos ejecuciones llaman a la misma puerta](practicas/RT-287.md) | Azure SQL Database | Independiente | 45 min |
+| [RT-288 · A quién le toca el último céntimo](practicas/RT-288.md) | SQL Server o PostgreSQL | Independiente | 60 min |
+| [RT-289 · Los viajes que salen en rojo](practicas/RT-289.md) | Excel | Guiada | 40 min |
+| [RT-290 · Kilos o paquetes, ¿quién paga?](practicas/RT-290.md) | Python | Exploratoria | 60 min |
+| [RT-291 · El total de viajes se niega a sumar](practicas/RT-291.md) | Power BI | Independiente | 40 min |
+| [RT-292 · Menos filas en tránsito](practicas/RT-292.md) | PySpark | Semiguiada | 60 min |
+| [RT-293 · Que quepa en memoria](practicas/RT-293.md) | Python | Independiente | 45 min |
+| [RT-294 · Un recargo y dos redondeos](practicas/RT-294.md) | Power BI | Exploratoria | 50 min |
+| [RT-295 · Una lupa para cada estrato](practicas/RT-295.md) | SQL Server o PostgreSQL | Semiguiada | 45 min |
+| [RT-296 · La celda vacía que cambia la tasa](practicas/RT-296.md) | Excel | Guiada | 40 min |
+| [RT-297 · Una muestra con la balanza inclinada](practicas/RT-297.md) | Python | Semiguiada | 50 min |
+| [RT-298 · Cuando el segmentador mueve el denominador](practicas/RT-298.md) | Power BI | Independiente | 45 min |
+| [RT-299 · La trampa de los modelos](practicas/RT-299.md) | SQL Server o PostgreSQL | Exploratoria | 50 min |
+| [RT-300 · Si faltara una semana](practicas/RT-300.md) | Python | Exploratoria | 45 min |
+| [RT-301 · ¿Cuánto cuesta terminar la revisión?](practicas/RT-301.md) | Excel | Semiguiada | 50 min |
+| [RT-302 · Un cero que merece otra mirada](practicas/RT-302.md) | SQL Server o PostgreSQL | Independiente | 40 min |
+| [RT-303 · Dos fallas escondidas en la tanda](practicas/RT-303.md) | Python | Exploratoria | 55 min |
+| [RA-083 · Dos informes de puntualidad](practicas/RA-083.md) | Razonamiento | Independiente | 20 min |
+| [RA-084 · ¿El Norte debería cerrar?](practicas/RA-084.md) | Razonamiento | Exploratoria | 25 min |
+| [RA-085 · ¿Cliente rentable o viaje rentable?](practicas/RA-085.md) | Razonamiento | Independiente | 20 min |
+| [RA-086 · Cuatro equipos de cada diez](practicas/RA-086.md) | Razonamiento | Semiguiada | 20 min |
+| [RA-087 · Dos talleres empatados](practicas/RA-087.md) | Razonamiento | Exploratoria | 20 min |
+| [RA-088 · La cifra que no puedes prometer](practicas/RA-088.md) | Razonamiento | Independiente | 20 min |
+| [RA-089 · El indicador que premia revisar menos](practicas/RA-089.md) | Razonamiento | Exploratoria | 25 min |
+| [CN-120 · Negociar diez minutos más](practicas/CN-120.md) | Herramienta libre | Independiente | 40 min |
+| [CN-121 · El margen que nunca llegó al comité](practicas/CN-121.md) | Herramienta libre | Exploratoria | 50 min |
+| [CN-122 · El piloto de retornos vacíos](practicas/CN-122.md) | Herramienta libre | Semiguiada | 45 min |
+| [CN-123 · La cuenta que pide un descuento](practicas/CN-123.md) | Herramienta libre | Independiente | 50 min |
+| [CN-124 · Un único tablero para dos equipos](practicas/CN-124.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-125 · ¿Empeoró la segunda mitad?](practicas/CN-125.md) | Herramienta libre | Independiente | 45 min |
+| [CN-126 · Un técnico para cuatro ciudades](practicas/CN-126.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-127 · El presupuesto del próximo sorteo](practicas/CN-127.md) | Herramienta libre | Semiguiada | 50 min |
+| [CN-128 · La cola de reparaciones](practicas/CN-128.md) | Herramienta libre | Independiente | 40 min |
+| [CN-129 · La multa por exceso de minutos](practicas/CN-129.md) | Herramienta libre | Exploratoria | 45 min |
+| [MP-048 · Un cierre que sabe esperar](practicas/MP-048.md) | Azure Data Factory, Azure Data Lake Storage Gen2 y Azure SQL | Independiente | 2–3 h |
+| [MP-049 · Un almacén para los viajes vacíos](practicas/MP-049.md) | Azure SQL Database y Power BI | Exploratoria | 3–4 h |
+| [MP-050 · La tarifa que rescata 25 viajes](practicas/MP-050.md) | Python y Excel | Independiente | 2–3 h |
+| [MP-051 · La maleta del inspector](practicas/MP-051.md) | Python y Power BI | Exploratoria | 3–4 h |
+| [MP-052 · Un panel que explique la muestra](practicas/MP-052.md) | SQL Server o PostgreSQL y Power BI | Independiente | 2–3 h |
+| [EN-026 · Explica el día 8 en noventa segundos](practicas/EN-026.md) | Azure Data Factory | Independiente | 20 min |
+| [EN-027 · Explícale el total al director comercial](practicas/EN-027.md) | Comunicación | Independiente | 20 min |
+| [EN-028 · ¿De qué dato desconfiarías primero?](practicas/EN-028.md) | Entrevista analítica | Exploratoria | 20 min |
+| [SE-023 · El cierre de las tres carpetas](practicas/SE-023.md) | Azure Data Factory y Azure SQL Database | Independiente | 60 min |
 
 ## Duodécima entrega
 

@@ -38,6 +38,10 @@ pk.update(plantas='id_planta', registro_sol='id_evento', catalogo_sol='lote',
           accesos_sol='perfil, objeto, accion', motivos='motivo', consultas='id_caso',
           contactos='id_contacto')
 cadenas.update(['perfil', 'objeto', 'accion', 'actor', 'motivo'])
+pk.update(recorridos='id_ruta',bultos='id_bulto',peajes='id_peaje',
+          contrato_mu='dia, fuente', intentos_mu='dia, fuente, intento',
+          talleres='id_taller',unidades='id_unidad',inspecciones='id_unidad')
+cadenas.update(['tramo','cuenta_mu','ciudad','riesgo','modelo'])
 def valor(c,s):
     if s=='': return 'NULL'
     if c in cadenas|fechas:
@@ -83,3 +87,4 @@ if __name__=='__main__':
         escribir(motor,base/'datos'/('carga_10_'+motor+'.sql'),'csv_10')
         escribir(motor,base/'datos'/('carga_11_'+motor+'.sql'),'csv_11')
         escribir(motor,base/'datos'/('carga_12_'+motor+'.sql'),'csv_12')
+        escribir(motor,base/'datos'/('carga_13_'+motor+'.sql'),'csv_13')
