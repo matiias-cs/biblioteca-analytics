@@ -1,6 +1,6 @@
-# Jupyter · 77 cuadernos de práctica
+# Jupyter · 87 cuadernos de práctica
 
-En esta edición de la entrega 13 encontrarás **58 retos, 16 miniproyectos y 3 simulaciones**. Son las mismas actividades de la biblioteca con un espacio para resolverlas. Conservan sus identificadores, reglas y soluciones de referencia.
+En esta edición de la entrega 14 encontrarás **65 retos, 19 miniproyectos y 3 simulaciones**. Son las mismas actividades de la biblioteca con un espacio para resolverlas. Conservan sus identificadores, reglas y soluciones de referencia.
 
 Elige [RT-002](RT-002.ipynb) para auditar el cobro de una plataforma de audio, [RT-086](RT-086.ipynb) si prefieres empezar con orientación o [SE-003](SE-003.ipynb) si tienes una hora y te apetece resolver un incidente. Para PySpark empieza por [RT-158](RT-158.ipynb).
 
@@ -21,7 +21,7 @@ python -m pip install jupyterlab pandas numpy matplotlib
 
 Para usar JupyterLab, ejecuta `python -m jupyterlab` desde la carpeta de la biblioteca. Si ya trabajas en VS Code puedes instalar `ipykernel` en lugar de `jupyterlab`.
 
-**Solo para los ocho cuadernos de PySpark** · Las pruebas locales se hicieron con Python 3.12 y PySpark 3.5.5. Necesitas además Java en el entorno. Revisa que `java -version` funcione en tu terminal y que `JAVA_HOME`, si lo tienes definido, apunte a esa instalación. Si usas un entorno con otra versión de Python, puedes crear uno aparte para estas prácticas.
+**Solo para los nueve cuadernos de PySpark** · Las pruebas locales se hicieron con Python 3.12 y PySpark 3.5.5. Necesitas además Java en el entorno. Revisa que `java -version` funcione en tu terminal y que `JAVA_HOME`, si lo tienes definido, apunte a esa instalación. Si usas un entorno con otra versión de Python, puedes crear uno aparte para estas prácticas.
 
 ```bash
 python -m pip install pyspark==3.5.5
@@ -43,7 +43,7 @@ Las pistas son opcionales. El último apartado enlaza a la solución escrita y a
 
 Cada cuaderno tiene una pregunta numérica. En la celda de respuesta, reemplaza `None` por tu cálculo y ejecuta también la celda siguiente. Para un porcentaje, escribe por ejemplo `35.2` si obtuviste 35,2 %. El control admite también una coma decimal en un texto. Conserva el signo y la unidad solicitados.
 
-En 68 cuadernos puedes asignar a `resultado` un DataFrame de pandas o Spark con las columnas solicitadas. El orden de las filas es libre. El control compara nombres y orden de columnas, claves y valores. Si el índice contiene tu identificador, conviértelo en columna antes de validar. En Spark se recoge solo el resumen acotado. Exportar un CSV es opcional para la comprobación en el navegador.
+En 78 cuadernos puedes asignar a `resultado` un DataFrame de pandas o Spark con las columnas solicitadas. El orden de las filas es libre. El control compara nombres y orden de columnas, claves y valores. Si el índice contiene tu identificador, conviértelo en columna antes de validar. En Spark se recoge solo el resumen acotado. Exportar un CSV es opcional para la comprobación en el navegador.
 
 Los controles leen la referencia de `INICIO.html` en tu equipo. No guardan resultados en el índice. Marca tu avance en **Mi progreso** y guarda tus cuadernos por separado. Si cambias de versión, exporta antes las notas y estados a JSON y conserva tus archivos de trabajo.
 
@@ -55,7 +55,7 @@ Los controles leen la referencia de `INICIO.html` en tu equipo. No guardan resul
 
 ## Catálogo
 
-Los números de entrega indican cuándo se incorporó cada práctica. En el [índice local](../INICIO.html), el botón **77 cuadernos Jupyter** muestra esta selección y permite filtrar por tiempo y tipo. Los trabajos centrados en automatización, procesos por lotes y pruebas de rendimiento conservan su formato original.
+Los números de entrega indican cuándo se incorporó cada práctica. En el [índice local](../INICIO.html), el botón **87 cuadernos Jupyter** muestra esta selección y permite filtrar por tiempo y tipo. Los trabajos centrados en automatización, procesos por lotes y pruebas de rendimiento conservan su formato original.
 
 ### Entrega 01
 
@@ -198,5 +198,20 @@ Los números de entrega indican cuándo se incorporó cada práctica. En el [ín
 | [RT-303 · Dos fallas escondidas en la tanda](RT-303.ipynb) | Python | Exploratoria | 55 min |
 | [MP-050 · La tarifa que rescata 25 viajes](MP-050.ipynb) | Python y Excel | Independiente | 2–3 h |
 | [MP-051 · La maleta del inspector](MP-051.ipynb) | Python y Power BI | Exploratoria | 3–4 h |
+
+### Entrega 14
+
+| Práctica | Herramientas | Modalidad | Duración |
+|---|---|---|---|
+| [RT-305 · La recaudación cambia el lunes](RT-305.ipynb) | Azure SQL Database, Power BI y Python | Semiguiada | 50 min |
+| [RT-308 · ¿Basta con refrescar tres días?](RT-308.ipynb) | Azure SQL Database, Power BI y Python | Exploratoria | 55 min |
+| [RT-313 · Pocas salas y muchos movimientos](RT-313.ipynb) | PySpark | Semiguiada | 60 min |
+| [RT-316 · La última fila a cinco soles](RT-316.ipynb) | Python | Exploratoria | 50 min |
+| [RT-320 · Hasta dónde llega la curva](RT-320.ipynb) | Python | Semiguiada | 60 min |
+| [RT-324 · Vuelve a sortear las invitaciones](RT-324.ipynb) | Python | Exploratoria | 60 min |
+| [RT-326 · El mes en que se paga la captación](RT-326.ipynb) | Python | Exploratoria | 50 min |
+| [MP-055 · Dos cambios de cartelera por semana](MP-055.ipynb) | Python y Excel | Independiente | 2–3 h |
+| [MP-056 · ¿Cambiaría la decisión si esperas seis meses?](MP-056.ipynb) | Python y Power BI | Exploratoria | 2–3 h |
+| [MP-057 · Una alerta antes de la baja](MP-057.ipynb) | Python | Independiente | 2–3 h |
 
 [Volver a la biblioteca](../README.md) · [Guía de práctica](../guia/EMPIEZA.md)

@@ -1,10 +1,22 @@
 # Fundamentos de ingeniería y arquitectura de datos
 
-**Ruta para analistas · 62 actividades · Nivel básico a intermedio en arquitectura**
+**Ruta para analistas · 74 actividades · Nivel básico a intermedio en arquitectura**
 
 El objetivo es que puedas seguir una cifra desde el origen hasta un informe, encontrar dónde se alteró y corregirla sin perder el historial. Algunas tareas usan SQL, Python, Power BI o Excel a nivel avanzado. Puedes practicar el diseño en local sin contratar servicios.
 
 La **ingeniería de datos** se ocupa aquí de recibir, validar, transformar y actualizar datos. La **arquitectura de datos** define dónde se guardan, cómo se relacionan y qué versión consulta cada usuario. La [formación analítica](CASOS.md) tiene su propio espacio para formular preguntas, contrastar explicaciones y recomendar decisiones.
+
+## Del origen al informe de Power BI
+
+**Entrega 14 · 12 prácticas de Azure.** En el [laboratorio de Butaca](../azure/14/README.md) hay cinco carpetas de carga y cuatro semanas de funciones. Sigue el camino de una cifra hasta el tablero. Puedes trabajar con archivos locales y simular el cierre antes de conectarte a una base de prueba.
+
+| Objetivo | Fichas |
+|---|---|
+| Entender una conexión y sus límites | [RT-304](../practicas/RT-304.md) · [EN-029](../practicas/EN-029.md) |
+| Comparar cortes, ventanas y fronteras | [RT-305](../practicas/RT-305.md) · [RT-306](../practicas/RT-306.md) · [RT-308](../practicas/RT-308.md) |
+| Medir el rendimiento del modelo y del origen | [RT-307](../practicas/RT-307.md) · [RT-309](../practicas/RT-309.md) · [MP-053](../practicas/MP-053.md) |
+| Revisar el grano y localizar fechas afectadas | [RT-310](../practicas/RT-310.md) · [RT-311](../practicas/RT-311.md) · [MP-054](../practicas/MP-054.md) |
+| Diagnosticar un cierre equivocado | [SE-024](../practicas/SE-024.md) |
 
 ## Tres fuentes para un solo cierre
 
@@ -91,4 +103,4 @@ Puedes guardar esta evidencia en las notas de la ficha. Usa **Guardar para repas
 
 **Alcance de las simulaciones.** El registro de cambios viene preparado. No se activa CDC en un servidor. Las carpetas locales representan funciones de almacenamiento. El ejercicio de medallón usa Spark local o SQL y el almacén de referencia se crea en una base temporal. Desplegar y administrar infraestructura no es necesario para esta ruta.
 
-[Entrega 13](ENTREGA_13.md) · [Entrega 12](ENTREGA_12.md) · [Entrega 11](ENTREGA_11.md) · [Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)
+[Entrega 14](ENTREGA_14.md) · [Entrega 13](ENTREGA_13.md) · [Entrega 12](ENTREGA_12.md) · [Entrega 11](ENTREGA_11.md) · [Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)

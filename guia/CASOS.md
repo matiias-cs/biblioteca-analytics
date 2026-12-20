@@ -1,6 +1,6 @@
 # Casos de estudio
 
-**129 casos para practicar decisiones** · 22 con cifras públicas y 107 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
+**139 casos para practicar decisiones** · 22 con cifras públicas y 117 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
 
 ## 22 casos con cifras públicas
 
@@ -64,10 +64,20 @@ Asigna hasta dos puntos por fila. Usa cero si el elemento falta, uno si es parci
 
 Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a puntuarla. La comprobación de la cifra no califica la calidad del argumento.
 
-## 107 casos simulados
+## 117 casos simulados
 
 | Actividad | Herramienta o área | Modalidad | Tiempo |
 |---|---|---|---:|
+| [CN-130 · ¿Cerrar la función de tarde?](../practicas/CN-130.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-131 · La tarifa del matiné](../practicas/CN-131.md) | Herramienta libre | Semiguiada | 40 min |
+| [CN-132 · Un sol por cada entrada](../practicas/CN-132.md) | Herramienta libre | Independiente | 40 min |
+| [CN-133 · ¿Castigamos a la app?](../practicas/CN-133.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-134 · Solo podemos acelerar una página](../practicas/CN-134.md) | Herramienta libre | Independiente | 45 min |
+| [CN-135 · La campaña que gana en volumen](../practicas/CN-135.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-136 · Trescientas sillas para la bienvenida](../practicas/CN-136.md) | Herramienta libre | Independiente | 40 min |
+| [CN-137 · ¿Precio o contenido?](../practicas/CN-137.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-138 · El plan barato que recauda menos](../practicas/CN-138.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-139 · El mensaje del mes uno](../practicas/CN-139.md) | Herramienta libre | Independiente | 40 min |
 | [CN-120 · Negociar diez minutos más](../practicas/CN-120.md) | Herramienta libre | Independiente | 40 min |
 | [CN-121 · El margen que nunca llegó al comité](../practicas/CN-121.md) | Herramienta libre | Exploratoria | 50 min |
 | [CN-122 · El piloto de retornos vacíos](../practicas/CN-122.md) | Herramienta libre | Semiguiada | 45 min |

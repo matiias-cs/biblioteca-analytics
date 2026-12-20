@@ -622,6 +622,56 @@
 | [EN-027 · Explícale el total al director comercial](../practicas/EN-027.md) | Comunicación | Independiente | 20 min |
 | [EN-028 · ¿De qué dato desconfiarías primero?](../practicas/EN-028.md) | Entrevista analítica | Exploratoria | 20 min |
 | [SE-023 · El cierre de las tres carpetas](../practicas/SE-023.md) | Azure Data Factory y Azure SQL Database | Independiente | 60 min |
+| [RT-304 · Descargué un PBIDS, ¿y mi tablero?](../practicas/RT-304.md) | Azure SQL Database y Power BI | Guiada | 40 min |
+| [RT-305 · La recaudación cambia el lunes](../practicas/RT-305.md) | Azure SQL Database, Power BI y Python | Semiguiada | 50 min |
+| [RT-306 · La medianoche contada dos veces](../practicas/RT-306.md) | Azure SQL Database o PostgreSQL | Independiente | 45 min |
+| [RT-307 · Dos promesas para la misma página](../practicas/RT-307.md) | Azure SQL Database y Power BI | Exploratoria | 40 min |
+| [RT-308 · ¿Basta con refrescar tres días?](../practicas/RT-308.md) | Azure SQL Database, Power BI y Python | Exploratoria | 55 min |
+| [RT-309 · Que el filtro viaje al origen](../practicas/RT-309.md) | Azure SQL Database y Power BI | Semiguiada | 50 min |
+| [RT-310 · Hay una quinta carpeta en el lago](../practicas/RT-310.md) | Azure Data Factory y Azure Data Lake Storage Gen2 | Independiente | 45 min |
+| [RT-311 · El aforo se multiplicó en el almacén](../practicas/RT-311.md) | Azure SQL Database o PostgreSQL | Independiente | 55 min |
+| [RT-312 · ¿Qué porcentaje de la sala está ocupado?](../practicas/RT-312.md) | Power BI | Guiada | 40 min |
+| [RT-313 · Pocas salas y muchos movimientos](../practicas/RT-313.md) | PySpark | Semiguiada | 60 min |
+| [RT-314 · La reversa no es otra venta](../practicas/RT-314.md) | Excel | Semiguiada | 40 min |
+| [RT-315 · La marquesina de las tres mejores](../practicas/RT-315.md) | SQL Server o PostgreSQL | Independiente | 45 min |
+| [RT-316 · La última fila a cinco soles](../practicas/RT-316.md) | Python | Exploratoria | 50 min |
+| [RT-317 · El tablero que se congela de vez en cuando](../practicas/RT-317.md) | Power BI | Independiente | 45 min |
+| [RT-318 · Los socios que desaparecieron del cobro](../practicas/RT-318.md) | SQL Server o PostgreSQL | Semiguiada | 50 min |
+| [RT-319 · Buscar la primera sesión en el mes correcto](../practicas/RT-319.md) | Excel | Guiada | 40 min |
+| [RT-320 · Hasta dónde llega la curva](../practicas/RT-320.md) | Python | Semiguiada | 60 min |
+| [RT-321 · El triángulo que debe quedar en blanco](../practicas/RT-321.md) | Power BI | Independiente | 55 min |
+| [RT-322 · El saldo de socios al cerrar el mes](../practicas/RT-322.md) | SQL Server o PostgreSQL | Independiente | 45 min |
+| [RT-323 · ¿Cuánto queda de cada alta?](../practicas/RT-323.md) | Excel | Independiente | 50 min |
+| [RT-324 · Vuelve a sortear las invitaciones](../practicas/RT-324.md) | Python | Exploratoria | 60 min |
+| [RT-325 · Un proceso de facturación con memoria limitada](../practicas/RT-325.md) | Python | Independiente | 50 min |
+| [RT-326 · El mes en que se paga la captación](../practicas/RT-326.md) | Python | Exploratoria | 50 min |
+| [RT-327 · Dos meses sin entrar](../practicas/RT-327.md) | SQL Server o PostgreSQL | Independiente | 55 min |
+| [RA-090 · La foto del estreno](../practicas/RA-090.md) | Análisis de negocio | Independiente | 20 min |
+| [RA-091 · ¿Por qué faltan cuatro funciones?](../practicas/RA-091.md) | Análisis de negocio | Semiguiada | 20 min |
+| [RA-092 · Una cifra para cada reloj](../practicas/RA-092.md) | Análisis de negocio | Exploratoria | 25 min |
+| [RA-093 · La cohorte demasiado joven](../practicas/RA-093.md) | Análisis de negocio | Independiente | 20 min |
+| [RA-094 · Quien acepta la invitación](../practicas/RA-094.md) | Análisis de negocio | Exploratoria | 20 min |
+| [RA-095 · El aumento que cuesta dinero](../practicas/RA-095.md) | Análisis de negocio | Independiente | 25 min |
+| [RA-096 · El mes que no fue gratis](../practicas/RA-096.md) | Análisis de negocio | Semiguiada | 20 min |
+| [CN-130 · ¿Cerrar la función de tarde?](../practicas/CN-130.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-131 · La tarifa del matiné](../practicas/CN-131.md) | Herramienta libre | Semiguiada | 40 min |
+| [CN-132 · Un sol por cada entrada](../practicas/CN-132.md) | Herramienta libre | Independiente | 40 min |
+| [CN-133 · ¿Castigamos a la app?](../practicas/CN-133.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-134 · Solo podemos acelerar una página](../practicas/CN-134.md) | Herramienta libre | Independiente | 45 min |
+| [CN-135 · La campaña que gana en volumen](../practicas/CN-135.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-136 · Trescientas sillas para la bienvenida](../practicas/CN-136.md) | Herramienta libre | Independiente | 40 min |
+| [CN-137 · ¿Precio o contenido?](../practicas/CN-137.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-138 · El plan barato que recauda menos](../practicas/CN-138.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-139 · El mensaje del mes uno](../practicas/CN-139.md) | Herramienta libre | Independiente | 40 min |
+| [MP-053 · Del archivo de conexión al informe de taquilla](../practicas/MP-053.md) | Azure SQL Database y Power BI | Independiente | 2–3 h |
+| [MP-054 · Reparar solo los días afectados](../practicas/MP-054.md) | Azure Data Factory, Azure Data Lake Storage Gen2 y Azure SQL | Exploratoria | 3–4 h |
+| [MP-055 · Dos cambios de cartelera por semana](../practicas/MP-055.md) | Python y Excel | Independiente | 2–3 h |
+| [MP-056 · ¿Cambiaría la decisión si esperas seis meses?](../practicas/MP-056.md) | Python y Power BI | Exploratoria | 2–3 h |
+| [MP-057 · Una alerta antes de la baja](../practicas/MP-057.md) | Python | Independiente | 2–3 h |
+| [MP-058 · La factura y el tablero de fidelización](../practicas/MP-058.md) | SQL Server o PostgreSQL y Power BI | Independiente | 3–4 h |
+| [EN-029 · La conexión no es el informe](../practicas/EN-029.md) | Azure SQL Database y Power BI | Independiente | 20 min |
+| [EN-030 · El titular de cinco puntos](../practicas/EN-030.md) | Entrevista analítica | Exploratoria | 20 min |
+| [SE-024 · La utilidad que duró una reunión](../practicas/SE-024.md) | Azure SQL Database y Power BI | Independiente | 60 min |
 | [RT-013 · La alerta que aprendió a callarse](../practicas/opcionales/RT-013.md) | Power Automate | Guiada | 25 min |
 | [RT-014 · Una bandeja de bolsillo](../practicas/opcionales/RT-014.md) | Power Apps | Guiada | 30 min |
 | [RT-015 · Una zona sin entregas](../practicas/opcionales/RT-015.md) | BigQuery | Semiguiada | 25 min |
