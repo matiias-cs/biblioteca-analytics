@@ -723,6 +723,57 @@
 | [EN-031 · Explícale el reintento a la planta](../practicas/EN-031.md) | Azure Data Factory | Independiente | 20 min |
 | [EN-032 · Treinta segundos frente al director](../practicas/EN-032.md) | Comunicación analítica | Independiente | 20 min |
 | [SE-025 · A las seis salen las transferencias](../practicas/SE-025.md) | Azure SQL Database y Azure Data Factory | Exploratoria | 60 min |
+| [RT-353 · Tu primera petición al taller](../practicas/RT-353.md) | Python · API REST | Semiguiada | 40 min |
+| [RT-354 · Veinte páginas sin adivinar el cursor](../practicas/RT-354.md) | Python · API REST | Independiente | 50 min |
+| [RT-355 · El servidor te pide un segundo](../practicas/RT-355.md) | Python · API REST | Semiguiada | 45 min |
+| [RT-356 · Tres respuestas 200 que no merecen confianza](../practicas/RT-356.md) | Python · API REST | Exploratoria | 55 min |
+| [RT-357 · La revisión que llegó antes que su copia](../practicas/RT-357.md) | SQL Server o PostgreSQL | Independiente | 40 min |
+| [RT-358 · La carga se detiene entre dos tablas](../practicas/RT-358.md) | Python y SQLite | Independiente | 60 min |
+| [RT-359 · El archivo intermedio que sí llega a Azure](../practicas/RT-359.md) | Azure Data Factory · API REST | Exploratoria | 50 min |
+| [RT-360 · La tarifa cambia a mitad del mes](../practicas/RT-360.md) | Azure SQL Database o PostgreSQL | Independiente | 50 min |
+| [RT-361 · El mismo taller con cuatro grafías](../practicas/RT-361.md) | Python | Semiguiada | 40 min |
+| [RT-362 · El 5 de mayo no resuelve la ambigüedad](../practicas/RT-362.md) | Python | Independiente | 45 min |
+| [RT-363 · Una orden en tres colas](../practicas/RT-363.md) | Python | Independiente | 50 min |
+| [RT-364 · El catálogo debe fallar en voz alta](../practicas/RT-364.md) | Excel · Power Query | Semiguiada | 50 min |
+| [RT-365 · Las tres tablas que casi duplican el ingreso](../practicas/RT-365.md) | SQL Server o PostgreSQL | Exploratoria | 55 min |
+| [RT-366 · El cobro que cruzó de cliente](../practicas/RT-366.md) | Power BI | Independiente | 55 min |
+| [RT-367 · Tacna sigue teniendo una meta](../practicas/RT-367.md) | Power BI | Exploratoria | 55 min |
+| [RT-368 · Una devolución también es un movimiento](../practicas/RT-368.md) | SQL Server o PostgreSQL | Independiente | 40 min |
+| [RT-369 · La lista de cobro que se arma sola](../practicas/RT-369.md) | Python | Exploratoria | 45 min |
+| [RT-370 · Un reporte que se ejecuta desde la terminal](../practicas/RT-370.md) | Python | Independiente | 55 min |
+| [RT-371 · Graba una macro y quítale el ruido](../practicas/RT-371.md) | Excel VBA | Guiada | 35 min |
+| [RT-372 · Un filtro no borra órdenes](../practicas/RT-372.md) | Excel VBA | Semiguiada | 40 min |
+| [RT-373 · La semana se elige en una celda](../practicas/RT-373.md) | Excel VBA | Independiente | 45 min |
+| [RT-374 · No vuelvas a pintar 365 veces](../practicas/RT-374.md) | Excel VBA | Independiente | 50 min |
+| [RT-375 · Una ejecución fallida también deja rastro](../practicas/RT-375.md) | Excel VBA | Exploratoria | 45 min |
+| [RT-376 · Un PDF que no pisa el del viernes](../practicas/RT-376.md) | Excel VBA | Semiguiada | 40 min |
+| [RT-377 · El botón que debe decir «detente»](../practicas/RT-377.md) | Excel VBA | Exploratoria | 55 min |
+| [RA-105 · ¿Se procesaron 600 reparaciones?](../practicas/RA-105.md) | Análisis de negocio | Independiente | 20 min |
+| [RA-106 · ¿Qué versión conocías ese día?](../practicas/RA-106.md) | Análisis de negocio | Exploratoria | 25 min |
+| [RA-107 · El porcentaje depende de la pregunta](../practicas/RA-107.md) | Análisis de negocio | Semiguiada | 20 min |
+| [RA-108 · El coste ya estaba en la tabla](../practicas/RA-108.md) | Análisis de negocio | Independiente | 20 min |
+| [RA-109 · Llegar justo a tiempo también cuenta](../practicas/RA-109.md) | Análisis de negocio | Semiguiada | 20 min |
+| [RA-110 · Cero cobrado y cero pendiente](../practicas/RA-110.md) | Análisis de negocio | Exploratoria | 20 min |
+| [RA-111 · Una semana excelente no paga la siguiente](../practicas/RA-111.md) | Análisis de negocio | Independiente | 20 min |
+| [RA-112 · ¿Es mejor promediar los promedios?](../practicas/RA-112.md) | Análisis de negocio | Independiente | 20 min |
+| [CN-149 · El proveedor factura cada respuesta](../practicas/CN-149.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-150 · Tres órdenes más, muchos más cambios](../practicas/CN-150.md) | Herramienta libre | Independiente | 55 min |
+| [CN-151 · ¿Cuánto podrías publicar al tercer lote?](../practicas/CN-151.md) | Herramienta libre | Independiente | 55 min |
+| [CN-152 · La auditoría de una venta multiplicada](../practicas/CN-152.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-153 · Una devolución no es un impago total](../practicas/CN-153.md) | Herramienta libre | Independiente | 45 min |
+| [CN-154 · El semáforo que olvida una sede](../practicas/CN-154.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-155 · El taller gana diez minutos](../practicas/CN-155.md) | Herramienta libre | Semiguiada | 45 min |
+| [CN-156 · Los repuestos que no entraron al informe](../practicas/CN-156.md) | Herramienta libre | Exploratoria | 60 min |
+| [CN-157 · El correo del lunes necesita un dueño](../practicas/CN-157.md) | Herramienta libre | Exploratoria | 55 min |
+| [MP-065 · Una API, dos salidas y un cierre recuperable](../practicas/MP-065.md) | Python · API REST y SQLite | Independiente | 3–4 h |
+| [MP-066 · Modelo dimensional para tres equipos](../practicas/MP-066.md) | Azure SQL Database y Power BI | Exploratoria | 3–4 h |
+| [MP-067 · Pruebas que viajan con la limpieza](../practicas/MP-067.md) | Python | Independiente | 2–3 h |
+| [MP-068 · Cierre semanal con un botón](../practicas/MP-068.md) | Excel VBA | Independiente | 2–3 h |
+| [MP-069 · Control de calidad antes de emitir el PDF](../practicas/MP-069.md) | Excel VBA | Exploratoria | 2–3 h |
+| [MP-070 · Informe de operaciones con actualización controlada](../practicas/MP-070.md) | Power BI y Power Query | Exploratoria | 3–4 h |
+| [EN-033 · Defiende tu estrategia de reintentos](../practicas/EN-033.md) | API REST y ETL | Independiente | 20 min |
+| [EN-034 · ¿Por qué cambió el margen?](../practicas/EN-034.md) | Comunicación y control de reportes | Independiente | 20 min |
+| [SE-026 · Faltan veinte minutos y el cierre tiene un hueco](../practicas/SE-026.md) | API REST, ETL y Excel VBA | Exploratoria | 60 min |
 | [RT-013 · La alerta que aprendió a callarse](../practicas/opcionales/RT-013.md) | Power Automate | Guiada | 25 min |
 | [RT-014 · Una bandeja de bolsillo](../practicas/opcionales/RT-014.md) | Power Apps | Guiada | 30 min |
 | [RT-015 · Una zona sin entregas](../practicas/opcionales/RT-015.md) | BigQuery | Semiguiada | 25 min |

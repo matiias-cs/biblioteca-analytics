@@ -1,6 +1,6 @@
 # Casos de estudio
 
-**148 casos para practicar decisiones** · 22 con cifras públicas y 126 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
+**157 casos para practicar decisiones** · 22 con cifras públicas y 135 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
 
 ## 22 casos con cifras públicas
 
@@ -64,10 +64,19 @@ Asigna hasta dos puntos por fila. Usa cero si el elemento falta, uno si es parci
 
 Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a puntuarla. La comprobación de la cifra no califica la calidad del argumento.
 
-## 126 casos simulados
+## 135 casos simulados
 
 | Actividad | Herramienta o área | Modalidad | Tiempo |
 |---|---|---|---:|
+| [CN-149 · El proveedor factura cada respuesta](../practicas/CN-149.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-150 · Tres órdenes más, muchos más cambios](../practicas/CN-150.md) | Herramienta libre | Independiente | 55 min |
+| [CN-151 · ¿Cuánto podrías publicar al tercer lote?](../practicas/CN-151.md) | Herramienta libre | Independiente | 55 min |
+| [CN-152 · La auditoría de una venta multiplicada](../practicas/CN-152.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-153 · Una devolución no es un impago total](../practicas/CN-153.md) | Herramienta libre | Independiente | 45 min |
+| [CN-154 · El semáforo que olvida una sede](../practicas/CN-154.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-155 · El taller gana diez minutos](../practicas/CN-155.md) | Herramienta libre | Semiguiada | 45 min |
+| [CN-156 · Los repuestos que no entraron al informe](../practicas/CN-156.md) | Herramienta libre | Exploratoria | 60 min |
+| [CN-157 · El correo del lunes necesita un dueño](../practicas/CN-157.md) | Herramienta libre | Exploratoria | 55 min |
 | [CN-140 · Ocho taras perdidas en la misma semana](../practicas/CN-140.md) | Herramienta libre | Semiguiada | 45 min |
 | [CN-141 · La política de congelar todo el envío](../practicas/CN-141.md) | Herramienta libre | Exploratoria | 55 min |
 | [CN-142 · Turno de revisión con 50 cupos](../practicas/CN-142.md) | Herramienta libre | Independiente | 40 min |

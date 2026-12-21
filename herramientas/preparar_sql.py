@@ -49,6 +49,10 @@ cadenas.update(['pelicula', 'modo', 'pagina', 'plan_es'])
 pk.update(fincas_ra='id_finca',tarifas_ra='variedad',envios_ra='id_envio',bandejas_ra='id_envio, posicion',
           clubes_pi='id_club',jornadas_pi='id_club, dia',avisos_pi='id_club, dia')
 cadenas.update(['codigo','variedad','unidad','lectura'])
+pk.update(capturas_rp='evento', sedes_rp='id_sucursal', alias_rp='clave_rp',
+          precios_rp='id_tarifa', metas_rp='id_sucursal, semana', piezas_rp='id_pieza',
+          depositos_rp='id_abono', partes_rp='orden')
+cadenas.update(['local_rp','clave_rp','sede_txt','tipo_txt','dia_txt','min_txt','estado_rp'])
 def valor(c,s):
     if s=='': return 'NULL'
     if c in cadenas|fechas:
@@ -70,7 +74,7 @@ def escribir(motor,ruta,subdir='csv'):
             columnas=[]
             for c in nombres:
                 tp='DATE' if c in fechas else ('VARCHAR(24)' if c in cadenas else 'INT')
-                columnas.append(c+' '+tp+(' NULL' if c in ['real_min','espera_min','hasta','tara_g'] else ' NOT NULL'))
+                columnas.append(c+' '+tp+(' NULL' if c in ['real_min','espera_min','hasta','tara_g','dia_txt','min_txt'] else ' NOT NULL'))
             if tabla in pk:
                 columnas.append('PRIMARY KEY ('+pk[tabla]+')')
             f.write('CREATE TABLE lab_'+tabla+' (\n  '+',\n  '.join(columnas)+'\n);\n')
@@ -97,3 +101,4 @@ if __name__=='__main__':
         escribir(motor,base/'datos'/('carga_13_'+motor+'.sql'),'csv_13')
         escribir(motor,base/'datos'/('carga_14_'+motor+'.sql'),'csv_14')
         escribir(motor,base/'datos'/('carga_15_'+motor+'.sql'),'csv_15')
+        escribir(motor,base/'datos'/('carga_16_'+motor+'.sql'),'csv_16')

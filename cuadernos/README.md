@@ -1,6 +1,6 @@
-# Jupyter · 97 cuadernos de práctica
+# Jupyter · 107 cuadernos de práctica
 
-En esta edición de la entrega 15 encontrarás **72 retos, 22 miniproyectos y 3 simulaciones**. Son las mismas actividades de la biblioteca con un espacio para resolverlas. Conservan sus identificadores, reglas y soluciones de referencia.
+En esta edición de la entrega 16 encontrarás **80 retos, 24 miniproyectos y 3 simulaciones**. Son las mismas actividades de la biblioteca con un espacio para resolverlas. Conservan sus identificadores, reglas y soluciones de referencia.
 
 Elige [RT-002](RT-002.ipynb) para auditar el cobro de una plataforma de audio, [RT-086](RT-086.ipynb) si prefieres empezar con orientación o [SE-003](SE-003.ipynb) si tienes una hora y te apetece resolver un incidente. Para PySpark empieza por [RT-158](RT-158.ipynb).
 
@@ -43,7 +43,7 @@ Las pistas son opcionales. El último apartado enlaza a la solución escrita y a
 
 Cada cuaderno tiene una pregunta numérica. En la celda de respuesta, reemplaza `None` por tu cálculo y ejecuta también la celda siguiente. Para un porcentaje, escribe por ejemplo `35.2` si obtuviste 35,2 %. El control admite también una coma decimal en un texto. Conserva el signo y la unidad solicitados.
 
-En 88 cuadernos puedes asignar a `resultado` un DataFrame de pandas o Spark con las columnas solicitadas. El orden de las filas es libre. El control compara nombres y orden de columnas, claves y valores. Si el índice contiene tu identificador, conviértelo en columna antes de validar. En Spark se recoge solo el resumen acotado. Exportar un CSV es opcional para la comprobación en el navegador.
+En 98 cuadernos puedes asignar a `resultado` un DataFrame de pandas o Spark con las columnas solicitadas. El orden de las filas es libre. El control compara nombres y orden de columnas, claves y valores. Si el índice contiene tu identificador, conviértelo en columna antes de validar. En Spark se recoge solo el resumen acotado. Exportar un CSV es opcional para la comprobación en el navegador.
 
 Los controles leen la referencia de `INICIO.html` en tu equipo. No guardan resultados en el índice. Marca tu avance en **Mi progreso** y guarda tus cuadernos por separado. Si cambias de versión, exporta antes las notas y estados a JSON y conserva tus archivos de trabajo.
 
@@ -55,7 +55,7 @@ Los controles leen la referencia de `INICIO.html` en tu equipo. No guardan resul
 
 ## Catálogo
 
-Los números de entrega indican cuándo se incorporó cada práctica. En el [índice local](../INICIO.html), el botón **97 cuadernos Jupyter** muestra esta selección y permite filtrar por tiempo y tipo. Los trabajos centrados en automatización, procesos por lotes y pruebas de rendimiento conservan su formato original.
+Los números de entrega indican cuándo se incorporó cada práctica. En el [índice local](../INICIO.html), el botón **107 cuadernos Jupyter** muestra esta selección y permite filtrar por tiempo y tipo. Los trabajos centrados en automatización, procesos por lotes y pruebas de rendimiento conservan su formato original.
 
 ### Entrega 01
 
@@ -228,5 +228,20 @@ Los números de entrega indican cuándo se incorporó cada práctica. En el [ín
 | [MP-059 · De la báscula al lote conciliado](MP-059.ipynb) | Azure Data Factory y Python | Independiente | 2–3 h |
 | [MP-061 · Auditoría de una liquidación automática](MP-061.ipynb) | Python y Excel | Independiente | 2–3 h |
 | [MP-063 · La inversión detrás de los recordatorios](MP-063.ipynb) | Python y Excel | Exploratoria | 3–4 h |
+
+### Entrega 16
+
+| Práctica | Herramientas | Modalidad | Duración |
+|---|---|---|---|
+| [RT-353 · Tu primera petición al taller](RT-353.ipynb) | Python · API REST | Semiguiada | 40 min |
+| [RT-354 · Veinte páginas sin adivinar el cursor](RT-354.ipynb) | Python · API REST | Independiente | 50 min |
+| [RT-355 · El servidor te pide un segundo](RT-355.ipynb) | Python · API REST | Semiguiada | 45 min |
+| [RT-356 · Tres respuestas 200 que no merecen confianza](RT-356.ipynb) | Python · API REST | Exploratoria | 55 min |
+| [RT-361 · El mismo taller con cuatro grafías](RT-361.ipynb) | Python | Semiguiada | 40 min |
+| [RT-362 · El 5 de mayo no resuelve la ambigüedad](RT-362.ipynb) | Python | Independiente | 45 min |
+| [RT-363 · Una orden en tres colas](RT-363.ipynb) | Python | Independiente | 50 min |
+| [RT-369 · La lista de cobro que se arma sola](RT-369.ipynb) | Python | Exploratoria | 45 min |
+| [MP-065 · Una API, dos salidas y un cierre recuperable](MP-065.ipynb) | Python · API REST y SQLite | Independiente | 3–4 h |
+| [MP-067 · Pruebas que viajan con la limpieza](MP-067.ipynb) | Python | Independiente | 2–3 h |
 
 [Volver a la biblioteca](../README.md) · [Guía de práctica](../guia/EMPIEZA.md)

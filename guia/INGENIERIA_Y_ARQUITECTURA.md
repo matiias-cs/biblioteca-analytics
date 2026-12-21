@@ -1,10 +1,21 @@
 # Fundamentos de ingeniería y arquitectura de datos
 
-**Ruta para analistas · 86 actividades · Nivel básico a intermedio en arquitectura**
+**Ruta para analistas · 98 actividades · Nivel básico a intermedio en arquitectura**
 
 El objetivo es que puedas seguir una cifra desde el origen hasta un informe, encontrar dónde se alteró y corregirla sin perder el historial. Algunas tareas usan SQL, Python, Power BI o Excel a nivel avanzado. Puedes practicar el diseño en local sin contratar servicios.
 
 La **ingeniería de datos** se ocupa aquí de recibir, validar, transformar y actualizar datos. La **arquitectura de datos** define dónde se guardan, cómo se relacionan y qué versión consulta cada usuario. La [formación analítica](CASOS.md) tiene su propio espacio para formular preguntas, contrastar explicaciones y recomendar decisiones.
+
+## Del endpoint al cierre semanal
+
+**Entrega 16 · 12 prácticas de integración y modelado.** En el [laboratorio de Repara](../laboratorio/16/README.md) los mensajes, órdenes y movimientos de caja tienen claves diferentes. Puedes ejecutar el servicio y cargar en SQLite localmente. Azure es opcional.
+
+| Objetivo | Fichas |
+|---|---|
+| Leer una API y validar cobertura | [RT-353](../practicas/RT-353.md) · [RT-354](../practicas/RT-354.md) · [RT-355](../practicas/RT-355.md) · [RT-356](../practicas/RT-356.md) |
+| Resolver versiones y escribir transacciones | [RT-357](../practicas/RT-357.md) · [RT-358](../practicas/RT-358.md) · [MP-065](../practicas/MP-065.md) |
+| Integrar archivos y modelar vigencias | [RT-359](../practicas/RT-359.md) · [RT-360](../practicas/RT-360.md) · [MP-066](../practicas/MP-066.md) |
+| Explicar reintentos y recuperar un cierre | [EN-033](../practicas/EN-033.md) · [SE-026](../practicas/SE-026.md) |
 
 ## Recibir datos anidados y preparar la liquidación
 
@@ -114,4 +125,4 @@ Puedes guardar esta evidencia en las notas de la ficha. Usa **Guardar para repas
 
 **Alcance de las simulaciones.** El registro de cambios viene preparado. No se activa CDC en un servidor. Las carpetas locales representan funciones de almacenamiento. El ejercicio de medallón usa Spark local o SQL y el almacén de referencia se crea en una base temporal. Desplegar y administrar infraestructura no es necesario para esta ruta.
 
-[Entrega 15](ENTREGA_15.md) · [Entrega 14](ENTREGA_14.md) · [Entrega 13](ENTREGA_13.md) · [Entrega 12](ENTREGA_12.md) · [Entrega 11](ENTREGA_11.md) · [Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)
+[Entrega 16](ENTREGA_16.md) · [Entrega 15](ENTREGA_15.md) · [Entrega 14](ENTREGA_14.md) · [Entrega 13](ENTREGA_13.md) · [Entrega 12](ENTREGA_12.md) · [Entrega 11](ENTREGA_11.md) · [Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)

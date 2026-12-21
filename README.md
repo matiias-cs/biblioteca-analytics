@@ -1,16 +1,16 @@
 # Biblioteca de análisis de datos
 
-**Entrega 15 acumulativa** · 725 prácticas · 10 propuestas de CV · 37 negocios simulados · 22 casos con cifras públicas
+**Entrega 16 acumulativa** · 776 prácticas · 10 propuestas de CV · 38 negocios simulados · 22 casos con cifras públicas
 
-[Entrega 15](guia/ENTREGA_15.md) · [Azure con Racimo](azure/15/README.md) · [97 cuadernos Jupyter](cuadernos/README.md) · [Ingeniería y arquitectura](guia/INGENIERIA_Y_ARQUITECTURA.md) · [148 casos de estudio](guia/CASOS.md) · [Conservar mi progreso](guia/EMPIEZA.md)
+[Entrega 16](guia/ENTREGA_16.md) · [Laboratorio de Repara](laboratorio/16/README.md) · [107 cuadernos Jupyter](cuadernos/README.md) · [Ingeniería y arquitectura](guia/INGENIERIA_Y_ARQUITECTURA.md) · [157 casos de estudio](guia/CASOS.md) · [Conservar mi progreso](guia/EMPIEZA.md)
 
-**51 actividades nuevas.** Decide [cómo tratar los pesos atípicos](cuadernos/RT-338.ipynb), [recupera un cierre incompleto](practicas/SE-025.md) o [evalúa una campaña de SMS](cuadernos/RT-344.ipynb).
+**51 actividades nuevas.** [Consulta una API local](cuadernos/RT-353.ipynb), [limpia los datos](cuadernos/RT-361.ipynb), [construye el ETL](cuadernos/MP-065.ipynb) o [automatiza el informe con macros](practicas/RT-371.md).
 
-La entrega 15 incluye 12 prácticas de Azure en ingeniería y arquitectura, 21 técnicas y 18 de formación analítica. Puedes completar la ruta de Azure en local. Para practicar sin conexión, extrae el ZIP completo y abre INICIO.html.
+Practica con una cadena simulada de talleres. El laboratorio ofrece seis escenarios de API, un parte de referencia para empezar por reportes y módulos VBA separados para Excel de escritorio. Para practicar sin conexión, extrae el ZIP completo y abre INICIO.html.
 
-[Grupo 15 en PostgreSQL](datos/carga_15_postgresql.sql) · [Grupo 15 en SQL Server o Azure SQL](datos/carga_15_sqlserver.sql) · [Medir rendimiento](guia/RENDIMIENTO.md)
+[Grupo 16 en PostgreSQL](datos/carga_16_postgresql.sql) · [Grupo 16 en SQL Server o Azure SQL](datos/carga_16_sqlserver.sql) · [Medir rendimiento](guia/RENDIMIENTO.md)
 
-[Entrega 14](guia/ENTREGA_14.md) · [Entrega 13](guia/ENTREGA_13.md) · [Entrega 12](guia/ENTREGA_12.md) · [Entrega 11](guia/ENTREGA_11.md) · [Entrega 10](guia/ENTREGA_10.md) · [Entrega 09](guia/ENTREGA_09.md) · [Entrega 08](guia/ENTREGA_08.md) · [Entrega 07](guia/ENTREGA_07.md) · [Entrega 06](guia/ENTREGA_06.md) · [Entrega 05](guia/ENTREGA_05.md) · [Entrega 04](guia/ENTREGA_04.md) · [Entrega 03](guia/ENTREGA_03.md) · [Entrega 02](guia/ENTREGA_02.md)
+[Entrega 15](guia/ENTREGA_15.md) · [Entrega 14](guia/ENTREGA_14.md) · [Entrega 13](guia/ENTREGA_13.md) · [Entrega 12](guia/ENTREGA_12.md) · [Entrega 11](guia/ENTREGA_11.md) · [Entrega 10](guia/ENTREGA_10.md) · [Entrega 09](guia/ENTREGA_09.md) · [Entrega 08](guia/ENTREGA_08.md) · [Entrega 07](guia/ENTREGA_07.md) · [Entrega 06](guia/ENTREGA_06.md) · [Entrega 05](guia/ENTREGA_05.md) · [Entrega 04](guia/ENTREGA_04.md) · [Entrega 03](guia/ENTREGA_03.md) · [Entrega 02](guia/ENTREGA_02.md)
 
 **Si empiezas desde la primera entrega**, abre [RT-001](practicas/RT-001.md) o [RA-001](practicas/RA-001.md). **En tu computadora** extrae toda la carpeta y abre [INICIO.html](INICIO.html) en un navegador. El índice funciona sin servidor y guarda el avance en ese navegador si permite almacenamiento local. Exporta una copia del progreso antes de cambiar de carpeta, navegador o versión.
 
@@ -25,6 +25,15 @@ La entrega 15 incluye 12 prácticas de Azure en ingeniería y arquitectura, 21 t
 | Power BI hasta DAX | [RT-004](practicas/RT-004.md) · [RT-008](practicas/RT-008.md) · [RT-011](practicas/RT-011.md) · [MP-001](practicas/MP-001.md) |
 | Python con pruebas | [RT-002](practicas/RT-002.md) · [RT-006](practicas/RT-006.md) · [RT-010](practicas/RT-010.md) · [SE-001](practicas/SE-001.md) |
 | Criterio y comunicación | [RA-001](practicas/RA-001.md) · [CN-001](practicas/CN-001.md) · [CN-002](practicas/CN-002.md) · [RA-002](practicas/RA-002.md) · [EN-001](practicas/EN-001.md) · [EN-002](practicas/EN-002.md) |
+
+## Rutas de la entrega 16
+
+| Para practicar | Punto de partida |
+|---|---|
+| Paginación y errores de una API | [RT-353](practicas/RT-353.md) · [RT-354](practicas/RT-354.md) · [RT-355](practicas/RT-355.md) · [RT-356](practicas/RT-356.md) · [EN-033](practicas/EN-033.md) |
+| ETL y calidad | [RT-357](practicas/RT-357.md) · [RT-358](practicas/RT-358.md) · [RT-361](practicas/RT-361.md) · [RT-362](practicas/RT-362.md) · [RT-363](practicas/RT-363.md) · [MP-065](practicas/MP-065.md) · [MP-067](practicas/MP-067.md) |
+| Modelado de datos | [RT-360](practicas/RT-360.md) · [RT-365](practicas/RT-365.md) · [RT-366](practicas/RT-366.md) · [RT-367](practicas/RT-367.md) · [MP-066](practicas/MP-066.md) |
+| Automatización y VBA | [RT-370](practicas/RT-370.md) · [RT-371](practicas/RT-371.md) · [RT-374](practicas/RT-374.md) · [RT-376](practicas/RT-376.md) · [MP-068](practicas/MP-068.md) · [MP-069](practicas/MP-069.md) · [MP-070](practicas/MP-070.md) · [SE-026](practicas/SE-026.md) |
 
 ## Rutas de la entrega 15
 
@@ -177,6 +186,62 @@ La entrega 15 incluye 12 prácticas de Azure en ingeniería y arquitectura, 21 t
 | Python | [RT-067](practicas/RT-067.md) · [RT-071](practicas/RT-071.md) · [RT-075](practicas/RT-075.md) · [RT-079](practicas/RT-079.md) · [RT-083](practicas/RT-083.md) · [RT-086](practicas/RT-086.md) |
 | Azure SQL Database con alternativa local | [RT-088](practicas/RT-088.md) · [RT-089](practicas/RT-089.md) |
 | Preguntas de negocio y entrevistas | [RA-018](practicas/RA-018.md) · [CN-024](practicas/CN-024.md) · [CN-026](practicas/CN-026.md) · [EN-007](practicas/EN-007.md) · [EN-008](practicas/EN-008.md) · [SE-006](practicas/SE-006.md) |
+
+## Decimosexta entrega
+
+| Actividad | Herramienta o área | Modalidad | Tiempo |
+|---|---|---|---:|
+| [RT-353 · Tu primera petición al taller](practicas/RT-353.md) | Python · API REST | Semiguiada | 40 min |
+| [RT-354 · Veinte páginas sin adivinar el cursor](practicas/RT-354.md) | Python · API REST | Independiente | 50 min |
+| [RT-355 · El servidor te pide un segundo](practicas/RT-355.md) | Python · API REST | Semiguiada | 45 min |
+| [RT-356 · Tres respuestas 200 que no merecen confianza](practicas/RT-356.md) | Python · API REST | Exploratoria | 55 min |
+| [RT-357 · La revisión que llegó antes que su copia](practicas/RT-357.md) | SQL Server o PostgreSQL | Independiente | 40 min |
+| [RT-358 · La carga se detiene entre dos tablas](practicas/RT-358.md) | Python y SQLite | Independiente | 60 min |
+| [RT-359 · El archivo intermedio que sí llega a Azure](practicas/RT-359.md) | Azure Data Factory · API REST | Exploratoria | 50 min |
+| [RT-360 · La tarifa cambia a mitad del mes](practicas/RT-360.md) | Azure SQL Database o PostgreSQL | Independiente | 50 min |
+| [RT-361 · El mismo taller con cuatro grafías](practicas/RT-361.md) | Python | Semiguiada | 40 min |
+| [RT-362 · El 5 de mayo no resuelve la ambigüedad](practicas/RT-362.md) | Python | Independiente | 45 min |
+| [RT-363 · Una orden en tres colas](practicas/RT-363.md) | Python | Independiente | 50 min |
+| [RT-364 · El catálogo debe fallar en voz alta](practicas/RT-364.md) | Excel · Power Query | Semiguiada | 50 min |
+| [RT-365 · Las tres tablas que casi duplican el ingreso](practicas/RT-365.md) | SQL Server o PostgreSQL | Exploratoria | 55 min |
+| [RT-366 · El cobro que cruzó de cliente](practicas/RT-366.md) | Power BI | Independiente | 55 min |
+| [RT-367 · Tacna sigue teniendo una meta](practicas/RT-367.md) | Power BI | Exploratoria | 55 min |
+| [RT-368 · Una devolución también es un movimiento](practicas/RT-368.md) | SQL Server o PostgreSQL | Independiente | 40 min |
+| [RT-369 · La lista de cobro que se arma sola](practicas/RT-369.md) | Python | Exploratoria | 45 min |
+| [RT-370 · Un reporte que se ejecuta desde la terminal](practicas/RT-370.md) | Python | Independiente | 55 min |
+| [RT-371 · Graba una macro y quítale el ruido](practicas/RT-371.md) | Excel VBA | Guiada | 35 min |
+| [RT-372 · Un filtro no borra órdenes](practicas/RT-372.md) | Excel VBA | Semiguiada | 40 min |
+| [RT-373 · La semana se elige en una celda](practicas/RT-373.md) | Excel VBA | Independiente | 45 min |
+| [RT-374 · No vuelvas a pintar 365 veces](practicas/RT-374.md) | Excel VBA | Independiente | 50 min |
+| [RT-375 · Una ejecución fallida también deja rastro](practicas/RT-375.md) | Excel VBA | Exploratoria | 45 min |
+| [RT-376 · Un PDF que no pisa el del viernes](practicas/RT-376.md) | Excel VBA | Semiguiada | 40 min |
+| [RT-377 · El botón que debe decir «detente»](practicas/RT-377.md) | Excel VBA | Exploratoria | 55 min |
+| [RA-105 · ¿Se procesaron 600 reparaciones?](practicas/RA-105.md) | Análisis de negocio | Independiente | 20 min |
+| [RA-106 · ¿Qué versión conocías ese día?](practicas/RA-106.md) | Análisis de negocio | Exploratoria | 25 min |
+| [RA-107 · El porcentaje depende de la pregunta](practicas/RA-107.md) | Análisis de negocio | Semiguiada | 20 min |
+| [RA-108 · El coste ya estaba en la tabla](practicas/RA-108.md) | Análisis de negocio | Independiente | 20 min |
+| [RA-109 · Llegar justo a tiempo también cuenta](practicas/RA-109.md) | Análisis de negocio | Semiguiada | 20 min |
+| [RA-110 · Cero cobrado y cero pendiente](practicas/RA-110.md) | Análisis de negocio | Exploratoria | 20 min |
+| [RA-111 · Una semana excelente no paga la siguiente](practicas/RA-111.md) | Análisis de negocio | Independiente | 20 min |
+| [RA-112 · ¿Es mejor promediar los promedios?](practicas/RA-112.md) | Análisis de negocio | Independiente | 20 min |
+| [CN-149 · El proveedor factura cada respuesta](practicas/CN-149.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-150 · Tres órdenes más, muchos más cambios](practicas/CN-150.md) | Herramienta libre | Independiente | 55 min |
+| [CN-151 · ¿Cuánto podrías publicar al tercer lote?](practicas/CN-151.md) | Herramienta libre | Independiente | 55 min |
+| [CN-152 · La auditoría de una venta multiplicada](practicas/CN-152.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-153 · Una devolución no es un impago total](practicas/CN-153.md) | Herramienta libre | Independiente | 45 min |
+| [CN-154 · El semáforo que olvida una sede](practicas/CN-154.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-155 · El taller gana diez minutos](practicas/CN-155.md) | Herramienta libre | Semiguiada | 45 min |
+| [CN-156 · Los repuestos que no entraron al informe](practicas/CN-156.md) | Herramienta libre | Exploratoria | 60 min |
+| [CN-157 · El correo del lunes necesita un dueño](practicas/CN-157.md) | Herramienta libre | Exploratoria | 55 min |
+| [MP-065 · Una API, dos salidas y un cierre recuperable](practicas/MP-065.md) | Python · API REST y SQLite | Independiente | 3–4 h |
+| [MP-066 · Modelo dimensional para tres equipos](practicas/MP-066.md) | Azure SQL Database y Power BI | Exploratoria | 3–4 h |
+| [MP-067 · Pruebas que viajan con la limpieza](practicas/MP-067.md) | Python | Independiente | 2–3 h |
+| [MP-068 · Cierre semanal con un botón](practicas/MP-068.md) | Excel VBA | Independiente | 2–3 h |
+| [MP-069 · Control de calidad antes de emitir el PDF](practicas/MP-069.md) | Excel VBA | Exploratoria | 2–3 h |
+| [MP-070 · Informe de operaciones con actualización controlada](practicas/MP-070.md) | Power BI y Power Query | Exploratoria | 3–4 h |
+| [EN-033 · Defiende tu estrategia de reintentos](practicas/EN-033.md) | API REST y ETL | Independiente | 20 min |
+| [EN-034 · ¿Por qué cambió el margen?](practicas/EN-034.md) | Comunicación y control de reportes | Independiente | 20 min |
+| [SE-026 · Faltan veinte minutos y el cierre tiene un hueco](practicas/SE-026.md) | API REST, ETL y Excel VBA | Exploratoria | 60 min |
 
 ## Decimoquinta entrega
 
