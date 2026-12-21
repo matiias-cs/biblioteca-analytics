@@ -1,0 +1,12 @@
+// Cada expresión es una medida independiente. Filtra canal con canales_tr y brazo con personas_tr.
+// Relaciones en una dirección desde canales_tr a personas_tr y de personas_tr a pedidos_tr.
+Asignados = COUNTROWS(personas_tr)
+
+Compradores = DISTINCTCOUNT(pedidos_tr[persona]) + 0
+
+Sin compras = [Asignados] - [Compradores]
+
+Conversión = DIVIDE([Compradores], [Asignados])
+
+// Da formato de porcentaje a Conversión. Para exportar, usa como filas una columna
+// de personas_tr con la fórmula grupo = personas_tr[canal_tr] & personas_tr[brazo].

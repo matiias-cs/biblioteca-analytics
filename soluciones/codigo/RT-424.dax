@@ -1,0 +1,32 @@
+// Relaciones uno a muchos, canales_tr a personas_tr y personas_tr a pedidos_tr.
+// Primero crea una columna calculada en personas_tr.
+Aporte individual =
+VAR MargenPersona = SUMX(
+    RELATEDTABLE(pedidos_tr),
+    pedidos_tr[bruto_cent] - pedidos_tr[canje_cent] - pedidos_tr[costo_cent]
+)
+VAR Contacto = IF(personas_tr[brazo] = "Cupon", RELATED(canales_tr[contacto_cent]), 0)
+RETURN COALESCE(MargenPersona, 0) - Contacto
+
+// Lo siguiente son medidas separadas. Usa canales_tr[canal_tr] en filas.
+// El filtro de brazo debe proceder de personas_tr[brazo].
+Clientes = DISTINCTCOUNT(pedidos_tr[persona]) + 0
+
+Aporte grupo = SUM(personas_tr[Aporte individual])
+
+Clientes control = CALCULATE([Clientes], personas_tr[brazo] = "Control")
+
+Clientes cupón = CALCULATE([Clientes], personas_tr[brazo] = "Cupon")
+
+Compran = [Clientes cupón] - [Clientes control]
+
+Aporte control = CALCULATE([Aporte grupo], personas_tr[brazo] = "Control")
+
+Aporte cupón = CALCULATE([Aporte grupo], personas_tr[brazo] = "Cupon")
+
+Aporte incremental = [Aporte cupón] - [Aporte control]
+
+Cambio por persona =
+VAR ConOferta = CALCULATE(AVERAGE(personas_tr[Aporte individual]), personas_tr[brazo] = "Cupon")
+VAR SinOferta = CALCULATE(AVERAGE(personas_tr[Aporte individual]), personas_tr[brazo] = "Control")
+RETURN ConOferta - SinOferta

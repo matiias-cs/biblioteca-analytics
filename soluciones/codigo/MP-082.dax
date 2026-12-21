@@ -1,0 +1,18 @@
+// Importa de Excel Planes con plan, gasto e incremento en céntimos (plan es el código).
+// Crea esta tabla calculada sin relacionarla con Planes.
+Presupuesto = GENERATESERIES(0, 1200, 1)
+
+// Usa Presupuesto[Value] con selección única y crea las siguientes medidas separadas.
+Plan elegido =
+VAR Limite = SELECTEDVALUE(Presupuesto[Value])
+VAR Posibles = FILTER(ALL(Planes), Planes[gasto] <= 100 * Limite)
+VAR Mejor = TOPN(1, Posibles, Planes[incremento], DESC, Planes[gasto], ASC, Planes[plan], ASC)
+RETURN IF(NOT ISBLANK(Limite), MAXX(Mejor, Planes[plan]))
+
+Gasto elegido =
+VAR Codigo = [Plan elegido]
+RETURN IF(NOT ISBLANK(Codigo), MAXX(FILTER(ALL(Planes), Planes[plan] = Codigo), Planes[gasto]))
+
+Incremento elegido =
+VAR Codigo = [Plan elegido]
+RETURN IF(NOT ISBLANK(Codigo), MAXX(FILTER(ALL(Planes), Planes[plan] = Codigo), Planes[incremento]))

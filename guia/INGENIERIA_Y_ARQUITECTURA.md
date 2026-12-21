@@ -1,10 +1,22 @@
 # Fundamentos de ingeniería y arquitectura de datos
 
-**Ruta para analistas · 110 actividades · Nivel básico a intermedio en arquitectura**
+**Ruta para analistas · 122 actividades · Nivel básico a intermedio en arquitectura**
 
 El objetivo es que puedas seguir una cifra desde el origen hasta un informe, encontrar dónde se alteró y corregirla sin perder el historial. Algunas tareas usan SQL, Python, Power BI o Excel a nivel avanzado. Puedes practicar el diseño en local sin contratar servicios.
 
 La **ingeniería de datos** se ocupa aquí de recibir, validar, transformar y actualizar datos. La **arquitectura de datos** define dónde se guardan, cómo se relacionan y qué versión consulta cada usuario. La [formación analítica](CASOS.md) tiene su propio espacio para formular preguntas, contrastar explicaciones y recomendar decisiones.
+
+## ¿Qué sabía el equipo cuando cerró la semana?
+
+**Entrega 18 · 12 actividades sobre inventarios y cierres.** En el [laboratorio de Ronda](../azure/18/README.md) llegan entregas parciales y semanas repetidas. Compara lo que se sabe hoy con lo que se podía publicar el viernes.
+
+| Objetivo | Fichas |
+|---|---|
+| Distinguir un viaje, una entrega y un saldo | [RT-403](../practicas/RT-403.md) · [RT-404](../practicas/RT-404.md) · [RT-405](../practicas/RT-405.md) |
+| Preparar particiones y repetir una carga | [RT-406](../practicas/RT-406.md) · [RT-407](../practicas/RT-407.md) · [MP-077](../practicas/MP-077.md) |
+| Evaluar un plan de Spark y poner a prueba las claves | [RT-408](../practicas/RT-408.md) · [RT-409](../practicas/RT-409.md) |
+| Conciliar existencias y diseñar el almacén | [RT-410](../practicas/RT-410.md) · [MP-078](../practicas/MP-078.md) |
+| Defender el cierre ante el equipo | [EN-038](../practicas/EN-038.md) · [SE-028](../practicas/SE-028.md) |
 
 ## ¿Qué informes puedo publicar?
 
@@ -136,4 +148,4 @@ Puedes guardar esta evidencia en las notas de la ficha. Usa **Guardar para repas
 
 **Alcance de las simulaciones.** El registro de cambios viene preparado. No se activa CDC en un servidor. Las carpetas locales representan funciones de almacenamiento. El ejercicio de medallón usa Spark local o SQL y el almacén de referencia se crea en una base temporal. Desplegar y administrar infraestructura no es necesario para esta ruta.
 
-[Entrega 17](ENTREGA_17.md) · [Entrega 16](ENTREGA_16.md) · [Entrega 15](ENTREGA_15.md) · [Entrega 14](ENTREGA_14.md) · [Entrega 13](ENTREGA_13.md) · [Entrega 12](ENTREGA_12.md) · [Entrega 11](ENTREGA_11.md) · [Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)
+[Entrega 18](ENTREGA_18.md) · [Entrega 17](ENTREGA_17.md) · [Entrega 16](ENTREGA_16.md) · [Entrega 15](ENTREGA_15.md) · [Entrega 14](ENTREGA_14.md) · [Entrega 13](ENTREGA_13.md) · [Entrega 12](ENTREGA_12.md) · [Entrega 11](ENTREGA_11.md) · [Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)

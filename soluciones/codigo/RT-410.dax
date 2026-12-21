@@ -1,0 +1,23 @@
+// Carga el detalle por base y día como Conciliacion desde la consulta SQL.
+// Crea cada medida de forma independiente y utiliza dia y base_id en la matriz.
+Libro = SUM(Conciliacion[saldo])
+
+Conteo = SUM(Conciliacion[fisico])
+
+Diferencia neta = SUM(Conciliacion[delta])
+
+Desvío absoluto = SUMX(Conciliacion, ABS(Conciliacion[delta]))
+
+Bases con diferencia =
+COUNTROWS(FILTER(Conciliacion, Conciliacion[delta] <> 0)) + 0
+
+Estado =
+IF(
+    ISEMPTY(Conciliacion),
+    "Sin conteo",
+    IF([Desvío absoluto] > 0, "Revisar", "Conciliado")
+)
+
+// Para que el total de la tarjeta corresponda al último conteo visible
+// usa cal_ro[dia] relacionado con Conciliacion[dia] y filtra una fecha.
+// El recuento sobre varios días representa pares base y fecha.

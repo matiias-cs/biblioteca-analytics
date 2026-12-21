@@ -1,6 +1,6 @@
 # Casos de estudio
 
-**165 casos para practicar decisiones** · 22 con cifras públicas y 143 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
+**173 casos para practicar decisiones** · 22 con cifras públicas y 151 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
 
 ## 22 casos con cifras públicas
 
@@ -64,10 +64,18 @@ Asigna hasta dos puntos por fila. Usa cero si el elemento falta, uno si es parci
 
 Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a puntuarla. La comprobación de la cifra no califica la calidad del argumento.
 
-## 143 casos simulados
+## 151 casos simulados
 
 | Actividad | Herramienta o área | Modalidad | Tiempo |
 |---|---|---|---:|
+| [CN-166 · La factura que se revisa el martes](../practicas/CN-166.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-167 · Se busca una base para ayudar a San Miguel](../practicas/CN-167.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-168 · ¿Tenemos que comprar más envases?](../practicas/CN-168.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-169 · Una auditoría con tiempo para dos bases](../practicas/CN-169.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-170 · Dos metas para el próximo lanzamiento](../practicas/CN-170.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-171 · ¿Bajamos el cupón o renegociamos el contacto?](../practicas/CN-171.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-172 · Los clientes invisibles en el tablero de rentabilidad](../practicas/CN-172.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-173 · Un correo al director que quiere escalar mañana](../practicas/CN-173.md) | Herramienta libre | Exploratoria | 60 min |
 | [CN-158 · El jugo que conviene poner a la entrada](../practicas/CN-158.md) | Herramienta libre | Exploratoria | 55 min |
 | [CN-159 · Descuentos que cruzan la línea](../practicas/CN-159.md) | Herramienta libre | Independiente | 55 min |
 | [CN-160 · Un puesto de apoyo por día](../practicas/CN-160.md) | Herramienta libre | Exploratoria | 55 min |

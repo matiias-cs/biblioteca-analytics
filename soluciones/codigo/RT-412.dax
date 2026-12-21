@@ -1,0 +1,15 @@
+// Relaciona cal_ro[dia] y bases_ro[base_id] con la tabla Saldos.
+// Usa las columnas de las dimensiones en las segmentaciones.
+// Crea cada medida en su propia barra de fórmulas.
+Saldo diario = SUM(Saldos[saldo])
+
+Cierre visible =
+VAR DiaFinal = MAX(cal_ro[dia])
+RETURN CALCULATE([Saldo diario], cal_ro[dia] = DiaFinal)
+
+Promedio diario = AVERAGEX(VALUES(cal_ro[dia]), [Saldo diario])
+
+Tránsito de red =
+VAR Flota = CALCULATE(SUM(bases_ro[inicial]), REMOVEFILTERS(bases_ro))
+VAR EnBases = CALCULATE([Cierre visible], REMOVEFILTERS(bases_ro))
+RETURN IF(NOT ISBLANK(EnBases), Flota - EnBases)

@@ -1,16 +1,16 @@
 # Biblioteca de análisis de datos
 
-**Entrega 17 acumulativa** · 827 prácticas · 10 propuestas de CV · 41 negocios simulados · 22 casos con cifras públicas
+**Entrega 18 acumulativa** · 878 prácticas · 10 propuestas de CV · 43 negocios simulados · 22 casos con cifras públicas
 
-[Entrega 17](guia/ENTREGA_17.md) · [Laboratorio de Ámbar](azure/17/README.md) · [117 cuadernos Jupyter](cuadernos/README.md) · [Ingeniería y arquitectura](guia/INGENIERIA_Y_ARQUITECTURA.md) · [165 casos de estudio](guia/CASOS.md) · [Conservar mi progreso](guia/EMPIEZA.md)
+[Entrega 18](guia/ENTREGA_18.md) · [Laboratorio de Ronda](azure/18/README.md) · [127 cuadernos Jupyter](cuadernos/README.md) · [Ingeniería y arquitectura](guia/INGENIERIA_Y_ARQUITECTURA.md) · [173 casos de estudio](guia/CASOS.md) · [Conservar mi progreso](guia/EMPIEZA.md)
 
-**51 actividades nuevas.** [Rastrea un informe de Ámbar](practicas/RT-378.md), [busca bandas con horarios cruzados](practicas/RT-386.md) o [descubre qué subtítulos revisar](cuadernos/RT-394.ipynb).
+**¿Pagarías esta factura?** Ronda añade recibos a su tablero y el gasto de transporte sube de golpe. Abre [el caso RT-403](practicas/RT-403.md), revisa un viaje y decide qué comunicar a Pagos. Al terminar, [comprueba tu razonamiento](soluciones/RT-403.md).
 
-Extrae todo el ZIP y abre `INICIO.html`. En **Simular revisiones** puedes fijar una regla con el primer lote y contrastarla con el siguiente sin instalar herramientas. Si prefieres una práctica de una hora, elige una de las cinco sesiones de esta entrega.
+En las **51 prácticas nuevas** encontrarás el contexto, un ejemplo de lectura y una solución que explica el método y cómo comprobarlo. Extrae todo el ZIP y abre `INICIO.html` para trabajar sin conexión. Elige **Entrega 18** o una de sus cinco sesiones de una hora.
 
-[Grupo 17 en PostgreSQL](datos/carga_17_postgresql.sql) · [Grupo 17 en SQL Server o Azure SQL](datos/carga_17_sqlserver.sql) · [Medir rendimiento](guia/RENDIMIENTO.md)
+[Grupo 18 en PostgreSQL](datos/carga_18_postgresql.sql) · [Grupo 18 en SQL Server o Azure SQL](datos/carga_18_sqlserver.sql) · [Medir rendimiento](guia/RENDIMIENTO.md)
 
-[Entrega 16](guia/ENTREGA_16.md) · [Entrega 15](guia/ENTREGA_15.md) · [Entrega 14](guia/ENTREGA_14.md) · [Entrega 13](guia/ENTREGA_13.md) · [Entrega 12](guia/ENTREGA_12.md) · [Entrega 11](guia/ENTREGA_11.md) · [Entrega 10](guia/ENTREGA_10.md) · [Entrega 09](guia/ENTREGA_09.md) · [Entrega 08](guia/ENTREGA_08.md) · [Entrega 07](guia/ENTREGA_07.md) · [Entrega 06](guia/ENTREGA_06.md) · [Entrega 05](guia/ENTREGA_05.md) · [Entrega 04](guia/ENTREGA_04.md) · [Entrega 03](guia/ENTREGA_03.md) · [Entrega 02](guia/ENTREGA_02.md)
+[Entrega 17](guia/ENTREGA_17.md) · [Entrega 16](guia/ENTREGA_16.md) · [Entrega 15](guia/ENTREGA_15.md) · [Entrega 14](guia/ENTREGA_14.md) · [Entrega 13](guia/ENTREGA_13.md) · [Entrega 12](guia/ENTREGA_12.md) · [Entrega 11](guia/ENTREGA_11.md) · [Entrega 10](guia/ENTREGA_10.md) · [Entrega 09](guia/ENTREGA_09.md) · [Entrega 08](guia/ENTREGA_08.md) · [Entrega 07](guia/ENTREGA_07.md) · [Entrega 06](guia/ENTREGA_06.md) · [Entrega 05](guia/ENTREGA_05.md) · [Entrega 04](guia/ENTREGA_04.md) · [Entrega 03](guia/ENTREGA_03.md) · [Entrega 02](guia/ENTREGA_02.md)
 
 **Si empiezas desde la primera entrega**, abre [RT-001](practicas/RT-001.md) o [RA-001](practicas/RA-001.md). **En tu computadora** extrae toda la carpeta y abre [INICIO.html](INICIO.html) en un navegador. El índice funciona sin servidor y guarda el avance en ese navegador si permite almacenamiento local. Exporta una copia del progreso antes de cambiar de carpeta, navegador o versión.
 
@@ -25,6 +25,15 @@ Extrae todo el ZIP y abre `INICIO.html`. En **Simular revisiones** puedes fijar 
 | Power BI hasta DAX | [RT-004](practicas/RT-004.md) · [RT-008](practicas/RT-008.md) · [RT-011](practicas/RT-011.md) · [MP-001](practicas/MP-001.md) |
 | Python con pruebas | [RT-002](practicas/RT-002.md) · [RT-006](practicas/RT-006.md) · [RT-010](practicas/RT-010.md) · [SE-001](practicas/SE-001.md) |
 | Criterio y comunicación | [RA-001](practicas/RA-001.md) · [CN-001](practicas/CN-001.md) · [CN-002](practicas/CN-002.md) · [RA-002](practicas/RA-002.md) · [EN-001](practicas/EN-001.md) · [EN-002](practicas/EN-002.md) |
+
+## Rutas de la entrega 18
+
+| Para practicar | Punto de partida |
+|---|---|
+| Azure, SQL y controles de carga | [RT-403](practicas/RT-403.md) · [RT-406](practicas/RT-406.md) · [RT-407](practicas/RT-407.md) · [RT-409](practicas/RT-409.md) · [MP-077](practicas/MP-077.md) · [SE-028](practicas/SE-028.md) |
+| Jupyter y PySpark | [RT-404](practicas/RT-404.md) · [RT-408](practicas/RT-408.md) · [RT-419](practicas/RT-419.md) · [RT-422](practicas/RT-422.md) · [RT-423](practicas/RT-423.md) · [MP-079](practicas/MP-079.md) · [MP-081](practicas/MP-081.md) |
+| Excel y Power BI | [RT-411](practicas/RT-411.md) · [RT-412](practicas/RT-412.md) · [RT-417](practicas/RT-417.md) · [RT-420](practicas/RT-420.md) · [MP-080](practicas/MP-080.md) · [MP-082](practicas/MP-082.md) |
+| Decisiones y comunicación | [RA-123](practicas/RA-123.md) · [CN-169](practicas/CN-169.md) · [CN-173](practicas/CN-173.md) · [EN-040](practicas/EN-040.md) |
 
 ## Rutas de la entrega 17
 
@@ -195,6 +204,62 @@ Extrae todo el ZIP y abre `INICIO.html`. En **Simular revisiones** puedes fijar 
 | Python | [RT-067](practicas/RT-067.md) · [RT-071](practicas/RT-071.md) · [RT-075](practicas/RT-075.md) · [RT-079](practicas/RT-079.md) · [RT-083](practicas/RT-083.md) · [RT-086](practicas/RT-086.md) |
 | Azure SQL Database con alternativa local | [RT-088](practicas/RT-088.md) · [RT-089](practicas/RT-089.md) |
 | Preguntas de negocio y entrevistas | [RA-018](practicas/RA-018.md) · [CN-024](practicas/CN-024.md) · [CN-026](practicas/CN-026.md) · [EN-007](practicas/EN-007.md) · [EN-008](practicas/EN-008.md) · [SE-006](practicas/SE-006.md) |
+
+## Decimoctava entrega
+
+| Actividad | Herramienta o área | Modalidad | Tiempo |
+|---|---|---|---:|
+| [RT-403 · ¿Por qué subió el flete sin salir otro camión?](practicas/RT-403.md) | SQL Server o PostgreSQL | Semiguiada | 40 min |
+| [RT-404 · El informe del viernes que cambió el lunes](practicas/RT-404.md) | Python | Independiente | 50 min |
+| [RT-405 · La sucursal que desapareció del inventario](practicas/RT-405.md) | SQL Server o PostgreSQL | Independiente | 55 min |
+| [RT-406 · Particiones que cuentan historias distintas](practicas/RT-406.md) | Azure Data Lake Storage Gen2 | Guiada | 40 min |
+| [RT-407 · El reintento que duplicó la segunda semana](practicas/RT-407.md) | Azure Data Factory | Exploratoria | 50 min |
+| [RT-408 · ¿Conviene mover la tabla grande?](practicas/RT-408.md) | PySpark | Semiguiada | 50 min |
+| [RT-409 · Un recibo repetido y otro imposible](practicas/RT-409.md) | Azure SQL Database o PostgreSQL | Independiente | 55 min |
+| [RT-410 · Cuando la red cuadra y las bases no](practicas/RT-410.md) | Azure SQL Database y Power BI | Exploratoria | 55 min |
+| [RT-411 · Dos archivos, un libro de movimientos](practicas/RT-411.md) | Excel · Power Query | Guiada | 45 min |
+| [RT-412 · La tarjeta que sumó tres semanas de inventario](practicas/RT-412.md) | Power BI | Independiente | 55 min |
+| [RT-413 · Las alertas que volvieron sin avisar](practicas/RT-413.md) | SQL Server o PostgreSQL | Exploratoria | 60 min |
+| [RT-414 · El costo de dormir en carretera](practicas/RT-414.md) | Python | Exploratoria | 55 min |
+| [RT-415 · ¿Cuánto habría que mover esta noche?](practicas/RT-415.md) | Excel | Independiente | 45 min |
+| [RT-416 · La promesa de dos días](practicas/RT-416.md) | Python | Independiente | 50 min |
+| [RT-417 · ¿Quién entra en la tasa de compra?](practicas/RT-417.md) | Excel | Guiada | 40 min |
+| [RT-418 · El mensaje que se cobró por cada pedido](practicas/RT-418.md) | SQL Server o PostgreSQL | Independiente | 50 min |
+| [RT-419 · Del envío al canje, sin perder personas](practicas/RT-419.md) | Python | Semiguiada | 45 min |
+| [RT-420 · La barra que llegaba siempre al cien por ciento](practicas/RT-420.md) | Power BI | Independiente | 50 min |
+| [RT-421 · La segunda compra que parecía una captación](practicas/RT-421.md) | SQL Server o PostgreSQL | Independiente | 45 min |
+| [RT-422 · ¿Y si el sorteo hubiera salido distinto?](practicas/RT-422.md) | Python | Semiguiada | 60 min |
+| [RT-423 · Un resultado positivo con margen de duda](practicas/RT-423.md) | Python | Exploratoria | 60 min |
+| [RT-424 · El total que esconde un canal en rojo](practicas/RT-424.md) | Power BI | Exploratoria | 55 min |
+| [RT-425 · El precio máximo de un mensaje](practicas/RT-425.md) | Excel | Independiente | 45 min |
+| [RT-426 · Elige canales con un presupuesto cerrado](practicas/RT-426.md) | Python | Exploratoria | 55 min |
+| [RT-427 · ¿Qué cambia si cortamos la campaña a los siete días?](practicas/RT-427.md) | SQL Server o PostgreSQL | Independiente | 50 min |
+| [RA-121 · ¿Faltan envases o falta esperar?](practicas/RA-121.md) | Criterio analítico | Exploratoria | 20 min |
+| [RA-122 · Dos viernes sin despachos](practicas/RA-122.md) | Criterio analítico | Independiente | 20 min |
+| [RA-123 · Dos maneras de priorizar la misma furgoneta](practicas/RA-123.md) | Criterio analítico | Exploratoria | 15 min |
+| [RA-124 · ¿Una diferencia absoluta equivale a pérdidas?](practicas/RA-124.md) | Criterio analítico | Exploratoria | 20 min |
+| [RA-125 · ¿Recibir el mensaje o ser asignado?](practicas/RA-125.md) | Criterio analítico | Exploratoria | 20 min |
+| [RA-126 · ¿Se duplicó la conversión?](practicas/RA-126.md) | Criterio analítico | Exploratoria | 20 min |
+| [RA-127 · El descuento que aparece dos veces](practicas/RA-127.md) | Criterio analítico | Exploratoria | 20 min |
+| [RA-128 · El canal con más repetidores](practicas/RA-128.md) | Criterio analítico | Exploratoria | 20 min |
+| [CN-166 · La factura que se revisa el martes](practicas/CN-166.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-167 · Se busca una base para ayudar a San Miguel](practicas/CN-167.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-168 · ¿Tenemos que comprar más envases?](practicas/CN-168.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-169 · Una auditoría con tiempo para dos bases](practicas/CN-169.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-170 · Dos metas para el próximo lanzamiento](practicas/CN-170.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-171 · ¿Bajamos el cupón o renegociamos el contacto?](practicas/CN-171.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-172 · Los clientes invisibles en el tablero de rentabilidad](practicas/CN-172.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-173 · Un correo al director que quiere escalar mañana](practicas/CN-173.md) | Herramienta libre | Exploratoria | 60 min |
+| [MP-077 · Un inventario que se puede reconstruir](practicas/MP-077.md) | Azure Data Lake Storage, Data Factory y Azure SQL | Independiente | 3–4 h |
+| [MP-078 · El almacén que separa flujos y saldos](practicas/MP-078.md) | Azure SQL Database y Power BI | Exploratoria | 4–5 h |
+| [MP-079 · Rediseña las reservas mínimas](practicas/MP-079.md) | Python y Excel | Exploratoria | 3–4 h |
+| [MP-080 · La mesa de control del viernes](practicas/MP-080.md) | Excel · Power Query | Independiente | 2–3 h |
+| [MP-081 · El ensayo que resiste una segunda lectura](practicas/MP-081.md) | Python | Exploratoria | 3–4 h |
+| [MP-082 · Defiende un presupuesto con el tablero abierto](practicas/MP-082.md) | Power BI y Excel | Exploratoria | 3–4 h |
+| [EN-038 · Defiende una carga que se puede repetir](practicas/EN-038.md) | Azure Data Factory · Entrevista | Independiente | 20 min |
+| [EN-039 · Treinta segundos para corregir el denominador](practicas/EN-039.md) | SQL · Entrevista | Exploratoria | 20 min |
+| [EN-040 · Cuando el gerente pide una respuesta binaria](practicas/EN-040.md) | Comunicación ejecutiva | Exploratoria | 15 min |
+| [SE-028 · El comité se reúne en una hora](practicas/SE-028.md) | Azure Data Factory y Power BI | Exploratoria | 60 min |
 
 ## Decimoséptima entrega
 
