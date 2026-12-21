@@ -4,9 +4,9 @@
 
 **Para conservar tu avance**, abre Mi progreso en la versión anterior, exporta tu archivo JSON y guárdalo fuera de la carpeta. Extrae la nueva versión en otra carpeta. Usa Mi progreso para importar el archivo. Las notas se asocian por ID y las prácticas nuevas quedan pendientes. Tus propios scripts e informes se conservan aparte. La exportación guarda estados y notas.
 
-**Para practicar en Jupyter**, extrae el ZIP completo y abre [el catálogo de 127 cuadernos](../cuadernos/README.md). En el índice local también puedes filtrar por Jupyter. Abre el archivo `.ipynb` en VS Code o JupyterLab, selecciona tu kernel y ejecuta las celdas de preparación. Guarda tus propias copias antes de cambiar de versión. La exportación del progreso del navegador no incluye esos archivos.
+**Para practicar en Jupyter**, extrae el ZIP completo y abre [el catálogo de 137 cuadernos](../cuadernos/README.md). En el índice local también puedes filtrar por Jupyter. Abre el archivo `.ipynb` en VS Code o JupyterLab, selecciona tu kernel y ejecuta las celdas de preparación. Guarda tus propias copias antes de cambiar de versión. La exportación del progreso del navegador no incluye esos archivos.
 
-**Para continuar con la entrega 18**, prueba [la factura de Ronda](../practicas/RT-403.md) o [la campaña de Trazo](../practicas/RT-417.md). Lee el caso y el ejemplo antes de resolver. Guarda tu explicación y abre la solución para contrastar el método y las cifras. Las entregas 09 a 18 distinguen tres rutas. Hay 60 sesiones de una hora entre las entregas 07 y 18.
+**Para comenzar el cierre**, abre la [ruta final de 70 prácticas](ENTREGA_19.md). Prueba [RT-428](../practicas/RT-428.md) y explica tus exclusiones en [EN-041](../practicas/EN-041.md). Lee el caso y el ejemplo antes del encargo. Guarda tu intento y abre la solución para contrastar el método y las cifras. Hay 66 sesiones de una hora entre las entregas 07 y 19.
 
 **Para repetir una actividad sin perder su estado**, pulsa **Guardar para repasar**. Encuentra tu lista en Mi progreso o elige **Para repasar** en el filtro de estado. Cuando termines el repaso, quita la marca en la propia ficha. La exportación JSON conserva las notas, los estados y las marcas de repaso. Los respaldos anteriores a la entrega 11 siguen siendo compatibles.
 
@@ -16,7 +16,7 @@
 
 **Elige cuánto tiempo tienes.** En el índice local, «Tiempo disponible» limita la duración de las prácticas. Para las actividades de varias horas se usa el extremo superior del intervalo. El botón «Sin pistas» oculta las pistas, los controles y las soluciones mientras practicas. Conservas el enunciado, las reglas y tus notas. Para revisar, usa «Terminar intento y revisar». Tu estado solo cambia al editar notas o marcarlo tú. El modo se aplica a la sesión actual y está disponible también para las prácticas anteriores.
 
-**Comprueba una tabla completa.** En `INICIO.html` elige «Comprobar CSV» en el filtro de enfoque para encontrar las 555 fichas compatibles. Puedes descargar los encabezados desde cada ficha. Exporta la tabla de resultados en UTF-8, sin índice ni fila de totales. Usa enteros y textos sencillos, sin saltos de línea ni separadores dentro de los campos. Se admite coma, punto y coma o tabulador y archivos de hasta 2 MB. La primera columna identifica cada fila. El navegador compara las claves y los valores en tu equipo, sin guardar ni enviar tu archivo. Si algo falla, te indica qué revisar y conserva la solución cerrada. En las simulaciones, abre cada ronda cuando llegue el momento de usarla.
+**Comprueba una tabla completa.** En `INICIO.html` elige «Comprobar CSV» en el filtro de enfoque para encontrar las 609 fichas compatibles. Puedes descargar los encabezados desde cada ficha. Exporta la tabla de resultados en UTF-8, sin índice ni fila de totales. Usa enteros y textos sencillos, sin saltos de línea ni separadores dentro de los campos. Se admite coma, punto y coma o tabulador y archivos de hasta 2 MB. La primera columna identifica cada fila. El navegador compara las claves y los valores en tu equipo, sin guardar ni enviar tu archivo. Si algo falla, te indica qué revisar y conserva la solución cerrada. En las simulaciones, abre cada ronda cuando llegue el momento de usarla.
 
 Si tienes **40 minutos**, prueba RT-001. Si solo tienes **20 minutos**, prueba RA-001 sin instalar nada. Para practicar en Excel, empieza por RT-003. Las duraciones son orientativas y excluyen la preparación del entorno.
 
@@ -25,7 +25,7 @@ Si tienes **40 minutos**, prueba RT-001. Si solo tienes **20 minutos**, prueba R
 3. **Comprueba el resultado.** En los retos con verificación numérica escribe la cifra sin separadores de miles. En tasas usa, por ejemplo, 12,50 para 12,50 %. Revisa también los casos límite.
 4. **Enséñalo en un minuto.** Explica qué harías, qué evidencia tienes y qué no puedes asegurar. En una segunda sesión cambia un supuesto y vuelve a probar.
 
-Las fichas **guiadas** traen una secuencia. Las **semiguiadas** aportan restricciones y dejan decisiones técnicas. Las **independientes** indican el resultado esperado. Las **exploratorias** te dejan elegir la pregunta de análisis. Las etiquetas **Subir de nivel** y **Habilidad nueva** avisan cuando toca ampliar lo que ya manejas.
+Las fichas **guiadas** traen una secuencia. Las **semiguiadas** aportan restricciones y dejan decisiones técnicas. Las **independientes** indican el resultado esperado. Las **exploratorias** te dejan elegir la pregunta, el método o la decisión que defenderás, según el caso. Las etiquetas **Subir de nivel** y **Habilidad nueva** avisan cuando toca ampliar lo que ya manejas.
 
 ## Preparación
 
@@ -65,11 +65,13 @@ Las fichas **guiadas** traen una secuencia. Las **semiguiadas** aportan restricc
 
 **Grupo 18.** [carga_18_postgresql.sql](../datos/carga_18_postgresql.sql) · [carga_18_sqlserver.sql](../datos/carga_18_sqlserver.sql)
 
-[Casos de estudio y rúbrica](CASOS.md) · [Comparar tiempos](RENDIMIENTO.md) · [Entrega 18](ENTREGA_18.md)
+**Grupo 19.** [carga_19_postgresql.sql](../datos/carga_19_postgresql.sql) · [carga_19_sqlserver.sql](../datos/carga_19_sqlserver.sql)
+
+[Casos de estudio y rúbrica](CASOS.md) · [Comparar tiempos](RENDIMIENTO.md) · [Entrega 19](ENTREGA_19.md)
 
 ### SQL Server o PostgreSQL
 
-Si empiezas de cero, usa una **base nueva de práctica**. Para tener todas las tablas, ejecuta una vez cada uno de los dieciocho archivos de tu motor. Si ya cargaste los grupos 01 a 17, solo necesitas el decimoctavo. Comprueba la base de destino antes de ejecutar.
+Si empiezas de cero, usa una **base nueva de práctica**. Para tener todas las tablas, ejecuta una vez cada uno de los diecinueve archivos de tu motor. Si ya cargaste los grupos 01 a 18, solo necesitas el decimonoveno. Comprueba la base de destino antes de ejecutar.
 
 - **Grupo 01.** Los archivos `carga_postgresql.sql` y `carga_sqlserver.sql` son alternativas para Marea, Rayo, Faro, Nido, Pulso y Tinta. Elige uno. Genera ocho tablas con 28 655 filas.
 - **Grupo 02.** Los archivos `carga_02_postgresql.sql` y `carga_02_sqlserver.sql` son alternativas para Nébula, Pedal y Vector. Elige uno. Genera seis tablas con 12 737 filas. Funciona aunque no hayas cargado el grupo 01.
@@ -89,6 +91,7 @@ Si empiezas de cero, usa una **base nueva de práctica**. Para tener todas las t
 - **Grupo 16.** Para Repara usa `carga_16_postgresql.sql` o `carga_16_sqlserver.sql`. Hay ocho tablas y 2 060 filas. La variante de cierre en SQLite crea su propia base aparte.
 - **Grupo 17.** Para Ámbar, Tándem y Linterna usa `carga_17_postgresql.sql` o `carga_17_sqlserver.sql`. Hay nueve tablas y 5 847 filas.
 - **Grupo 18.** Para Ronda y Trazo usa `carga_18_postgresql.sql` o `carga_18_sqlserver.sql`. Son ocho tablas y 2 054 filas.
+- **Grupo 19.** Para Dársena, Cobalto y Bambú usa `carga_19_postgresql.sql` o `carga_19_sqlserver.sql`. Son nueve tablas y 4 003 filas.
 
 Cada carga devuelve el detalle de filas por tabla. Los nombres llevan `lab_` al inicio. Por ejemplo, `pedidos.csv` se consulta con `SELECT COUNT(*) FROM lab_pedidos;` y devuelve 2 977.
 
@@ -114,6 +117,8 @@ Puedes comprobar los CSV originales con `python herramientas/verificar_datos.py`
 RT-201 usa NumPy para simular el sorteo. MP-033 usa la biblioteca estándar sqlite3 para una demostración temporal del almacén. El programa crea la base en su propia carpeta temporal y la retira al salir. Conserva tu propio trabajo en otra carpeta.
 
 Los ejemplos de la entrega 10 que importan `comun_10` usan el archivo del mismo nombre en `soluciones/codigo`. Conserva la carpeta completa. Por ejemplo, `python soluciones/codigo/RT-224.py` simula la política de rotación. MP-036 comprueba una transacción en una base SQLite en memoria.
+
+En la entrega 19 hay nueve cuadernos de pandas y uno de PySpark (RT-455). Para MP-091 instala pandas y openpyxl. Para experimentar con una carga interrumpida ejecuta `python azure/19/simular.py 1 2 fallo3 3 3 4 5` desde la raíz.
 
 En la entrega 18 hay diez cuadernos. RT-408 requiere PySpark. Para experimentar con un fallo en la segunda semana ejecuta `python azure/18/simular.py 7 fallo14 14 21` desde la raíz de la biblioteca.
 

@@ -60,7 +60,10 @@ cadenas.update(['activo','capa','equipo','zona_am','nombre_ta','idioma'])
 pk.update(bases_ro='base_id',cal_ro='dia',viajes_ro='viaje',recibos_ro='recibo',conteos_ro='base_id, dia',
           personas_tr='persona',pedidos_tr='pedido_tr',canales_tr='canal_tr')
 cadenas.update(['sede_ro','canal_tr','brazo'])
-def valor(c,s):
+pk.update(pagos_da='abono',socios_da='socio',facturas_da='doc',remesas_da='fila_da',cuentas_co='cuenta',
+          meses_co='cuenta, mes',locales_ba='local_ba',platos_ba='plato',cocina_ba='dia, local_ba, plato')
+def valor(c,s,subdir="csv"):
+    if subdir=="csv_19": return str(int(s))
     if s=='': return 'NULL'
     if c in cadenas|fechas:
         return "'"+s.replace("'","''")+"'"
@@ -80,7 +83,7 @@ def escribir(motor,ruta,subdir='csv'):
                 cuerpo=list(lector)
             columnas=[]
             for c in nombres:
-                tp='DATE' if c in fechas else ('VARCHAR(24)' if c in cadenas else 'INT')
+                tp='INT' if subdir=='csv_19' else 'DATE' if c in fechas else ('VARCHAR(24)' if c in cadenas else 'INT')
                 columnas.append(c+' '+tp+(' NULL' if c in ['real_min','espera_min','hasta','tara_g','dia_txt','min_txt'] else ' NOT NULL'))
             if tabla in pk:
                 columnas.append('PRIMARY KEY ('+pk[tabla]+')')
@@ -88,7 +91,7 @@ def escribir(motor,ruta,subdir='csv'):
             for start in range(0,len(cuerpo),500):
                 grupo=cuerpo[start:start+500]
                 f.write('INSERT INTO lab_'+tabla+' ('+', '.join(nombres)+') VALUES\n')
-                f.write(',\n'.join('('+','.join(valor(c,s) for c,s in zip(nombres,fila))+')' for fila in grupo)+';\n')
+                f.write(',\n'.join('('+','.join(valor(c,s,subdir) for c,s in zip(nombres,fila))+')' for fila in grupo)+';\n')
         f.write('COMMIT;\n')
         f.write('\nUNION ALL\n'.join(f"SELECT '{q.stem}' AS tabla, COUNT(*) AS filas FROM lab_{q.stem}" for q in sorted((base/'datos'/subdir).glob('*.csv')))+';\n')
 if __name__=='__main__':
@@ -111,3 +114,4 @@ if __name__=='__main__':
         escribir(motor,base/'datos'/('carga_16_'+motor+'.sql'),'csv_16')
         escribir(motor,base/'datos'/('carga_17_'+motor+'.sql'),'csv_17')
         escribir(motor,base/'datos'/('carga_18_'+motor+'.sql'),'csv_18')
+        escribir(motor,base/'datos'/('carga_19_'+motor+'.sql'),'csv_19')

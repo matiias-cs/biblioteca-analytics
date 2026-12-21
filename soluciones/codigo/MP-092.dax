@@ -1,0 +1,26 @@
+// En la consulta de MP-092.sql cambia el SELECT final por SELECT * FROM jornadas.
+// Llama Jornadas a esa consulta en Power BI. Usa una fila por local y día.
+// Crea cada medida por separado y coloca Jornadas[semana] en las filas.
+
+Pedidos recibidos = SUM(Jornadas[demanda])
+
+Pedidos pendientes = SUM(Jornadas[faltan])
+
+Raciones sobrantes = SUM(Jornadas[sobran])
+
+Jornadas con pérdida =
+COALESCE(
+    CALCULATE(COUNTROWS(Jornadas), KEEPFILTERS(Jornadas[resultado] < 0)),
+    0
+)
+
+Resultado operativo = SUM(Jornadas[resultado])
+
+Nivel de servicio =
+DIVIDE(SUM(Jornadas[servidas]), [Pedidos recibidos])
+
+Control de demanda =
+[Pedidos recibidos] - SUM(Jornadas[servidas]) - [Pedidos pendientes]
+
+// Para comprobar el CSV exporta las primeras cinco medidas, sin total general.
+// Renómbralas como demanda, faltan, sobran, negativo y resultado, en ese orden.

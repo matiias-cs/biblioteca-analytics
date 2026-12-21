@@ -1,0 +1,22 @@
+// Relación de cuentas_co hacia meses_co. Filtro de canal desde cuentas_co.
+// Crea las medidas de una en una. Captura el mes anterior sin borrar la cuenta.
+MRR = SUM(meses_co[plazas]) * 30
+
+MRR 7 = CALCULATE([MRR], meses_co[mes] = 7) + 0
+
+MRR 8 = CALCULATE([MRR], meses_co[mes] = 8) + 0
+
+Retenido bruto =
+SUMX(VALUES(cuentas_co[cuenta]), MIN([MRR 7], [MRR 8]))
+
+Expansión =
+SUMX(VALUES(cuentas_co[cuenta]),
+    IF([MRR 7] > 0, MAX(0, [MRR 8] - [MRR 7]), 0))
+
+Retenido neto = [Retenido bruto] + [Expansión]
+
+GRR = DIVIDE([Retenido bruto], [MRR 7])
+
+NRR = DIVIDE([Retenido neto], [MRR 7])
+
+// Exporta MRR 7, Retenido bruto, Expansión y Retenido neto como antes, retenido, sube y neto.

@@ -1,0 +1,20 @@
+// Cada medida va por separado. Relaciona socios_da con facturas_da y esta con pagos_da.
+// Crea la tabla Cortes sin relaciones. Usa Cortes[corte] en las filas de la matriz.
+Cortes = DATATABLE("corte", INTEGER, {{30},{60},{90}})
+
+Importe al corte =
+VAR LimiteDia = MAX(Cortes[corte])
+RETURN CALCULATE(SUM(facturas_da[importe]), facturas_da[emision] <= LimiteDia)
+
+Cobrado al corte =
+VAR LimiteDia = MAX(Cortes[corte])
+RETURN COALESCE(CALCULATE(SUM(pagos_da[monto]), pagos_da[dia] <= LimiteDia,
+    facturas_da[emision] <= LimiteDia), 0)
+
+Saldo al corte = [Importe al corte] - [Cobrado al corte]
+
+Vencido al corte =
+VAR LimiteDia = MAX(Cortes[corte])
+RETURN CALCULATE([Saldo al corte], KEEPFILTERS(facturas_da[vence] < LimiteDia))
+
+// Usa importe, cobrado, saldo y vencido como encabezados al exportar.

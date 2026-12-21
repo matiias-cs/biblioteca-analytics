@@ -1,0 +1,23 @@
+// Relaciona cuentas_co con meses_co. Filtra mes = 8 en la página.
+// Crea esta tabla sin relaciones.
+Indicadores = DATATABLE("Nombre", STRING, {{"MRR"},{"Margen"},{"Uso"}})
+
+// Crea cada medida por separado.
+Plazas totales = SUM(meses_co[plazas])
+
+Plazas usadas = SUM(meses_co[activas])
+
+Pagan = CALCULATE(COUNTROWS(meses_co), meses_co[plazas] > 0)
+
+MRR = [Plazas totales] * 30
+
+Margen = [Plazas totales] * 22 - 6 * SUM(meses_co[consultas])
+
+Utilización = DIVIDE([Plazas usadas], [Plazas totales])
+
+Selección =
+SWITCH(SELECTEDVALUE(Indicadores[Nombre], "MRR"),
+    "Margen", [Margen], "Uso", [Utilización], [MRR])
+
+// Expresión de formato dinámico de Selección
+// IF(SELECTEDVALUE(Indicadores[Nombre], "MRR") = "Uso", "0.00%", """S/ ""#,0")

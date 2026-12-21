@@ -1,0 +1,14 @@
+// Necesitas el modelo de RT-431. En esta práctica fija el corte en 90.
+// Usa socios_da[zona_da] en las filas. Crea una medida a la vez.
+Exigible 90 =
+CALCULATE([Vencido al corte], Cortes[corte] = 90, facturas_da[disputa] = 0)
+
+Tres por zona =
+SUMX(
+    VALUES(socios_da[zona_da]),
+    VAR Grupo = CALCULATETABLE(VALUES(socios_da[socio]))
+    VAR Elegidos = TOPN(3, Grupo, [Exigible 90], DESC, socios_da[socio], ASC)
+    RETURN SUMX(Elegidos, [Exigible 90])
+)
+
+Resto = [Exigible 90] - [Tres por zona]

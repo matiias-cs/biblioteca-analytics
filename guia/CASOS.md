@@ -1,6 +1,6 @@
 # Casos de estudio
 
-**173 casos para practicar decisiones** · 22 con cifras públicas y 151 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
+**183 casos para practicar decisiones** · 22 con cifras públicas y 161 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
 
 ## 22 casos con cifras públicas
 
@@ -64,10 +64,20 @@ Asigna hasta dos puntos por fila. Usa cero si el elemento falta, uno si es parci
 
 Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a puntuarla. La comprobación de la cifra no califica la calidad del argumento.
 
-## 151 casos simulados
+## 161 casos simulados
 
 | Actividad | Herramienta o área | Modalidad | Tiempo |
 |---|---|---|---:|
+| [CN-174 · Un solo plato para el piloto de ahorro](../practicas/CN-174.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-175 · Ocho llamadas antes del cierre](../practicas/CN-175.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-176 · Una promesa de caja para los próximos veinte días](../practicas/CN-176.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-178 · Un presupuesto para captar cuentas nuevas](../practicas/CN-178.md) | Herramienta libre | Exploratoria | 50 min |
+| [CN-177 · Un límite de crédito difícil de recuperar](../practicas/CN-177.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-179 · El descuento por plazas vacías](../practicas/CN-179.md) | Herramienta libre | Exploratoria | 40 min |
+| [CN-180 · ¿A qué canal asignar un taller de soporte?](../practicas/CN-180.md) | Herramienta libre | Exploratoria | 35 min |
+| [CN-181 · La ruta de recuperación de sobrantes](../practicas/CN-181.md) | Herramienta libre | Exploratoria | 35 min |
+| [CN-182 · Cerrar los fines de semana](../practicas/CN-182.md) | Herramienta libre | Exploratoria | 45 min |
+| [CN-183 · El nuevo precio del proveedor](../practicas/CN-183.md) | Herramienta libre | Exploratoria | 40 min |
 | [CN-166 · La factura que se revisa el martes](../practicas/CN-166.md) | Herramienta libre | Exploratoria | 55 min |
 | [CN-167 · Se busca una base para ayudar a San Miguel](../practicas/CN-167.md) | Herramienta libre | Exploratoria | 55 min |
 | [CN-168 · ¿Tenemos que comprar más envases?](../practicas/CN-168.md) | Herramienta libre | Exploratoria | 55 min |

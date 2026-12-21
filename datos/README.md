@@ -1,8 +1,56 @@
 # Diccionario de datos
 
-Los 43 negocios simulados tienen 174 474 filas en 123 tablas. Los 22 casos con cifras públicas usan 13 extractos con 36 filas de datos históricos en archivos aparte, en `datos/publicos`. Sus preguntas son ficticias. Los CSV simulados están organizados en dieciocho grupos y usan coma como separador, UTF-8, fechas AAAA-MM-DD e importes enteros en soles o en céntimos según el diccionario de cada negocio. Cada caso es independiente. No unas clientes, artículos ni canales de empresas diferentes por coincidencia de nombres.
+Los 46 negocios simulados tienen 178 477 filas en 132 tablas. Los 22 casos con cifras públicas usan 13 extractos con 36 filas de datos históricos en archivos aparte, en `datos/publicos`. Sus preguntas son ficticias. Los CSV simulados están organizados en diecinueve grupos y usan coma como separador, UTF-8, fechas AAAA-MM-DD e importes enteros en soles o en céntimos según el diccionario de cada negocio. Cada caso es independiente. No unas clientes, artículos ni canales de empresas diferentes por coincidencia de nombres.
 
-Los primeros ocho CSV están en `datos/csv`. El primer bloque operativo cubre de enero a marzo de 2026. Los seis CSV de Nébula, Pedal y Vector están en `datos/csv_02` y cubren períodos entre abril y mayo. Los seis CSV de Lumen, Andén y Forja están en `datos/csv_03`. Incluyen cierres entre junio y septiembre y recepciones posteriores en octubre para practicar cortes históricos. En `datos/csv_04` están los siete CSV de Mirador, Chispa y Nexo. Estos casos analizan noviembre de 2026. Hay estancias que cruzan los límites del mes. El experimento de Tinta se entrega como un corte independiente con siete días completos por usuario. En `datos/csv_05` están las cuatro tablas de Senda y Lumbre con observaciones entre septiembre y noviembre de 2026. En `datos/csv_06` se encuentran los cinco CSV de Acorde y Órbita. Usan minutos desde la apertura y semanas numeradas, respectivamente. En `datos/csv_07` están los seis CSV de Voltio y Lomo Azul, con días y semanas numerados. En `datos/csv_08` hay cinco CSV de Brinco y Prisma. El día se numera de forma independiente en cada negocio. En `datos/csv_09` están las cinco tablas de Espuma y Candado. El grupo 06 ya incluye los datos del festival Acorde. En `datos/csv_10` hay siete CSV de Pórtico y Brote. En Pórtico la unidad monetaria cambia de una versión a otra. En `datos/csv_11` hay cinco tablas de Relevo y tres de Trama. Los archivos del laboratorio de Azure son copias por semana de devoluciones ya incluidas. En `datos/csv_12` hay cuatro tablas de Solana y tres de EcoVoz. Para Solana, el directorio de Azure de la entrega 12 contiene particiones del mismo registro. En `datos/csv_13` hay cinco tablas de Muelle y tres de Torno. Los archivos diarios de `azure/13/entrada` repiten un subconjunto para ensayar el flujo. En `datos/csv_14` hay cuatro tablas de Butaca y cinco de Estela. Las particiones en `azure/14/entrada` contienen los mismos movimientos de Butaca agrupados por semana de carga. En `datos/csv_15` hay cuatro tablas de Racimo y tres de Pista. Los archivos JSONL de `azure/15/entrada` contienen la misma información de envíos y bandejas en formato anidado. En Racimo conserva `lectura` como texto con punto decimal. En `datos/csv_16` hay ocho tablas de Repara. La API reproduce el historial de capturas, ordenado por evento. El parte de referencia permite trabajar en Excel sin preparar antes el ETL. En `datos/csv_17` hay cuatro tablas de Ámbar, tres de Tándem y dos de Linterna. Los tiempos de Tándem son minutos enteros y los de Ámbar son duraciones de procesos. En Linterna el puntaje es una prioridad. En `datos/csv_18` hay cinco tablas de Ronda y tres de Trazo. Los importes se expresan en céntimos. Al importar en Excel o Power BI, revisa que las fechas sean fechas y los minutos sean números. Los campos vacíos representan valores ausentes.
+Los primeros ocho CSV están en `datos/csv`. El primer bloque operativo cubre de enero a marzo de 2026. Los seis CSV de Nébula, Pedal y Vector están en `datos/csv_02` y cubren períodos entre abril y mayo. Los seis CSV de Lumen, Andén y Forja están en `datos/csv_03`. Incluyen cierres entre junio y septiembre y recepciones posteriores en octubre para practicar cortes históricos. En `datos/csv_04` están los siete CSV de Mirador, Chispa y Nexo. Estos casos analizan noviembre de 2026. Hay estancias que cruzan los límites del mes. El experimento de Tinta se entrega como un corte independiente con siete días completos por usuario. En `datos/csv_05` están las cuatro tablas de Senda y Lumbre con observaciones entre septiembre y noviembre de 2026. En `datos/csv_06` se encuentran los cinco CSV de Acorde y Órbita. Usan minutos desde la apertura y semanas numeradas, respectivamente. En `datos/csv_07` están los seis CSV de Voltio y Lomo Azul, con días y semanas numerados. En `datos/csv_08` hay cinco CSV de Brinco y Prisma. El día se numera de forma independiente en cada negocio. En `datos/csv_09` están las cinco tablas de Espuma y Candado. El grupo 06 ya incluye los datos del festival Acorde. En `datos/csv_10` hay siete CSV de Pórtico y Brote. En Pórtico la unidad monetaria cambia de una versión a otra. En `datos/csv_11` hay cinco tablas de Relevo y tres de Trama. Los archivos del laboratorio de Azure son copias por semana de devoluciones ya incluidas. En `datos/csv_12` hay cuatro tablas de Solana y tres de EcoVoz. Para Solana, el directorio de Azure de la entrega 12 contiene particiones del mismo registro. En `datos/csv_13` hay cinco tablas de Muelle y tres de Torno. Los archivos diarios de `azure/13/entrada` repiten un subconjunto para ensayar el flujo. En `datos/csv_14` hay cuatro tablas de Butaca y cinco de Estela. Las particiones en `azure/14/entrada` contienen los mismos movimientos de Butaca agrupados por semana de carga. En `datos/csv_15` hay cuatro tablas de Racimo y tres de Pista. Los archivos JSONL de `azure/15/entrada` contienen la misma información de envíos y bandejas en formato anidado. En Racimo conserva `lectura` como texto con punto decimal. En `datos/csv_16` hay ocho tablas de Repara. La API reproduce el historial de capturas, ordenado por evento. El parte de referencia permite trabajar en Excel sin preparar antes el ETL. En `datos/csv_17` hay cuatro tablas de Ámbar, tres de Tándem y dos de Linterna. Los tiempos de Tándem son minutos enteros y los de Ámbar son duraciones de procesos. En Linterna el puntaje es una prioridad. En `datos/csv_18` hay cinco tablas de Ronda y tres de Trazo. Los importes se expresan en céntimos. En `datos/csv_19` hay cuatro tablas de Dársena, dos de Cobalto y tres de Bambú. Los importes de origen están en soles enteros. Al importar en Excel o Power BI, revisa que las fechas sean fechas y los minutos sean números. Los campos vacíos representan valores ausentes.
+
+## Dársena
+
+[facturas_da.csv](csv_19/facturas_da.csv) (540 filas) · [pagos_da.csv](csv_19/pagos_da.csv) (579 filas) · [remesas_da.csv](csv_19/remesas_da.csv) (729 filas) · [socios_da.csv](csv_19/socios_da.csv) (96 filas)
+
+Dársena distribuye insumos a negocios que compran a crédito. Una factura admite varios abonos, correcciones y reclamos. Las áreas trabajan en soles enteros y numeran los días desde el inicio de operaciones.
+
+**facturas_da** contiene una fila por `doc` con socio, día de emisión, vencimiento, importe y marca de disputa. **socios_da** registra zona, clase y límite de crédito por socio.
+
+**pagos_da** ya conserva un solo registro válido por abono. Para un corte, incluye documentos emitidos y abonos con día menor o igual al corte. El saldo es importe menos cobros. La parte pendiente está vencida si `vence` es estrictamente anterior al corte. Solo es exigible si además `disputa` vale 0.
+
+**remesas_da** conserva todas las filas físicas, incluso las repetidas. `fila_da` indica el orden de recepción. Un `abono` puede tener revisiones. `dia` es la fecha económica y `vigente` vale cero cuando se anula.
+
+**Regla de aceptación.** Aplica en este orden los motivos 4 para documento inexistente, 5 para monto no positivo y 1 para copia de la misma pareja de abono y revisión, conservando la menor fila física. De las restantes marca 2 en revisiones superadas y 3 si la última revisión está anulada. Asigna 0 a lo admitido. Las repeticiones de una misma revisión son idénticas salvo su número de fila.
+
+**Ejemplo de lectura**
+
+La factura 2 se emite el día 27 por S/ 490 y vence el día 57. Recibe dos abonos de S/ 245 en los días 44 y 48. Al terminar el día 45 conserva S/ 245 de saldo y aún no ha vencido.
+
+## Cobalto
+
+[cuentas_co.csv](csv_19/cuentas_co.csv) (240 filas) · [meses_co.csv](csv_19/meses_co.csv) (1 250 filas)
+
+Cobalto vende licencias de software por plaza y por mes. Una cuenta puede aumentar su plan, dejar de pagar y volver. Hay ocho cierres mensuales y todos los importes están en soles.
+
+**cuentas_co** tiene una fila por `cuenta`, el canal de captación, el mes de alta y el costo único de adquisición (CAC). **meses_co** contiene una fila por cuenta y mes desde el alta hasta el mes 8. Una fila con cero plazas significa que no paga. Antes del alta no existe observación.
+
+**Reglas.** El ingreso recurrente mensual (MRR) equivale a S/ 30 por plaza contratada. `activas` cuenta las plazas usadas y `consultas` los contactos con soporte. El margen es MRR menos S/ 8 por plaza contratada y S/ 6 por consulta. El CAC se evalúa aparte. Hay baja si se pasa de pagar a cero y retorno si se vuelve a pagar tras una pausa.
+
+**Ejemplo de lectura**
+
+La cuenta 1 se dio de alta en el mes 1 por S/ 135 de CAC. Contrató 4 plazas, usó una y registró 2 consultas. Generó S/ 120 de MRR y S/ 76 de margen ese mes.
+
+## Bambú
+
+[cocina_ba.csv](csv_19/cocina_ba.csv) (560 filas) · [locales_ba.csv](csv_19/locales_ba.csv) (5 filas) · [platos_ba.csv](csv_19/platos_ba.csv) (4 filas)
+
+Bambú prepara cuatro platos en cinco locales. Registra pedidos incluso cuando no puede servirlos. El historial cubre 28 días, en cuatro semanas de siete días. Los importes están en soles enteros.
+
+**cocina_ba** tiene una fila por día, local y plato. Las servidas son el menor valor entre demanda y hechas. Faltantes = demanda menos servidas. Sobrantes = hechas menos servidas. Las devueltas reciben un reembolso completo y no se rescatan.
+
+**platos_ba** indica precio, coste por ración preparada y rescate por sobrante. Cuando `oferta` vale 1 se descuentan S/ 2 del precio. Venta = (servidas − devueltas) × tarifa efectiva. Aporte = venta + sobrantes × rescate − hechas × coste.
+
+**locales_ba** indica el cupo de producción y el costo fijo por local y día. El resultado diario es la suma de aportes de los cuatro platos menos un único fijo. El cupo es una referencia operativa que se puede superar, salvo restricción expresa.
+
+**Ejemplo de lectura**
+
+El día 1 en el local 1 se prepararon 15 raciones del plato 1 y se pidieron 13. Se sirvieron 13 y sobraron dos. Con oferta, el precio baja de S/ 12 a S/ 10. Las dos sobrantes se rescatan a S/ 3 cada una.
 
 ## Ronda
 

@@ -1,0 +1,24 @@
+// Conecta platos_ba[plato] con cocina_ba[plato]. Crea cada medida por separado.
+Bruto =
+SUMX(cocina_ba,
+    MIN(cocina_ba[hechas], cocina_ba[demanda]) *
+    (RELATED(platos_ba[precio]) - 2*cocina_ba[oferta] - RELATED(platos_ba[coste])))
+
+Merma =
+SUMX(cocina_ba, MAX(0, cocina_ba[hechas] - cocina_ba[demanda]) *
+    (RELATED(platos_ba[coste]) - RELATED(platos_ba[rescate])))
+
+Reintegro =
+SUMX(cocina_ba, cocina_ba[devueltas] * (RELATED(platos_ba[precio]) - 2*cocina_ba[oferta]))
+
+Aporte = [Bruto] - [Merma] - [Reintegro]
+
+Directo =
+SUMX(cocina_ba,
+    VAR Cantidad = MIN(cocina_ba[hechas], cocina_ba[demanda])
+    VAR Tarifa = RELATED(platos_ba[precio]) - 2*cocina_ba[oferta]
+    RETURN (Cantidad - cocina_ba[devueltas])*Tarifa +
+        (cocina_ba[hechas]-Cantidad)*RELATED(platos_ba[rescate]) -
+        cocina_ba[hechas]*RELATED(platos_ba[coste]))
+
+Control = [Directo] - [Aporte]

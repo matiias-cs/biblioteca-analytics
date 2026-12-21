@@ -1,0 +1,14 @@
+// Medidas separadas. Usa la dimensión de local en filas y la de plato en filtros.
+Demanda total = SUM(cocina_ba[demanda])
+
+Servidas = SUMX(cocina_ba, MIN(cocina_ba[demanda], cocina_ba[hechas]))
+
+Faltan = [Demanda total] - [Servidas]
+
+Devueltas = SUM(cocina_ba[devueltas])
+
+Netas = [Servidas] - [Devueltas]
+
+Nivel de servicio = DIVIDE([Servidas], [Demanda total])
+
+Tasa de devolución = DIVIDE([Devueltas], [Servidas])

@@ -1,10 +1,29 @@
 # Fundamentos de ingeniería y arquitectura de datos
 
-**Ruta para analistas · 122 actividades · Nivel básico a intermedio en arquitectura**
+**Ruta para analistas · 134 actividades · Nivel básico a intermedio en arquitectura**
 
 El objetivo es que puedas seguir una cifra desde el origen hasta un informe, encontrar dónde se alteró y corregirla sin perder el historial. Algunas tareas usan SQL, Python, Power BI o Excel a nivel avanzado. Puedes practicar el diseño en local sin contratar servicios.
 
 La **ingeniería de datos** se ocupa aquí de recibir, validar, transformar y actualizar datos. La **arquitectura de datos** define dónde se guardan, cómo se relacionan y qué versión consulta cada usuario. La [formación analítica](CASOS.md) tiene su propio espacio para formular preguntas, contrastar explicaciones y recomendar decisiones.
+
+## ¿Qué pasa si un proceso se interrumpe?
+
+**Entrega 19 · 12 actividades.** Empieza por el [laboratorio de Dársena](../azure/19/README.md). Distingue la copia original en el lago, el detalle validado y la publicación en el almacén. Prueba qué ocurre al repetir una página. En Cobalto controla la cobertura de cada mes y en Bambú comprueba el resumen en Parquet. El objetivo es reconocer con qué datos puede trabajar un analista cuando una carga falla.
+
+| Actividad | Herramienta o área | Modalidad | Tiempo |
+|---|---|---|---:|
+| [RT-437 · La tercera página se cayó a mitad de carga](../practicas/RT-437.md) | Azure Data Factory y Azure SQL | Semiguiada | 45 min |
+| [RT-438 · Cuatro socios desaparecen de la lista](../practicas/RT-438.md) | SQL Server o PostgreSQL | Independiente | 45 min |
+| [RT-440 · El cursor vuelve a entregar una página](../practicas/RT-440.md) | Python · API REST | Semiguiada | 60 min |
+| [RT-445 · El cero que inventó una baja](../practicas/RT-445.md) | Excel · Power Query | Semiguiada | 45 min |
+| [RT-441 · Dos procesos reclaman el mismo lote](../practicas/RT-441.md) | Azure SQL Database o PostgreSQL | Exploratoria | 60 min |
+| [RT-458 · Un contrato para publicar meses completos](../practicas/RT-458.md) | Azure Data Factory y Azure SQL | Exploratoria | 50 min |
+| [RT-459 · El extracto que revela demasiado](../practicas/RT-459.md) | Azure SQL Database o PostgreSQL | Exploratoria | 55 min |
+| [RT-455 · Del CSV al resumen semanal en Spark](../practicas/RT-455.md) | PySpark · Parquet | Semiguiada | 60 min |
+| [RT-456 · Cuando el tablero deja de emitir alertas](../practicas/RT-456.md) | Azure Data Factory y Azure SQL | Independiente | 45 min |
+| [MP-084 · Del extracto bancario a una carga recuperable](../practicas/MP-084.md) | Python y Azure Data Factory | Independiente | 3–4 h |
+| [MP-088 · El almacén de altas, bajas y regresos](../practicas/MP-088.md) | Azure SQL Database o PostgreSQL | Independiente | 3–4 h |
+| [EN-045 · ¿En qué tabla guardarías el alquiler?](../practicas/EN-045.md) | Defensa oral | Independiente | 15 min |
 
 ## ¿Qué sabía el equipo cuando cerró la semana?
 
@@ -148,4 +167,4 @@ Puedes guardar esta evidencia en las notas de la ficha. Usa **Guardar para repas
 
 **Alcance de las simulaciones.** El registro de cambios viene preparado. No se activa CDC en un servidor. Las carpetas locales representan funciones de almacenamiento. El ejercicio de medallón usa Spark local o SQL y el almacén de referencia se crea en una base temporal. Desplegar y administrar infraestructura no es necesario para esta ruta.
 
-[Entrega 18](ENTREGA_18.md) · [Entrega 17](ENTREGA_17.md) · [Entrega 16](ENTREGA_16.md) · [Entrega 15](ENTREGA_15.md) · [Entrega 14](ENTREGA_14.md) · [Entrega 13](ENTREGA_13.md) · [Entrega 12](ENTREGA_12.md) · [Entrega 11](ENTREGA_11.md) · [Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)
+[Entrega 19](ENTREGA_19.md) · [Entrega 18](ENTREGA_18.md) · [Entrega 17](ENTREGA_17.md) · [Entrega 16](ENTREGA_16.md) · [Entrega 15](ENTREGA_15.md) · [Entrega 14](ENTREGA_14.md) · [Entrega 13](ENTREGA_13.md) · [Entrega 12](ENTREGA_12.md) · [Entrega 11](ENTREGA_11.md) · [Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)
