@@ -53,6 +53,10 @@ pk.update(capturas_rp='evento', sedes_rp='id_sucursal', alias_rp='clave_rp',
           precios_rp='id_tarifa', metas_rp='id_sucursal, semana', piezas_rp='id_pieza',
           depositos_rp='id_abono', partes_rp='orden')
 cadenas.update(['local_rp','clave_rp','sede_txt','tipo_txt','dia_txt','min_txt','estado_rp'])
+pk.update(activos_am='nodo',arcos_am='padre_am, hijo_am',pruebas_am='dia, nodo',ventas_am='linea_am',
+          salas_ta='sala_id',turnos_ta='sala_id, dia',reservas_ta='reserva_id',
+          clips_li='clip_id',idiomas_li='idioma')
+cadenas.update(['activo','capa','equipo','zona_am','nombre_ta','idioma'])
 def valor(c,s):
     if s=='': return 'NULL'
     if c in cadenas|fechas:
@@ -102,3 +106,4 @@ if __name__=='__main__':
         escribir(motor,base/'datos'/('carga_14_'+motor+'.sql'),'csv_14')
         escribir(motor,base/'datos'/('carga_15_'+motor+'.sql'),'csv_15')
         escribir(motor,base/'datos'/('carga_16_'+motor+'.sql'),'csv_16')
+        escribir(motor,base/'datos'/('carga_17_'+motor+'.sql'),'csv_17')

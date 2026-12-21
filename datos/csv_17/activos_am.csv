@@ -1,0 +1,13 @@
+nodo,activo,capa,equipo,demora
+8,Rotacion,SQL,Almacen,3
+5,CostoDia,SQL,Compras,4
+10,TabMargen,BI,Finanzas,6
+6,Saldos,SQL,Almacen,7
+2,Costos,Lago,Compras,12
+3,Stock,Lago,Almacen,6
+1,Pedidos,Lago,Comercial,5
+12,Resumen,BI,Direccion,4
+4,Ventas,SQL,Comercial,9
+11,TabStock,BI,Almacen,3
+7,Margen,SQL,Finanzas,8
+9,TabVentas,BI,Comercial,5

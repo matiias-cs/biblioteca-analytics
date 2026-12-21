@@ -1,10 +1,21 @@
 # Fundamentos de ingeniería y arquitectura de datos
 
-**Ruta para analistas · 98 actividades · Nivel básico a intermedio en arquitectura**
+**Ruta para analistas · 110 actividades · Nivel básico a intermedio en arquitectura**
 
 El objetivo es que puedas seguir una cifra desde el origen hasta un informe, encontrar dónde se alteró y corregirla sin perder el historial. Algunas tareas usan SQL, Python, Power BI o Excel a nivel avanzado. Puedes practicar el diseño en local sin contratar servicios.
 
 La **ingeniería de datos** se ocupa aquí de recibir, validar, transformar y actualizar datos. La **arquitectura de datos** define dónde se guardan, cómo se relacionan y qué versión consulta cada usuario. La [formación analítica](CASOS.md) tiene su propio espacio para formular preguntas, contrastar explicaciones y recomendar decisiones.
+
+## ¿Qué informes puedo publicar?
+
+**Entrega 17 · 12 actividades de linaje y recuperación.** Practica con el [laboratorio de Ámbar](../azure/17/README.md). Empieza con los controles del día 2 e intenta anticipar qué conservarías si una rama necesita repetirse.
+
+| Objetivo | Fichas |
+|---|---|
+| Rastrear dependencias y detectar ciclos | [RT-378](../practicas/RT-378.md) · [RT-379](../practicas/RT-379.md) · [RT-380](../practicas/RT-380.md) |
+| Organizar tareas y recuperar datos | [RT-381](../practicas/RT-381.md) · [RT-382](../practicas/RT-382.md) · [RT-383](../practicas/RT-383.md) · [MP-071](../practicas/MP-071.md) |
+| Comparar el cálculo y la publicación | [RT-384](../practicas/RT-384.md) · [RT-385](../practicas/RT-385.md) · [MP-072](../practicas/MP-072.md) |
+| Comunicar y recuperar un incidente | [EN-035](../practicas/EN-035.md) · [SE-027](../practicas/SE-027.md) |
 
 ## Del endpoint al cierre semanal
 
@@ -125,4 +136,4 @@ Puedes guardar esta evidencia en las notas de la ficha. Usa **Guardar para repas
 
 **Alcance de las simulaciones.** El registro de cambios viene preparado. No se activa CDC en un servidor. Las carpetas locales representan funciones de almacenamiento. El ejercicio de medallón usa Spark local o SQL y el almacén de referencia se crea en una base temporal. Desplegar y administrar infraestructura no es necesario para esta ruta.
 
-[Entrega 16](ENTREGA_16.md) · [Entrega 15](ENTREGA_15.md) · [Entrega 14](ENTREGA_14.md) · [Entrega 13](ENTREGA_13.md) · [Entrega 12](ENTREGA_12.md) · [Entrega 11](ENTREGA_11.md) · [Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)
+[Entrega 17](ENTREGA_17.md) · [Entrega 16](ENTREGA_16.md) · [Entrega 15](ENTREGA_15.md) · [Entrega 14](ENTREGA_14.md) · [Entrega 13](ENTREGA_13.md) · [Entrega 12](ENTREGA_12.md) · [Entrega 11](ENTREGA_11.md) · [Entrega 10](ENTREGA_10.md) · [Entrega 09](ENTREGA_09.md) · [Plan general](RUTA.md) · [Índice](../README.md)

@@ -1,0 +1,9 @@
+// Nombra la consulta de Power Query Turnos. Crea cada medida por separado.
+// Aplica formato de porcentaje a las dos tasas. Usa sala_id y dia de Turnos en la matriz.
+Ocupación = DIVIDE(SUM(Turnos[ocupados]), SUM(Turnos[capacidad]))
+
+Tasa por turno = AVERAGEX(Turnos, DIVIDE(Turnos[ocupados], Turnos[capacidad]))
+
+Abiertos = COUNTROWS(FILTER(Turnos, Turnos[capacidad] > 0)) + 0
+
+Con uso = COUNTROWS(FILTER(Turnos, Turnos[ocupados] > 0)) + 0

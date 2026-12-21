@@ -1,0 +1,28 @@
+// Usa una relación de idiomas_li[idioma] a clips_li[idioma], uno a muchos.
+// Filtro de página para evaluación, del día 11 al 20.
+// Crea primero la tabla calculada sin relaciones. El selector usa Umbrales[Value].
+Umbrales = GENERATESERIES(0, 105, 5)
+
+// Crea después una medida por expresión. Para exportar, usa Value como umbral en filas.
+// Quita el selector de esa visual o desactiva su interacción para ver todos los valores.
+Revisados =
+VAR U = SELECTEDVALUE(Umbrales[Value])
+RETURN IF(NOT ISBLANK(U), COUNTROWS(FILTER(clips_li, clips_li[puntaje] >= U)) + 0)
+
+FN =
+VAR U = SELECTEDVALUE(Umbrales[Value])
+RETURN IF(NOT ISBLANK(U), COUNTROWS(FILTER(clips_li, clips_li[puntaje] < U && clips_li[defecto] = 1)) + 0)
+
+Penalización =
+VAR U = SELECTEDVALUE(Umbrales[Value])
+RETURN IF(NOT ISBLANK(U), SUMX(FILTER(clips_li, clips_li[puntaje] < U && clips_li[defecto] = 1), RELATED(idiomas_li[omision])) + 0)
+
+Revisión = IF(HASONEVALUE(Umbrales[Value]), 3 * [Revisados])
+
+Total = IF(HASONEVALUE(Umbrales[Value]), [Revisión] + [Penalización])
+
+Exceso del lote =
+VAR N = CALCULATE([Revisados], REMOVEFILTERS(idiomas_li), REMOVEFILTERS(clips_li[dia]), clips_li[dia] >= 11)
+RETURN IF(HASONEVALUE(Umbrales[Value]), MAX(0, N - 280))
+
+Aviso = IF(NOT HASONEVALUE(Umbrales[Value]), "Elige un solo umbral", "Evaluación")

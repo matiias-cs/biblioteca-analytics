@@ -1,0 +1,21 @@
+// Crea cada medida por separado. Usa la dimensión calendario de la consulta de MP-072
+// con dia único, ok9 y ok10. Relación 1 a varios con ventas_am por dia.
+// Si importas tablas con el prefijo lab_, ajusta los nombres de las tablas.
+Neto libro = SUM(ventas_am[bruto_cent]) - SUM(ventas_am[dto_cent])
+
+Margen libro = [Neto libro] - SUMX(ventas_am, ventas_am[unidades] * ventas_am[unit_cent])
+
+Neto visible = CALCULATE([Neto libro], KEEPFILTERS(calendario[ok9] = 1))
+
+Margen visible = CALCULATE([Margen libro], KEEPFILTERS(calendario[ok10] = 1))
+
+Días comunes =
+COUNTROWS(FILTER(calendario, calendario[ok9] = 1 && calendario[ok10] = 1)) + 0
+
+Último neto = MAXX(FILTER(calendario, calendario[ok9] = 1), calendario[dia])
+
+Último margen = MAXX(FILTER(calendario, calendario[ok10] = 1), calendario[dia])
+
+Tasa común =
+VAR DiasValidos = FILTER(calendario, calendario[ok9] = 1 && calendario[ok10] = 1)
+RETURN DIVIDE(CALCULATE([Margen libro], DiasValidos), CALCULATE([Neto libro], DiasValidos))

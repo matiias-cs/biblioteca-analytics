@@ -1,6 +1,6 @@
 # Casos de estudio
 
-**157 casos para practicar decisiones** · 22 con cifras públicas y 135 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
+**165 casos para practicar decisiones** · 22 con cifras públicas y 143 en empresas ficticias. Todos forman parte del banco de prácticas. Cada caso tiene una solución orientativa. En los abiertos puedes defender otra conclusión si explicas los supuestos y aportas evidencia.
 
 ## 22 casos con cifras públicas
 
@@ -64,10 +64,18 @@ Asigna hasta dos puntos por fila. Usa cero si el elemento falta, uno si es parci
 
 Si una parte te costó, repite solo esa parte sin mirar la referencia y vuelve a puntuarla. La comprobación de la cifra no califica la calidad del argumento.
 
-## 135 casos simulados
+## 143 casos simulados
 
 | Actividad | Herramienta o área | Modalidad | Tiempo |
 |---|---|---|---:|
+| [CN-158 · El jugo que conviene poner a la entrada](../practicas/CN-158.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-159 · Descuentos que cruzan la línea](../practicas/CN-159.md) | Herramienta libre | Independiente | 55 min |
+| [CN-160 · Un puesto de apoyo por día](../practicas/CN-160.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-161 · Un bono por llenar los silencios](../practicas/CN-161.md) | Herramienta libre | Semiguiada | 55 min |
+| [CN-162 · No cierres la sala equivocada](../practicas/CN-162.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-163 · Una oferta para revisar cuarenta y tres más](../practicas/CN-163.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-164 · El contrato que exige un mínimo por idioma](../practicas/CN-164.md) | Herramienta libre | Exploratoria | 55 min |
+| [CN-165 · Carta al cliente después de la auditoría](../practicas/CN-165.md) | Herramienta libre | Exploratoria | 60 min |
 | [CN-149 · El proveedor factura cada respuesta](../practicas/CN-149.md) | Herramienta libre | Exploratoria | 40 min |
 | [CN-150 · Tres órdenes más, muchos más cambios](../practicas/CN-150.md) | Herramienta libre | Independiente | 55 min |
 | [CN-151 · ¿Cuánto podrías publicar al tercer lote?](../practicas/CN-151.md) | Herramienta libre | Independiente | 55 min |
